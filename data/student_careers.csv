@@ -1,0 +1,1001 @@
+Name,CGPA,Skills,Certifications,Projects,Internship,Interested_Role,Placement_Probability,Placed
+Tanvi Rao,6.01,"NumPy, Machine Learning, R, Statistics",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Data Scientist,24.2,0
+Sneha Joshi,9.55,"SQL, Deep Learning, Machine Learning, MLOps, Python","Oracle Certified Associate Java SE, IBM Data Science Professional","Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,AI/ML Engineer,62.2,1
+Rohan Bose,8.82,"PyTorch, MLOps, Python, Cryptography, Wireshark","AWS Certified Cloud Practitioner, Microsoft Certified: Azure Fundamentals",None,0,AI/ML Engineer,46.3,0
+Riya Patel,6.92,"Python, Git, React.js, C++, Node.js, PyTorch","CompTIA Security+, Oracle Certified Associate Java SE, Cisco Certified Network Associate (CCNA)",None,0,Software Developer,49.1,0
+Sanjana Kumar,8.79,"Linux, Security+, Networking, Cryptography, Wireshark, Docker",CompTIA Security+,"Health Insurance Cost Predictor, E-commerce Full Stack Web App, Real-time Chat Application",1,Cybersecurity Specialist,61.4,1
+Arjun Pillai,7.51,"Requirements Analysis, Agile, SQL, Node.js",None,"Real-time Chat Application, Smart Attendance System using Face Recognition, Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",1,Business Analyst,57.9,1
+Tanvi Nair,9.26,"NumPy, R, Pandas, Data Visualization, SQL, Machine Learning, Firewall",IBM Data Science Professional,Automated Cloud Infrastructure Setup,0,Data Scientist,59.7,1
+Varun Kumar,6.95,"React.js, Python, HTML/CSS, C++, JavaScript, Git",Cisco Certified Network Associate (CCNA),"Portfolio Risk Analyzer, Network Intrusion Detection System",0,Software Developer,27.6,0
+Pooja Patel,8.81,"AWS, Linux, Terraform, Kubernetes",Google Data Analytics Certificate,Automated Cloud Infrastructure Setup,0,Cloud Engineer,51.6,0
+Rahul Roy,8.78,"Pandas, Machine Learning, SQL, Agile, Linux",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",1,Data Scientist,73.0,1
+Nikhil Patel,9.66,"Excel, Requirements Analysis, Agile, Power BI, Tableau, SQL, Docker, Linux",Oracle Certified Associate Java SE,"Sales Performance Dashboard, Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",1,Business Analyst,77.8,1
+Pooja Patel,6.5,"Power BI, Excel, Python, Statistics, SQL, Tableau, NLP",IBM Data Science Professional,Sentiment Analysis on Product Reviews,0,Data Analyst,32.9,0
+Varun Patel,6.63,"NumPy, Python, R, Pandas, Statistics, Deep Learning",CompTIA Security+,E-commerce Full Stack Web App,0,Data Scientist,37.5,0
+Sanjana Kumar,6.27,"Python, TensorFlow, Deep Learning, MLOps, SQL, Node.js, Firewall","AWS Certified Cloud Practitioner, IBM Data Science Professional","Smart Attendance System using Face Recognition, Sales Performance Dashboard, Automated Cloud Infrastructure Setup",1,AI/ML Engineer,52.5,0
+Pooja Nair,9.13,"Excel, Requirements Analysis, Power BI","Certified ScrumMaster (CSM), Docker Certified Associate, AWS Certified Cloud Practitioner",None,0,Business Analyst,51.4,0
+Amit Singh,6.63,"HTML/CSS, Java, Node.js, SQL, Git, Python, Data Visualization, Requirements Analysis","Docker Certified Associate, Certified ScrumMaster (CSM), Google Data Analytics Certificate",None,0,Software Developer,49.5,0
+Yash Singh,6.92,"Statistics, Data Visualization, Power BI, Excel, SQL, Tableau","IBM Data Science Professional, Certified ScrumMaster (CSM)","Sales Performance Dashboard, Network Intrusion Detection System, Real-time Chat Application, Customer Churn Prediction App",0,Data Analyst,51.3,0
+Yash Rao,7.66,"Node.js, Java, React.js, C++, Git, JavaScript, Statistics","Certified ScrumMaster (CSM), CompTIA Security+",Portfolio Risk Analyzer,0,Software Developer,51.7,0
+Tanvi Rao,6.32,"Python, TensorFlow, NLP, Deep Learning, Java, Kubernetes","AWS Certified Cloud Practitioner, CompTIA Security+, Cisco Certified Network Associate (CCNA)",Automated Cloud Infrastructure Setup,0,AI/ML Engineer,35.9,0
+Rohan Iyer,7.92,"Java, C++, Python, R",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Customer Churn Prediction App, Network Intrusion Detection System",0,Software Developer,47.3,0
+Aditi Bose,7.05,"Node.js, React.js, Python, Terraform",CompTIA Security+,Sentiment Analysis on Product Reviews,0,Software Developer,26.5,0
+Aarav Sharma,6.4,"NLP, Machine Learning, Deep Learning, TensorFlow, Python, PyTorch, Java, Statistics",None,"Smart Attendance System using Face Recognition, Network Intrusion Detection System, Customer Churn Prediction App",0,AI/ML Engineer,38.7,0
+Sneha Mishra,9.45,"Statistics, Python, SQL, Node.js",Cisco Certified Network Associate (CCNA),None,0,Data Scientist,59.7,1
+Varun Gupta,6.54,"Excel, Data Visualization, Python, Power BI, Statistics","IBM Data Science Professional, Docker Certified Associate","Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition, Sales Performance Dashboard, Customer Churn Prediction App",1,Data Analyst,53.8,0
+Yash Singh,7.43,"MLOps, SQL, TensorFlow, NLP, Deep Learning, PyTorch, Python",None,"E-commerce Full Stack Web App, Customer Churn Prediction App",0,AI/ML Engineer,49.5,0
+Diya Roy,7.96,"Linux, Cloud Security, Bash, Terraform","AWS Certified Cloud Practitioner, Docker Certified Associate","Real-time Chat Application, Customer Churn Prediction App, Network Intrusion Detection System",1,Cloud Engineer,63.5,1
+Tanvi Das,8.98,"Tableau, Excel, Business Communication, Requirements Analysis",CompTIA Security+,"Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Business Analyst,55.6,1
+Ananya Verma,8.85,"Cryptography, Pentesting, Wireshark, TensorFlow",IBM Data Science Professional,None,0,Cybersecurity Specialist,49.8,0
+Yash Verma,7.06,"Git, Python, HTML/CSS, SQL",TensorFlow Developer Certificate,"Real-time Chat Application, Automated Cloud Infrastructure Setup",0,Software Developer,41.6,0
+Diya Das,8.9,"Deep Learning, SQL, NLP, Machine Learning, PyTorch, Python, C++",Cisco Certified Network Associate (CCNA),Real-time Chat Application,0,AI/ML Engineer,61.0,1
+Varun Nair,8.59,"Firewall, Linux, Security+",CompTIA Security+,"Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,55.8,1
+Rahul Mehra,9.69,"Security+, Linux, Wireshark","CompTIA Security+, Google Data Analytics Certificate","Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,71.2,1
+Rohan Mishra,9.12,"Power BI, SQL, Excel, Firewall",Cisco Certified Network Associate (CCNA),"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",1,Business Analyst,75.2,1
+Amit Jha,7.17,"Firewall, Security+, Cryptography, Wireshark",CompTIA Security+,Smart Attendance System using Face Recognition,1,Cybersecurity Specialist,50.6,0
+Sanjana Patel,6.54,"Linux, Networking, Pentesting, Wireshark, TensorFlow",CompTIA Security+,E-commerce Full Stack Web App,0,Cybersecurity Specialist,24.9,0
+Ananya Singh,9.47,"Tableau, Python, Excel, Agile, PyTorch",IBM Data Science Professional,"Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Data Analyst,67.7,1
+Diya Patel,6.31,"Python, Deep Learning, NLP, MLOps, SQL",Microsoft Certified: Azure Fundamentals,"Portfolio Risk Analyzer, Health Insurance Cost Predictor",0,AI/ML Engineer,35.2,0
+Aditi Verma,7.61,"Docker, Python, AWS, Statistics","AWS Certified Cloud Practitioner, IBM Data Science Professional",None,0,Cloud Engineer,28.2,0
+Pooja Verma,7.59,"TensorFlow, Machine Learning, NLP, SQL, Node.js, NumPy",Google Data Analytics Certificate,"Network Intrusion Detection System, Real-time Chat Application",0,AI/ML Engineer,44.0,0
+Siddharth Roy,6.37,"Deep Learning, PyTorch, MLOps, Machine Learning, SQL",Oracle Certified Associate Java SE,None,0,AI/ML Engineer,30.4,0
+Kavya Gupta,6.13,"Python, Git, React.js, Node.js, JavaScript, HTML/CSS",Docker Certified Associate,Health Insurance Cost Predictor,0,Software Developer,34.9,0
+Rohan Reddy,9.2,"NLP, Deep Learning, PyTorch, JavaScript, Security+",Cisco Certified Network Associate (CCNA),"Sales Performance Dashboard, Real-time Chat Application, E-commerce Full Stack Web App",0,AI/ML Engineer,69.8,1
+Sneha Pillai,9.1,"Cryptography, Security+, Firewall",CompTIA Security+,"Sales Performance Dashboard, Real-time Chat Application",0,Cybersecurity Specialist,44.6,0
+Tanvi Sen,8.1,"JavaScript, React.js, SQL, Firewall, Pentesting",None,"Network Intrusion Detection System, Customer Churn Prediction App, Sales Performance Dashboard",0,Software Developer,39.9,0
+Arjun Sen,9.6,"JavaScript, React.js, Git, SQL, C++",None,None,0,Software Developer,51.7,0
+Amit Mehra,9.41,"Kubernetes, Docker, Bash, Linux, Python, AWS","AWS Certified Cloud Practitioner, CompTIA Security+","E-commerce Full Stack Web App, Sales Performance Dashboard",0,Cloud Engineer,67.2,1
+Varun Mishra,8.25,"Cloud Security, Bash, Kubernetes, Terraform",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, E-commerce Full Stack Web App",1,Cloud Engineer,50.2,0
+Tanvi Mehra,7.98,"R, Statistics, Pandas",IBM Data Science Professional,None,1,Data Scientist,33.7,0
+Arjun Roy,6.61,"Machine Learning, NLP, Deep Learning, PyTorch, Python","Cisco Certified Network Associate (CCNA), Docker Certified Associate",None,1,AI/ML Engineer,31.1,0
+Pooja Mishra,7.87,"SQL, Python, PyTorch, TensorFlow",Microsoft Certified: Azure Fundamentals,"E-commerce Full Stack Web App, Portfolio Risk Analyzer",0,AI/ML Engineer,48.5,0
+Aarav Bose,9.64,"Docker, Kubernetes, Python, Statistics, NLP","AWS Certified Cloud Practitioner, IBM Data Science Professional",Network Intrusion Detection System,0,Cloud Engineer,58.7,1
+Nikhil Joshi,7.68,"Python, SQL, NLP, MLOps, Networking",Oracle Certified Associate Java SE,Automated Cloud Infrastructure Setup,1,AI/ML Engineer,53.0,0
+Dev Iyer,9.41,"SQL, Java, Node.js, JavaScript, React.js, MLOps",None,"Network Intrusion Detection System, Portfolio Risk Analyzer",0,Software Developer,50.6,0
+Riya Sharma,6.33,"AWS, Cloud Security, Linux, Terraform, Bash, PyTorch, C++",AWS Certified Cloud Practitioner,Customer Churn Prediction App,0,Cloud Engineer,24.3,0
+Tanvi Jha,8.12,"Statistics, Python, Data Visualization, Power BI",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Data Analyst,35.2,0
+Rohan Rao,7.02,"Python, NumPy, Data Visualization","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals, Oracle Certified Associate Java SE",None,0,Data Scientist,33.1,0
+Aarav Sharma,8.58,"SQL, R, Python, Machine Learning, Data Visualization, NumPy, PyTorch",Certified ScrumMaster (CSM),"Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Data Scientist,65.3,1
+Aarav Sharma,8.5,"Docker, Terraform, Python, Bash, Linux",Google Data Analytics Certificate,Customer Churn Prediction App,0,Cloud Engineer,56.4,1
+Aarav Mehra,7.63,"MLOps, Machine Learning, Python, TensorFlow, SQL","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",Automated Cloud Infrastructure Setup,0,AI/ML Engineer,48.4,0
+Nikhil Rao,7.12,"Requirements Analysis, Agile, Power BI, Excel, Tableau, Business Communication","Microsoft Certified: Azure Fundamentals, Docker Certified Associate","Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Business Analyst,48.9,0
+Tanvi Iyer,8.7,"Linux, Bash, Terraform, Python",AWS Certified Cloud Practitioner,Network Intrusion Detection System,0,Cloud Engineer,52.6,0
+Yash Mehra,6.27,"HTML/CSS, Git, JavaScript","IBM Data Science Professional, Google Data Analytics Certificate, Oracle Certified Associate Java SE","E-commerce Full Stack Web App, Portfolio Risk Analyzer",0,Software Developer,28.2,0
+Aditi Jha,7.71,"PyTorch, Python, SQL, TensorFlow, Deep Learning, Machine Learning",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, Network Intrusion Detection System",0,AI/ML Engineer,46.3,0
+Sneha Sen,8.11,"Docker, Bash, Kubernetes, Cloud Security, Linux, Excel","AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE","E-commerce Full Stack Web App, Real-time Chat Application, Sentiment Analysis on Product Reviews",1,Cloud Engineer,70.3,1
+Nikhil Nair,7.66,"Python, Power BI, Excel, JavaScript",IBM Data Science Professional,"E-commerce Full Stack Web App, Customer Churn Prediction App",0,Data Analyst,48.3,0
+Pooja Gupta,7.96,"Kubernetes, Bash, Terraform, AWS, Cloud Security, Docker",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, Customer Churn Prediction App, Automated Cloud Infrastructure Setup, Real-time Chat Application",1,Cloud Engineer,57.6,1
+Aarav Iyer,8.81,"Networking, Firewall, Linux, Pentesting, NLP",CompTIA Security+,Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,56.0,1
+Dev Sen,7.05,"Data Visualization, Pandas, Python",IBM Data Science Professional,"Network Intrusion Detection System, Real-time Chat Application",0,Data Scientist,24.1,0
+Sanjana Nair,8.88,"SQL, Java, React.js, Python",Google Data Analytics Certificate,"Sales Performance Dashboard, Sentiment Analysis on Product Reviews",0,Software Developer,54.7,0
+Amit Mishra,7.95,"NumPy, Statistics, SQL, R, Data Visualization, Docker",IBM Data Science Professional,Automated Cloud Infrastructure Setup,0,Data Scientist,41.4,0
+Kavya Mehra,6.44,"R, Statistics, SQL, Pandas, Cloud Security",IBM Data Science Professional,"Customer Churn Prediction App, Automated Cloud Infrastructure Setup",0,Data Scientist,37.3,0
+Riya Kumar,7.47,"Docker, Terraform, Kubernetes, Bash, Node.js",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",1,Cloud Engineer,52.0,0
+Ishan Singh,6.66,"Power BI, Excel, Requirements Analysis","Microsoft Certified: Azure Fundamentals, Oracle Certified Associate Java SE","Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Business Analyst,31.0,0
+Aarav Mehra,7.79,"SQL, Power BI, Excel, AWS, Tableau",IBM Data Science Professional,Health Insurance Cost Predictor,1,Data Analyst,57.0,1
+Tanvi Pillai,9.7,"Statistics, SQL, Excel, Power BI, Tableau",None,"Customer Churn Prediction App, Automated Cloud Infrastructure Setup",0,Data Analyst,54.5,0
+Ananya Pillai,6.62,"Agile, Requirements Analysis, SQL",CompTIA Security+,"Sentiment Analysis on Product Reviews, Real-time Chat Application",0,Business Analyst,16.9,0
+Ishan Patel,9.04,"Security+, Firewall, Wireshark",Oracle Certified Associate Java SE,None,1,Cybersecurity Specialist,57.4,1
+Yash Reddy,6.6,"Cryptography, Wireshark, Firewall, Security+, Linux, Pentesting, Statistics",CompTIA Security+,"Network Intrusion Detection System, E-commerce Full Stack Web App, Real-time Chat Application, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,42.6,0
+Arjun Choudhury,9.65,"Excel, Agile, Power BI, SQL",Google Data Analytics Certificate,"Real-time Chat Application, E-commerce Full Stack Web App",1,Business Analyst,74.1,1
+Kavya Iyer,8.29,"SQL, MLOps, Deep Learning, Python, PyTorch","Docker Certified Associate, Certified ScrumMaster (CSM)",None,0,AI/ML Engineer,45.9,0
+Sanjana Singh,7.76,"SQL, PyTorch, Python, TensorFlow, Deep Learning",IBM Data Science Professional,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition, Real-time Chat Application",0,AI/ML Engineer,43.6,0
+Arjun Sen,8.39,"Terraform, Linux, Kubernetes, Data Visualization","AWS Certified Cloud Practitioner, Google Data Analytics Certificate, Oracle Certified Associate Java SE","Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",1,Cloud Engineer,60.2,1
+Aditi Jha,9.57,"Excel, Tableau, Requirements Analysis",None,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews, Customer Churn Prediction App",0,Business Analyst,66.0,1
+Siddharth Sharma,7.77,"Python, MLOps, Deep Learning, PyTorch, Statistics, Docker","Google Data Analytics Certificate, CompTIA Security+","Real-time Chat Application, Network Intrusion Detection System, E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",1,AI/ML Engineer,76.3,1
+Aditi Singh,8.7,"Excel, SQL, Statistics, Terraform, Java",IBM Data Science Professional,"Portfolio Risk Analyzer, Real-time Chat Application",1,Data Analyst,70.9,1
+Sneha Nair,9.76,"C++, HTML/CSS, Java, Git, Node.js",AWS Certified Cloud Practitioner,Real-time Chat Application,0,Software Developer,59.2,1
+Ananya Sen,8.92,"Machine Learning, Python, TensorFlow, SQL, Deep Learning, JavaScript","Google Data Analytics Certificate, Certified ScrumMaster (CSM)",Network Intrusion Detection System,0,AI/ML Engineer,56.3,1
+Yash Mishra,7.36,"Docker, Terraform, Linux, Kubernetes, JavaScript, Excel",AWS Certified Cloud Practitioner,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",1,Cloud Engineer,55.5,1
+Siddharth Bose,9.17,"Deep Learning, MLOps, Python",Oracle Certified Associate Java SE,Health Insurance Cost Predictor,0,AI/ML Engineer,50.5,0
+Ishan Jha,9.51,"Git, HTML/CSS, Python, Node.js, Java",None,E-commerce Full Stack Web App,0,Software Developer,60.7,1
+Arjun Sen,8.0,"AWS, Terraform, Python, Kubernetes, Bash, Linux, Security+",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, Health Insurance Cost Predictor",0,Cloud Engineer,55.4,1
+Kavya Pillai,7.75,"Deep Learning, Machine Learning, MLOps, Excel","Docker Certified Associate, Cisco Certified Network Associate (CCNA)",Automated Cloud Infrastructure Setup,0,AI/ML Engineer,41.8,0
+Aditi Jha,8.26,"Kubernetes, AWS, Cloud Security, Cryptography, Business Communication",AWS Certified Cloud Practitioner,"Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cloud Engineer,47.8,0
+Sanjana Singh,7.62,"Excel, Tableau, Business Communication, Power BI, Cryptography, PyTorch",AWS Certified Cloud Practitioner,None,0,Business Analyst,33.7,0
+Pooja Roy,6.32,"HTML/CSS, C++, React.js, Firewall, Kubernetes","Docker Certified Associate, Certified ScrumMaster (CSM)","Real-time Chat Application, Network Intrusion Detection System",0,Software Developer,26.0,0
+Rahul Jha,6.14,"Firewall, Wireshark, Networking, TensorFlow",CompTIA Security+,"Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,34.4,0
+Yash Gupta,6.1,"Networking, Cryptography, Pentesting, AWS",None,"E-commerce Full Stack Web App, Health Insurance Cost Predictor",0,Cybersecurity Specialist,21.4,0
+Rahul Nair,8.34,"SQL, Deep Learning, NLP, Python, TensorFlow, React.js, Cryptography",None,Network Intrusion Detection System,0,AI/ML Engineer,36.3,0
+Sneha Sharma,9.56,"Data Visualization, Python, Statistics, R, NumPy, Pandas",None,"Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,Data Scientist,58.5,1
+Nikhil Roy,9.51,"Excel, Power BI, Agile, Tableau, Cryptography",None,"Real-time Chat Application, Network Intrusion Detection System",1,Business Analyst,60.0,1
+Kavya Mishra,9.39,"Networking, Cryptography, Linux, PyTorch, Data Visualization",Cisco Certified Network Associate (CCNA),"Sentiment Analysis on Product Reviews, Real-time Chat Application",0,Cybersecurity Specialist,51.6,0
+Aarav Mehra,8.16,"TensorFlow, SQL, NLP, PyTorch, Agile",Oracle Certified Associate Java SE,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,41.2,0
+Aarav Bose,6.24,"Python, Java, Node.js, React.js, SQL, C++, Security+, NumPy","IBM Data Science Professional, AWS Certified Cloud Practitioner","Health Insurance Cost Predictor, Customer Churn Prediction App",1,Software Developer,45.4,0
+Yash Reddy,7.23,"Business Communication, Requirements Analysis, Tableau, R",Microsoft Certified: Azure Fundamentals,Sentiment Analysis on Product Reviews,0,Business Analyst,34.0,0
+Varun Verma,6.83,"Pandas, R, Machine Learning, HTML/CSS","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals, TensorFlow Developer Certificate","E-commerce Full Stack Web App, Network Intrusion Detection System, Customer Churn Prediction App",0,Data Scientist,52.9,0
+Varun Kumar,8.92,"Networking, Security+, Firewall, Linux, MLOps","CompTIA Security+, Microsoft Certified: Azure Fundamentals",Smart Attendance System using Face Recognition,0,Cybersecurity Specialist,49.1,0
+Arjun Pillai,8.06,"Security+, Linux, Firewall, Pentesting","CompTIA Security+, Microsoft Certified: Azure Fundamentals","Customer Churn Prediction App, Network Intrusion Detection System, Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,58.9,1
+Aditi Iyer,8.11,"Excel, Power BI, SQL, Business Communication, Deep Learning",CompTIA Security+,None,0,Business Analyst,31.3,0
+Ishan Mehra,7.61,"Agile, Tableau, Business Communication, Power BI, Requirements Analysis, Excel, Cloud Security, Git","Microsoft Certified: Azure Fundamentals, Docker Certified Associate",Smart Attendance System using Face Recognition,0,Business Analyst,58.9,1
+Nikhil Reddy,6.78,"R, Pandas, Data Visualization, SQL","IBM Data Science Professional, TensorFlow Developer Certificate",None,0,Data Scientist,36.5,0
+Pooja Nair,7.05,"MLOps, Python, NLP, Data Visualization",None,Customer Churn Prediction App,0,AI/ML Engineer,23.3,0
+Sneha Roy,7.22,"Linux, Python, Docker, Requirements Analysis, Deep Learning",None,"Sentiment Analysis on Product Reviews, Real-time Chat Application",0,Cloud Engineer,39.7,0
+Pooja Roy,6.42,"Security+, Firewall, Linux, Cryptography",CompTIA Security+,"Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,28.3,0
+Aditi Mehra,8.35,"Linux, Python, Terraform, Docker, Kubernetes, Power BI, Requirements Analysis","Cisco Certified Network Associate (CCNA), Docker Certified Associate, TensorFlow Developer Certificate","Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Cloud Engineer,63.7,1
+Nikhil Sharma,8.24,"Pandas, NumPy, Machine Learning, R",IBM Data Science Professional,None,0,Data Scientist,38.5,0
+Ishan Verma,7.95,"Tableau, Statistics, SQL, Python, Excel","IBM Data Science Professional, Docker Certified Associate",E-commerce Full Stack Web App,1,Data Analyst,62.7,1
+Sanjana Choudhury,6.35,"SQL, Machine Learning, Pandas, Python, R, AWS","Microsoft Certified: Azure Fundamentals, Google Data Analytics Certificate, CompTIA Security+","Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",0,Data Scientist,48.1,0
+Rohan Bose,8.77,"MLOps, Python, PyTorch, Pentesting",TensorFlow Developer Certificate,None,0,AI/ML Engineer,38.3,0
+Sanjana Jha,9.61,"C++, Python, React.js",IBM Data Science Professional,"Network Intrusion Detection System, Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor",1,Software Developer,70.9,1
+Sneha Mehra,6.31,"SQL, TensorFlow, Python, Deep Learning, Data Visualization, Node.js","Google Data Analytics Certificate, TensorFlow Developer Certificate, Certified ScrumMaster (CSM)",Health Insurance Cost Predictor,0,AI/ML Engineer,42.3,0
+Ishan Roy,9.77,"Firewall, Linux, Security+, Networking, Pentesting, Wireshark, Java",CompTIA Security+,E-commerce Full Stack Web App,0,Cybersecurity Specialist,61.6,1
+Sanjana Reddy,8.82,"Excel, Power BI, Statistics, SQL, Tableau, C++","IBM Data Science Professional, CompTIA Security+","Smart Attendance System using Face Recognition, Customer Churn Prediction App, Network Intrusion Detection System, Health Insurance Cost Predictor",0,Data Analyst,78.7,1
+Dev Mishra,7.71,"Deep Learning, TensorFlow, Python, MLOps, NLP, PyTorch, NumPy, Networking",None,"Sales Performance Dashboard, Real-time Chat Application",0,AI/ML Engineer,46.6,0
+Pooja Singh,6.18,"HTML/CSS, Node.js, Python, React.js, Java, Kubernetes","Microsoft Certified: Azure Fundamentals, IBM Data Science Professional, Certified ScrumMaster (CSM)",E-commerce Full Stack Web App,0,Software Developer,44.1,0
+Arjun Bose,9.02,"R, Machine Learning, NumPy, SQL, Cryptography",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",0,Data Scientist,53.1,0
+Nikhil Choudhury,7.91,"Statistics, Tableau, Data Visualization, SQL, Power BI, Python",IBM Data Science Professional,Portfolio Risk Analyzer,1,Data Analyst,60.1,1
+Rahul Singh,8.33,"Security+, Networking, Linux, Wireshark, PyTorch",Oracle Certified Associate Java SE,Sentiment Analysis on Product Reviews,0,Cybersecurity Specialist,51.1,0
+Yash Joshi,9.66,"NumPy, Python, SQL, Cryptography","TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals, IBM Data Science Professional","Sentiment Analysis on Product Reviews, Customer Churn Prediction App",0,Data Scientist,70.4,1
+Tanvi Patel,7.33,"Python, Statistics, Data Visualization, Excel, SQL",IBM Data Science Professional,Sales Performance Dashboard,0,Data Analyst,40.8,0
+Riya Sen,7.18,"TensorFlow, PyTorch, NLP, Machine Learning, Wireshark, Java",None,None,0,AI/ML Engineer,36.8,0
+Varun Verma,9.78,"Kubernetes, Bash, Docker, Pandas, Wireshark",AWS Certified Cloud Practitioner,Real-time Chat Application,0,Cloud Engineer,52.7,0
+Diya Patel,7.19,"PyTorch, Machine Learning, SQL, TensorFlow, NLP",Docker Certified Associate,"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup, Customer Churn Prediction App",0,AI/ML Engineer,49.0,0
+Aarav Patel,8.63,"Data Visualization, NumPy, R, Python, Pandas, SQL, Deep Learning, Terraform","IBM Data Science Professional, Cisco Certified Network Associate (CCNA), Oracle Certified Associate Java SE","Network Intrusion Detection System, Real-time Chat Application, Health Insurance Cost Predictor",0,Data Scientist,74.0,1
+Siddharth Sen,6.73,"SQL, Excel, Agile, Machine Learning",Oracle Certified Associate Java SE,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard, Customer Churn Prediction App, Portfolio Risk Analyzer",0,Business Analyst,30.5,0
+Sanjana Iyer,8.74,"Java, Python, JavaScript, Git",AWS Certified Cloud Practitioner,"Real-time Chat Application, E-commerce Full Stack Web App",0,Software Developer,47.7,0
+Varun Roy,8.45,"Linux, Cryptography, Firewall, Security+, Pentesting, TensorFlow",Oracle Certified Associate Java SE,Customer Churn Prediction App,1,Cybersecurity Specialist,68.6,1
+Dev Roy,8.82,"Wireshark, Linux, Cryptography, Security+, MLOps, TensorFlow","CompTIA Security+, Certified ScrumMaster (CSM), Oracle Certified Associate Java SE","Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",0,Cybersecurity Specialist,80.4,1
+Sneha Mehra,6.26,"NLP, SQL, Machine Learning, Networking",Cisco Certified Network Associate (CCNA),"Automated Cloud Infrastructure Setup, Network Intrusion Detection System, Sales Performance Dashboard",0,AI/ML Engineer,29.0,0
+Dev Joshi,7.77,"Power BI, Statistics, SQL, Tableau, Python, Data Visualization","IBM Data Science Professional, AWS Certified Cloud Practitioner","Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,Data Analyst,48.2,0
+Rohan Bose,6.6,"C++, Java, SQL, JavaScript",None,"Sales Performance Dashboard, Health Insurance Cost Predictor, Network Intrusion Detection System",1,Software Developer,40.7,0
+Rahul Pillai,6.72,"Pentesting, Security+, Networking",None,"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Cybersecurity Specialist,30.9,0
+Nikhil Bose,7.2,"JavaScript, Node.js, Python, C++, HTML/CSS, R, Kubernetes","Certified ScrumMaster (CSM), AWS Certified Cloud Practitioner, Docker Certified Associate","Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor, Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Software Developer,51.0,0
+Varun Roy,9.59,"Firewall, Security+, Pentesting, Cryptography, Networking, Wireshark",CompTIA Security+,"Customer Churn Prediction App, E-commerce Full Stack Web App",0,Cybersecurity Specialist,62.0,1
+Arjun Choudhury,7.9,"Deep Learning, Machine Learning, PyTorch, TensorFlow, NLP, Firewall",None,"E-commerce Full Stack Web App, Portfolio Risk Analyzer",0,AI/ML Engineer,51.5,0
+Siddharth Verma,7.8,"Tableau, SQL, Python, Cloud Security",IBM Data Science Professional,Network Intrusion Detection System,0,Data Analyst,39.5,0
+Nikhil Choudhury,6.76,"Power BI, Business Communication, Tableau, Requirements Analysis, Agile, Excel, Pentesting",Google Data Analytics Certificate,"Real-time Chat Application, Customer Churn Prediction App",0,Business Analyst,35.0,0
+Sanjana Sen,7.86,"SQL, Python, Data Visualization, Power BI, Tableau, Wireshark",IBM Data Science Professional,Sentiment Analysis on Product Reviews,0,Data Analyst,41.3,0
+Nikhil Roy,9.63,"Tableau, Agile, Power BI, Business Communication, R","CompTIA Security+, Cisco Certified Network Associate (CCNA), Oracle Certified Associate Java SE","Sales Performance Dashboard, Customer Churn Prediction App",0,Business Analyst,81.5,1
+Sneha Choudhury,6.56,"Linux, Kubernetes, Python, Pentesting","AWS Certified Cloud Practitioner, Docker Certified Associate, Google Data Analytics Certificate","E-commerce Full Stack Web App, Network Intrusion Detection System",0,Cloud Engineer,29.8,0
+Ishan Das,6.66,"Security+, Cryptography, Wireshark, Networking, Pentesting, Firewall",CompTIA Security+,"Customer Churn Prediction App, Real-time Chat Application",0,Cybersecurity Specialist,42.4,0
+Pooja Sen,6.23,"Data Visualization, Machine Learning, Statistics, Cloud Security",Docker Certified Associate,Network Intrusion Detection System,0,Data Scientist,13.9,0
+Sanjana Singh,7.98,"Pentesting, Cryptography, Networking, Security+, Linux, Docker","CompTIA Security+, Docker Certified Associate, Google Data Analytics Certificate",Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,50.6,0
+Arjun Mishra,7.66,"Pentesting, Security+, Wireshark, Firewall",CompTIA Security+,"Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",1,Cybersecurity Specialist,46.1,0
+Sanjana Roy,7.5,"Security+, Pentesting, Linux, R, Bash",CompTIA Security+,None,1,Cybersecurity Specialist,52.9,0
+Dev Iyer,6.75,"Bash, Python, Cloud Security, Linux, Docker, Kubernetes, R",AWS Certified Cloud Practitioner,Customer Churn Prediction App,0,Cloud Engineer,37.3,0
+Varun Mehra,7.7,"SQL, Tableau, Power BI, Requirements Analysis, Cloud Security","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate",Customer Churn Prediction App,1,Business Analyst,59.7,1
+Ishan Joshi,9.79,"Linux, Firewall, Networking, Pandas, Excel","Microsoft Certified: Azure Fundamentals, Docker Certified Associate","Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",1,Cybersecurity Specialist,87.3,1
+Siddharth Roy,6.96,"Bash, Linux, Python, Docker",None,"Real-time Chat Application, Smart Attendance System using Face Recognition",0,Cloud Engineer,34.2,0
+Ishan Roy,9.06,"MLOps, Machine Learning, TensorFlow, Python, PyTorch, HTML/CSS, NumPy","TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals","Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,AI/ML Engineer,60.9,1
+Ishan Kumar,6.21,"Python, Machine Learning, Data Visualization, NumPy, SQL, Pandas",IBM Data Science Professional,"Health Insurance Cost Predictor, E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",1,Data Scientist,41.2,0
+Aditi Mishra,8.22,"Pentesting, Networking, Security+",CompTIA Security+,None,1,Cybersecurity Specialist,52.7,0
+Tanvi Gupta,8.54,"Docker, AWS, Linux, Cloud Security, Python",AWS Certified Cloud Practitioner,None,0,Cloud Engineer,35.9,0
+Ananya Joshi,6.1,"Data Visualization, SQL, Tableau, Python",IBM Data Science Professional,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Data Analyst,27.7,0
+Tanvi Mehra,9.7,"Node.js, HTML/CSS, JavaScript, C++, R, Statistics",None,Sentiment Analysis on Product Reviews,0,Software Developer,66.7,1
+Nikhil Rao,8.79,"Pentesting, Security+, Linux, Requirements Analysis, Node.js","Google Data Analytics Certificate, TensorFlow Developer Certificate",Sentiment Analysis on Product Reviews,0,Cybersecurity Specialist,65.5,1
+Aarav Gupta,9.13,"Pentesting, Firewall, Wireshark, Cryptography, Networking, Security+, Java",AWS Certified Cloud Practitioner,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,58.4,1
+Amit Joshi,6.76,"Tableau, Data Visualization, Power BI, Statistics, Requirements Analysis, SQL",IBM Data Science Professional,Automated Cloud Infrastructure Setup,1,Data Analyst,45.4,0
+Pooja Kumar,7.21,"Firewall, Cryptography, Linux, Networking, Wireshark, Docker",CompTIA Security+,"Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,Cybersecurity Specialist,31.2,0
+Sneha Pillai,8.08,"AWS, Cloud Security, Linux, Kubernetes, Pandas",AWS Certified Cloud Practitioner,Sales Performance Dashboard,0,Cloud Engineer,39.5,0
+Yash Sharma,7.19,"C++, Java, SQL, HTML/CSS, React.js, Python, Data Visualization, Power BI",Certified ScrumMaster (CSM),"Health Insurance Cost Predictor, Customer Churn Prediction App, Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,Software Developer,59.4,1
+Yash Rao,8.03,"Business Communication, Requirements Analysis, Excel, Tableau, Agile, SQL",CompTIA Security+,Sales Performance Dashboard,0,Business Analyst,47.2,0
+Rahul Jha,6.57,"Cloud Security, Docker, Terraform, Python, Linux, React.js",AWS Certified Cloud Practitioner,E-commerce Full Stack Web App,1,Cloud Engineer,40.2,0
+Sanjana Rao,7.39,"Machine Learning, Deep Learning, TensorFlow, SQL, PyTorch, Python",None,"Network Intrusion Detection System, Sales Performance Dashboard, Customer Churn Prediction App, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,50.5,0
+Kavya Bose,6.48,"Requirements Analysis, Excel, Business Communication, Pentesting","Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate","Sales Performance Dashboard, Portfolio Risk Analyzer",0,Business Analyst,34.0,0
+Rahul Bose,6.77,"SQL, MLOps, Python","TensorFlow Developer Certificate, Cisco Certified Network Associate (CCNA)",E-commerce Full Stack Web App,0,AI/ML Engineer,27.0,0
+Siddharth Reddy,6.84,"Kubernetes, Linux, Cloud Security, Terraform, AWS, Docker",None,Network Intrusion Detection System,0,Cloud Engineer,20.9,0
+Amit Das,8.05,"SQL, NumPy, Statistics, Pandas, R, Python, PyTorch, Agile",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Network Intrusion Detection System",1,Data Scientist,72.6,1
+Pooja Nair,8.15,"Docker, Cloud Security, Python, Linux, R","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate","E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,Cloud Engineer,53.6,0
+Tanvi Bose,9.42,"Power BI, Requirements Analysis, SQL, Pandas, Excel","IBM Data Science Professional, CompTIA Security+",Health Insurance Cost Predictor,0,Business Analyst,62.9,1
+Arjun Mishra,6.08,"Linux, Cloud Security, Kubernetes, AWS, Terraform, Bash","Oracle Certified Associate Java SE, Cisco Certified Network Associate (CCNA)","Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cloud Engineer,36.3,0
+Pooja Iyer,7.34,"Linux, Security+, Networking, Pentesting, Firewall",CompTIA Security+,"Smart Attendance System using Face Recognition, Sales Performance Dashboard, E-commerce Full Stack Web App",0,Cybersecurity Specialist,40.4,0
+Sneha Das,7.18,"Business Communication, Excel, Tableau, Power BI, SQL, Agile",Docker Certified Associate,"Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",0,Business Analyst,37.0,0
+Ishan Patel,9.28,"AWS, Linux, Docker",Certified ScrumMaster (CSM),None,0,Cloud Engineer,53.5,0
+Riya Jha,7.55,"PyTorch, NLP, MLOps, Deep Learning, TensorFlow, Business Communication",None,"Automated Cloud Infrastructure Setup, Customer Churn Prediction App",0,AI/ML Engineer,37.5,0
+Pooja Mehra,7.94,"SQL, Requirements Analysis, Business Communication, Excel, Agile, Power BI",Microsoft Certified: Azure Fundamentals,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Business Analyst,48.6,0
+Tanvi Choudhury,6.17,"Machine Learning, Deep Learning, NLP, SQL, Linux, Python",None,Real-time Chat Application,0,AI/ML Engineer,14.3,0
+Dev Sen,7.55,"Data Visualization, Excel, Tableau, Bash, TensorFlow",IBM Data Science Professional,"Sales Performance Dashboard, Automated Cloud Infrastructure Setup",1,Data Analyst,49.3,0
+Kavya Roy,8.18,"Python, Deep Learning, MLOps, Tableau",None,Portfolio Risk Analyzer,0,AI/ML Engineer,35.6,0
+Varun Das,8.79,"Agile, Power BI, Business Communication, Requirements Analysis, Machine Learning, Firewall",CompTIA Security+,"Network Intrusion Detection System, Health Insurance Cost Predictor",1,Business Analyst,76.4,1
+Sneha Mehra,7.62,"HTML/CSS, SQL, C++, Node.js, Java",Microsoft Certified: Azure Fundamentals,"Network Intrusion Detection System, Real-time Chat Application, Sentiment Analysis on Product Reviews",1,Software Developer,50.4,0
+Nikhil Singh,7.13,"SQL, Python, React.js, Java",None,Sales Performance Dashboard,0,Software Developer,22.2,0
+Rahul Reddy,8.84,"TensorFlow, MLOps, SQL, Machine Learning, Deep Learning, Python, React.js",None,Smart Attendance System using Face Recognition,0,AI/ML Engineer,43.2,0
+Siddharth Reddy,6.25,"Git, Python, React.js, Kubernetes, Machine Learning",Google Data Analytics Certificate,E-commerce Full Stack Web App,0,Software Developer,27.7,0
+Amit Iyer,8.27,"Data Visualization, NumPy, Pandas, Machine Learning, Python, R","IBM Data Science Professional, TensorFlow Developer Certificate",E-commerce Full Stack Web App,0,Data Scientist,62.1,1
+Rahul Iyer,9.47,"Networking, Pentesting, Firewall, Linux, Bash, SQL",None,"Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,64.7,1
+Arjun Roy,6.92,"PyTorch, TensorFlow, Machine Learning, React.js, Firewall",Docker Certified Associate,E-commerce Full Stack Web App,0,AI/ML Engineer,23.2,0
+Sanjana Patel,6.82,"Statistics, R, Python, NumPy",None,Sales Performance Dashboard,0,Data Scientist,26.2,0
+Amit Gupta,8.79,"Git, HTML/CSS, Python, JavaScript, C++, Java, SQL",None,E-commerce Full Stack Web App,1,Software Developer,59.7,1
+Rohan Nair,7.86,"Python, Cloud Security, Terraform",Certified ScrumMaster (CSM),Smart Attendance System using Face Recognition,1,Cloud Engineer,39.4,0
+Pooja Bose,7.97,"Power BI, Requirements Analysis, SQL, Java",None,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",1,Business Analyst,58.7,1
+Sneha Mishra,6.36,"Wireshark, Networking, Security+, Firewall, Pentesting, Cryptography, TensorFlow",CompTIA Security+,"Health Insurance Cost Predictor, Sales Performance Dashboard, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,35.1,0
+Aditi Iyer,6.5,"HTML/CSS, Node.js, Git, Python, C++, Requirements Analysis, Data Visualization",Cisco Certified Network Associate (CCNA),Sales Performance Dashboard,0,Software Developer,39.8,0
+Yash Das,6.36,"Data Visualization, Python, Pandas, Statistics, NumPy, R, Business Communication",AWS Certified Cloud Practitioner,Customer Churn Prediction App,1,Data Scientist,44.4,0
+Tanvi Roy,6.87,"Agile, Power BI, Excel, Firewall, HTML/CSS","Microsoft Certified: Azure Fundamentals, Docker Certified Associate, AWS Certified Cloud Practitioner","Sales Performance Dashboard, Portfolio Risk Analyzer",1,Business Analyst,56.4,1
+Varun Pillai,9.45,"Power BI, Tableau, Statistics, Python, Data Visualization, SQL, HTML/CSS, PyTorch",None,"Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup, Customer Churn Prediction App",1,Data Analyst,79.3,1
+Aditi Rao,8.35,"HTML/CSS, Java, React.js, SQL, Python, Networking",None,Customer Churn Prediction App,0,Software Developer,50.6,0
+Siddharth Mishra,8.95,"SQL, Python, Node.js, C++, React.js, JavaScript","CompTIA Security+, Oracle Certified Associate Java SE, Microsoft Certified: Azure Fundamentals",Customer Churn Prediction App,0,Software Developer,63.8,1
+Ishan Patel,6.88,"Business Communication, Excel, Agile, Cloud Security, NumPy",Google Data Analytics Certificate,Health Insurance Cost Predictor,0,Business Analyst,40.4,0
+Diya Jha,7.7,"Power BI, SQL, Data Visualization, Excel, Statistics, Python, AWS",IBM Data Science Professional,"Customer Churn Prediction App, Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews",0,Data Analyst,54.9,0
+Arjun Kumar,7.31,"Power BI, Statistics, Tableau, SQL",Certified ScrumMaster (CSM),"Smart Attendance System using Face Recognition, Sales Performance Dashboard, Health Insurance Cost Predictor, Network Intrusion Detection System",0,Data Analyst,48.6,0
+Ishan Sharma,8.22,"Business Communication, Excel, Requirements Analysis, Agile, Tableau, NLP",Certified ScrumMaster (CSM),"Real-time Chat Application, Health Insurance Cost Predictor",1,Business Analyst,60.6,1
+Siddharth Pillai,8.16,"Cloud Security, AWS, Linux, Docker, Business Communication",AWS Certified Cloud Practitioner,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Cloud Engineer,41.3,0
+Dev Gupta,9.39,"R, Pandas, Machine Learning, NumPy, Wireshark, Power BI",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,Data Scientist,65.0,1
+Arjun Sen,8.93,"Tableau, Power BI, SQL, Data Visualization, Statistics, Python, Cryptography",None,Health Insurance Cost Predictor,0,Data Analyst,49.4,0
+Ananya Sen,8.76,"AWS, Terraform, Linux, Kubernetes, Docker, Power BI",Docker Certified Associate,"Real-time Chat Application, Portfolio Risk Analyzer",1,Cloud Engineer,57.2,1
+Rahul Roy,9.58,"Terraform, Bash, Kubernetes, Docker",AWS Certified Cloud Practitioner,Smart Attendance System using Face Recognition,1,Cloud Engineer,71.1,1
+Pooja Joshi,9.53,"Tableau, Power BI, Business Communication",None,"Health Insurance Cost Predictor, Network Intrusion Detection System",0,Business Analyst,50.1,0
+Arjun Nair,7.51,"Java, C++, Git, R",CompTIA Security+,Customer Churn Prediction App,0,Software Developer,34.8,0
+Arjun Mehra,9.17,"MLOps, Deep Learning, Python, AWS, Pentesting","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM)","Automated Cloud Infrastructure Setup, Real-time Chat Application",0,AI/ML Engineer,68.2,1
+Aditi Verma,9.34,"Deep Learning, Python, MLOps, AWS, Data Visualization",None,Smart Attendance System using Face Recognition,0,AI/ML Engineer,42.0,0
+Siddharth Das,6.1,"Power BI, Requirements Analysis, Agile, Linux","Cisco Certified Network Associate (CCNA), TensorFlow Developer Certificate","Sentiment Analysis on Product Reviews, Network Intrusion Detection System, Portfolio Risk Analyzer",0,Business Analyst,38.6,0
+Amit Jha,7.64,"Data Visualization, NumPy, Pandas",IBM Data Science Professional,Network Intrusion Detection System,1,Data Scientist,49.7,0
+Ananya Nair,9.73,"Cryptography, Firewall, Security+, Wireshark",Oracle Certified Associate Java SE,E-commerce Full Stack Web App,0,Cybersecurity Specialist,66.4,1
+Sneha Kumar,6.49,"TensorFlow, PyTorch, Machine Learning, Python, MLOps, Networking, Security+",Certified ScrumMaster (CSM),Sales Performance Dashboard,0,AI/ML Engineer,26.0,0
+Rahul Joshi,7.72,"NLP, TensorFlow, Python, Deep Learning, SQL, MLOps, Networking","Certified ScrumMaster (CSM), Cisco Certified Network Associate (CCNA), IBM Data Science Professional",Smart Attendance System using Face Recognition,1,AI/ML Engineer,66.0,1
+Amit Iyer,6.55,"Machine Learning, NumPy, Pandas, Data Visualization, SQL, Deep Learning, Agile","IBM Data Science Professional, CompTIA Security+",E-commerce Full Stack Web App,0,Data Scientist,39.5,0
+Dev Gupta,8.06,"Wireshark, Pentesting, Linux, PyTorch, Pandas",CompTIA Security+,Health Insurance Cost Predictor,0,Cybersecurity Specialist,52.9,0
+Pooja Roy,8.48,"Business Communication, SQL, Requirements Analysis, Tableau, Agile","Microsoft Certified: Azure Fundamentals, Docker Certified Associate",Network Intrusion Detection System,0,Business Analyst,50.9,0
+Ananya Patel,6.99,"Tableau, Excel, Data Visualization, Statistics, SQL, Power BI","IBM Data Science Professional, CompTIA Security+, Docker Certified Associate",Network Intrusion Detection System,0,Data Analyst,44.3,0
+Amit Kumar,8.36,"Security+, Networking, Pentesting",Google Data Analytics Certificate,"Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition, E-commerce Full Stack Web App, Real-time Chat Application",0,Cybersecurity Specialist,57.6,1
+Aditi Rao,8.54,"JavaScript, Java, C++, MLOps, Bash",None,"Customer Churn Prediction App, Portfolio Risk Analyzer",0,Software Developer,40.5,0
+Ishan Bose,7.14,"Git, Java, C++, Python, SQL, JavaScript, Security+",None,None,1,Software Developer,43.4,0
+Dev Bose,6.26,"JavaScript, Git, Node.js, Wireshark, Firewall",Certified ScrumMaster (CSM),"Automated Cloud Infrastructure Setup, Sales Performance Dashboard, Real-time Chat Application",0,Software Developer,22.7,0
+Pooja Singh,7.37,"Excel, Python, Statistics, SQL",IBM Data Science Professional,None,0,Data Analyst,37.2,0
+Siddharth Sharma,9.68,"Linux, Wireshark, Cryptography","CompTIA Security+, IBM Data Science Professional, Docker Certified Associate","Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,72.9,1
+Kavya Rao,6.87,"MLOps, TensorFlow, Machine Learning, SQL, Python, Wireshark",None,None,0,AI/ML Engineer,21.6,0
+Nikhil Das,9.51,"Pentesting, Linux, Security+, Wireshark, C++",CompTIA Security+,E-commerce Full Stack Web App,0,Cybersecurity Specialist,64.5,1
+Yash Verma,6.16,"Tableau, Statistics, Power BI, Data Visualization, Excel, HTML/CSS, Wireshark","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals, Docker Certified Associate","Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup, Real-time Chat Application",0,Data Analyst,51.2,0
+Tanvi Jha,6.63,"Security+, Linux, Cryptography, Business Communication",CompTIA Security+,"Real-time Chat Application, Health Insurance Cost Predictor",0,Cybersecurity Specialist,36.4,0
+Ishan Jha,8.26,"Business Communication, Requirements Analysis, Tableau, Node.js","Google Data Analytics Certificate, Oracle Certified Associate Java SE",Real-time Chat Application,0,Business Analyst,55.3,1
+Siddharth Sen,9.43,"JavaScript, SQL, Git, Firewall",TensorFlow Developer Certificate,"E-commerce Full Stack Web App, Real-time Chat Application, Portfolio Risk Analyzer",0,Software Developer,52.5,0
+Tanvi Kumar,7.7,"Statistics, Python, Tableau, Data Visualization, R, TensorFlow","IBM Data Science Professional, Oracle Certified Associate Java SE, Google Data Analytics Certificate","Customer Churn Prediction App, E-commerce Full Stack Web App",0,Data Analyst,56.8,1
+Sanjana Sen,8.41,"Linux, Wireshark, Firewall, Networking, SQL",CompTIA Security+,"E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews",0,Cybersecurity Specialist,51.2,0
+Yash Bose,8.71,"R, Pandas, Machine Learning, Python, Statistics, SQL, Power BI","IBM Data Science Professional, Cisco Certified Network Associate (CCNA)","Real-time Chat Application, Sentiment Analysis on Product Reviews",0,Data Scientist,68.4,1
+Sanjana Sen,8.65,"Python, Kubernetes, AWS, Terraform, Linux, Pandas","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM)","Network Intrusion Detection System, Portfolio Risk Analyzer",0,Cloud Engineer,51.7,0
+Tanvi Verma,8.29,"React.js, SQL, Python, Java, Node.js","TensorFlow Developer Certificate, AWS Certified Cloud Practitioner","E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,Software Developer,46.4,0
+Aditi Iyer,9.73,"Statistics, R, Data Visualization, Machine Learning, Python",IBM Data Science Professional,"Real-time Chat Application, Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",1,Data Scientist,71.7,1
+Riya Sharma,6.91,"Deep Learning, TensorFlow, Machine Learning, SQL, Python, MLOps, Kubernetes, R",None,None,0,AI/ML Engineer,39.1,0
+Amit Joshi,9.23,"SQL, C++, HTML/CSS, React.js, Requirements Analysis, Agile",TensorFlow Developer Certificate,None,0,Software Developer,61.8,1
+Sanjana Rao,7.61,"Wireshark, Networking, Pentesting, Firewall, Docker",CompTIA Security+,"Network Intrusion Detection System, Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,48.4,0
+Siddharth Gupta,9.37,"NumPy, R, Machine Learning, SQL, Data Visualization, Python, Tableau, Statistics",IBM Data Science Professional,"Portfolio Risk Analyzer, E-commerce Full Stack Web App, Health Insurance Cost Predictor, Network Intrusion Detection System",0,Data Scientist,65.6,1
+Rohan Nair,9.03,"Tableau, Business Communication, Excel, Requirements Analysis, Power BI, Agile, Java",Cisco Certified Network Associate (CCNA),"Customer Churn Prediction App, Portfolio Risk Analyzer",0,Business Analyst,64.9,1
+Diya Sharma,6.3,"NLP, Deep Learning, SQL, Agile",TensorFlow Developer Certificate,Customer Churn Prediction App,0,AI/ML Engineer,12.4,0
+Sanjana Pillai,9.58,"C++, Node.js, Java, Statistics",Microsoft Certified: Azure Fundamentals,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",1,Software Developer,77.0,1
+Varun Mishra,8.58,"R, Data Visualization, Statistics",Microsoft Certified: Azure Fundamentals,"Portfolio Risk Analyzer, E-commerce Full Stack Web App, Customer Churn Prediction App",0,Data Scientist,51.4,0
+Pooja Pillai,7.01,"Node.js, HTML/CSS, Git, Machine Learning",None,"Network Intrusion Detection System, Automated Cloud Infrastructure Setup",1,Software Developer,47.8,0
+Amit Reddy,8.93,"Docker, Terraform, AWS, Bash, Kubernetes, Pentesting",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, Health Insurance Cost Predictor",0,Cloud Engineer,53.4,0
+Sneha Kumar,7.37,"NLP, TensorFlow, Deep Learning, MLOps, SQL",None,None,0,AI/ML Engineer,20.3,0
+Pooja Das,9.16,"SQL, Statistics, Python, Pandas, Machine Learning",IBM Data Science Professional,"Customer Churn Prediction App, Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup, Network Intrusion Detection System",0,Data Scientist,66.3,1
+Aditi Reddy,9.23,"Java, SQL, HTML/CSS, Bash, Security+",None,Portfolio Risk Analyzer,0,Software Developer,49.9,0
+Pooja Iyer,6.18,"Kubernetes, Linux, Cloud Security, Bash, Terraform, Python, React.js, MLOps",None,None,0,Cloud Engineer,17.9,0
+Ananya Sharma,6.28,"Cloud Security, Linux, Docker, Terraform, Business Communication",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, Health Insurance Cost Predictor",0,Cloud Engineer,20.3,0
+Amit Patel,9.7,"NumPy, Data Visualization, Python, SQL, Statistics, Machine Learning, Git, Cloud Security",IBM Data Science Professional,None,0,Data Scientist,72.0,1
+Amit Kumar,6.03,"Security+, Networking, Pentesting, Agile, Python",None,"Sales Performance Dashboard, Sentiment Analysis on Product Reviews",0,Cybersecurity Specialist,16.5,0
+Kavya Mehra,9.52,"NumPy, Python, Pandas, R, Statistics, Pentesting",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard, Customer Churn Prediction App",1,Data Scientist,87.0,1
+Aditi Singh,8.34,"MLOps, TensorFlow, Machine Learning, PyTorch, Python, Deep Learning, Security+, Pentesting",IBM Data Science Professional,Real-time Chat Application,0,AI/ML Engineer,45.1,0
+Varun Nair,6.09,"Linux, Docker, AWS, Cloud Security, JavaScript",AWS Certified Cloud Practitioner,"E-commerce Full Stack Web App, Network Intrusion Detection System, Smart Attendance System using Face Recognition",1,Cloud Engineer,31.1,0
+Nikhil Patel,8.4,"Agile, Requirements Analysis, Tableau, Excel, React.js",None,"Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews, Network Intrusion Detection System",0,Business Analyst,45.9,0
+Riya Patel,7.42,"Machine Learning, Python, SQL, Wireshark, Pentesting",IBM Data Science Professional,Health Insurance Cost Predictor,1,Data Scientist,40.6,0
+Aarav Sen,8.97,"Data Visualization, R, Python, PyTorch, NLP",IBM Data Science Professional,Smart Attendance System using Face Recognition,0,Data Scientist,61.8,1
+Tanvi Singh,9.25,"SQL, Tableau, Business Communication","Microsoft Certified: Azure Fundamentals, IBM Data Science Professional",Real-time Chat Application,0,Business Analyst,63.8,1
+Riya Iyer,9.38,"Git, Java, Node.js, Python, Security+, Kubernetes",TensorFlow Developer Certificate,"Sentiment Analysis on Product Reviews, Sales Performance Dashboard, Portfolio Risk Analyzer",0,Software Developer,60.4,1
+Varun Das,8.79,"Terraform, Bash, Cloud Security, Python, AWS, Linux",IBM Data Science Professional,Portfolio Risk Analyzer,0,Cloud Engineer,60.3,1
+Sanjana Sharma,8.07,"Power BI, Excel, Agile, SQL, Statistics","Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA), TensorFlow Developer Certificate","Portfolio Risk Analyzer, Customer Churn Prediction App",0,Business Analyst,65.3,1
+Yash Reddy,9.34,"Statistics, NumPy, Data Visualization, R, Machine Learning, Python, Kubernetes",IBM Data Science Professional,"Sales Performance Dashboard, Real-time Chat Application",1,Data Scientist,66.0,1
+Yash Roy,6.37,"Machine Learning, Python, Deep Learning, SQL, NLP, TensorFlow",Certified ScrumMaster (CSM),Automated Cloud Infrastructure Setup,0,AI/ML Engineer,36.4,0
+Arjun Mishra,9.6,"R, Data Visualization, Pandas, SQL, NLP, React.js","Microsoft Certified: Azure Fundamentals, Docker Certified Associate, CompTIA Security+",Health Insurance Cost Predictor,0,Data Scientist,78.5,1
+Aditi Das,7.11,"SQL, PyTorch, Deep Learning, Machine Learning, MLOps, TensorFlow",Google Data Analytics Certificate,Network Intrusion Detection System,0,AI/ML Engineer,43.3,0
+Sanjana Nair,6.85,"React.js, Java, JavaScript, HTML/CSS, Kubernetes, Business Communication","Microsoft Certified: Azure Fundamentals, Oracle Certified Associate Java SE, Google Data Analytics Certificate","Automated Cloud Infrastructure Setup, Customer Churn Prediction App",0,Software Developer,38.0,0
+Diya Singh,8.8,"Cloud Security, AWS, Linux, Python, Tableau, Firewall","CompTIA Security+, Microsoft Certified: Azure Fundamentals, Google Data Analytics Certificate","Smart Attendance System using Face Recognition, Customer Churn Prediction App",1,Cloud Engineer,80.7,1
+Riya Choudhury,7.1,"Cryptography, Linux, Networking, Firewall, Security+, Pentesting, Business Communication, Cloud Security",CompTIA Security+,"Real-time Chat Application, Sentiment Analysis on Product Reviews",1,Cybersecurity Specialist,62.7,1
+Amit Nair,9.36,"Excel, Business Communication, Power BI, Tableau, React.js",AWS Certified Cloud Practitioner,None,0,Business Analyst,55.8,1
+Arjun Jha,6.71,"PyTorch, TensorFlow, Python, Deep Learning",AWS Certified Cloud Practitioner,Customer Churn Prediction App,1,AI/ML Engineer,26.6,0
+Siddharth Sharma,9.77,"NumPy, SQL, Python",None,Automated Cloud Infrastructure Setup,1,Data Scientist,69.5,1
+Riya Pillai,7.05,"Data Visualization, R, Pandas, Python, Machine Learning","IBM Data Science Professional, Cisco Certified Network Associate (CCNA)",E-commerce Full Stack Web App,0,Data Scientist,40.2,0
+Nikhil Gupta,8.88,"Business Communication, Tableau, SQL, Requirements Analysis, Excel, Agile, Java",IBM Data Science Professional,"E-commerce Full Stack Web App, Real-time Chat Application",0,Business Analyst,58.2,1
+Sneha Bose,7.09,"Agile, Requirements Analysis, SQL, Docker, Deep Learning",Certified ScrumMaster (CSM),"Real-time Chat Application, Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Business Analyst,45.6,0
+Kavya Jha,8.76,"Excel, Agile, Business Communication, Requirements Analysis, Power BI, SQL, Firewall",None,Sales Performance Dashboard,0,Business Analyst,47.7,0
+Aarav Mehra,7.74,"Excel, SQL, Python, Power BI, Tableau, Wireshark, MLOps",Docker Certified Associate,"Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews, Sales Performance Dashboard",0,Data Analyst,59.5,1
+Nikhil Sharma,7.94,"Python, Deep Learning, MLOps, Terraform",None,"Real-time Chat Application, Automated Cloud Infrastructure Setup",1,AI/ML Engineer,51.7,0
+Aarav Choudhury,6.2,"Linux, Cryptography, Pentesting, Firewall, Networking","CompTIA Security+, Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate",Smart Attendance System using Face Recognition,1,Cybersecurity Specialist,35.5,0
+Rahul Kumar,9.79,"Tableau, Business Communication, Power BI, Requirements Analysis, Java, TensorFlow",CompTIA Security+,"Network Intrusion Detection System, Sales Performance Dashboard",0,Business Analyst,71.3,1
+Nikhil Joshi,6.72,"Wireshark, Pentesting, Linux, Machine Learning","TensorFlow Developer Certificate, IBM Data Science Professional",Smart Attendance System using Face Recognition,1,Cybersecurity Specialist,49.4,0
+Riya Gupta,8.09,"Power BI, Tableau, SQL, Excel","Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate","Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,Business Analyst,43.7,0
+Amit Jha,9.6,"R, NumPy, Data Visualization",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",0,Data Scientist,59.3,1
+Ananya Gupta,9.33,"Python, PyTorch, TensorFlow, MLOps, SQL, AWS",Docker Certified Associate,"E-commerce Full Stack Web App, Health Insurance Cost Predictor",1,AI/ML Engineer,81.0,1
+Ishan Patel,6.6,"Firewall, Cryptography, Security+, Pentesting, Linux, Wireshark, Docker, C++",CompTIA Security+,E-commerce Full Stack Web App,0,Cybersecurity Specialist,34.4,0
+Aarav Kumar,6.82,"Machine Learning, Statistics, SQL, R","IBM Data Science Professional, Oracle Certified Associate Java SE",None,1,Data Scientist,40.7,0
+Ananya Kumar,9.58,"Python, NLP, TensorFlow, Deep Learning, Machine Learning, MLOps, JavaScript, Pandas","TensorFlow Developer Certificate, Cisco Certified Network Associate (CCNA)",None,0,AI/ML Engineer,60.6,1
+Kavya Pillai,8.47,"Deep Learning, Python, TensorFlow, SQL, MLOps, Agile","Certified ScrumMaster (CSM), Google Data Analytics Certificate, Docker Certified Associate",Network Intrusion Detection System,0,AI/ML Engineer,54.7,0
+Riya Patel,6.3,"Networking, Linux, Pentesting, Security+, Wireshark, Cryptography, AWS, Terraform",CompTIA Security+,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",1,Cybersecurity Specialist,46.6,0
+Nikhil Patel,6.61,"Pentesting, Cryptography, Wireshark",CompTIA Security+,E-commerce Full Stack Web App,1,Cybersecurity Specialist,24.2,0
+Amit Roy,6.93,"Python, Machine Learning, NLP, PyTorch, Deep Learning",None,"Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,AI/ML Engineer,28.1,0
+Rahul Jha,8.26,"Tableau, Python, Data Visualization, SQL, Statistics",IBM Data Science Professional,"E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",1,Data Analyst,61.5,1
+Arjun Roy,8.92,"React.js, C++, Python, HTML/CSS",None,"Sentiment Analysis on Product Reviews, E-commerce Full Stack Web App, Network Intrusion Detection System, Health Insurance Cost Predictor",1,Software Developer,65.6,1
+Pooja Iyer,8.34,"Excel, Tableau, Requirements Analysis, Security+, MLOps",None,"Network Intrusion Detection System, Portfolio Risk Analyzer, Customer Churn Prediction App, Health Insurance Cost Predictor",0,Business Analyst,50.6,0
+Aditi Reddy,6.58,"Terraform, AWS, Bash, Docker, Machine Learning, Power BI","AWS Certified Cloud Practitioner, Microsoft Certified: Azure Fundamentals","E-commerce Full Stack Web App, Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",1,Cloud Engineer,49.3,0
+Sanjana Bose,6.88,"SQL, HTML/CSS, Git, NLP, Networking","IBM Data Science Professional, Docker Certified Associate",Portfolio Risk Analyzer,1,Software Developer,55.2,1
+Kavya Bose,7.78,"Python, Java, SQL, Node.js, JavaScript, HTML/CSS, NumPy, R","Docker Certified Associate, Cisco Certified Network Associate (CCNA)","Real-time Chat Application, E-commerce Full Stack Web App, Customer Churn Prediction App, Automated Cloud Infrastructure Setup",0,Software Developer,69.4,1
+Tanvi Singh,9.74,"Wireshark, Pentesting, Firewall, Networking, Kubernetes, AWS","CompTIA Security+, AWS Certified Cloud Practitioner","Sales Performance Dashboard, Customer Churn Prediction App, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,68.4,1
+Nikhil Kumar,7.9,"Tableau, Python, SQL, Power BI, Machine Learning",None,"Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Data Analyst,35.2,0
+Ishan Iyer,6.17,"Python, Git, JavaScript, React.js, Machine Learning",AWS Certified Cloud Practitioner,None,0,Software Developer,12.2,0
+Amit Reddy,8.05,"HTML/CSS, React.js, JavaScript, C++, Node.js, R, Deep Learning",None,"E-commerce Full Stack Web App, Real-time Chat Application",0,Software Developer,55.3,1
+Diya Singh,7.9,"Excel, Business Communication, SQL, Agile, Requirements Analysis, Power BI, Wireshark, C++",None,Network Intrusion Detection System,1,Business Analyst,51.5,0
+Diya Rao,7.6,"C++, Node.js, Python, React.js, Java, TensorFlow",None,None,0,Software Developer,35.2,0
+Pooja Choudhury,8.97,"Data Visualization, Statistics, SQL, Python, Power BI, Excel, MLOps",None,Smart Attendance System using Face Recognition,0,Data Analyst,61.4,1
+Dev Choudhury,6.32,"AWS, Docker, Linux",AWS Certified Cloud Practitioner,E-commerce Full Stack Web App,0,Cloud Engineer,18.9,0
+Varun Rao,7.82,"SQL, Power BI, Excel, Agile, React.js",Microsoft Certified: Azure Fundamentals,Real-time Chat Application,0,Business Analyst,37.7,0
+Rahul Bose,8.99,"Statistics, SQL, Power BI, Tableau, Python, Docker, Agile",IBM Data Science Professional,E-commerce Full Stack Web App,0,Data Analyst,61.7,1
+Riya Verma,8.31,"Excel, Data Visualization, Tableau","IBM Data Science Professional, Certified ScrumMaster (CSM)","Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",1,Data Analyst,61.3,1
+Sneha Jha,6.72,"SQL, Java, C++","AWS Certified Cloud Practitioner, Docker Certified Associate","E-commerce Full Stack Web App, Real-time Chat Application",0,Software Developer,40.6,0
+Ananya Mishra,6.25,"Agile, Excel, Requirements Analysis, Tableau, Power BI",AWS Certified Cloud Practitioner,"Portfolio Risk Analyzer, Health Insurance Cost Predictor",0,Business Analyst,17.7,0
+Diya Joshi,8.67,"Excel, Python, Tableau, SQL, Data Visualization",None,"Health Insurance Cost Predictor, Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Data Analyst,48.6,0
+Yash Bose,8.88,"Power BI, Agile, SQL, Tableau","Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA)","Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,Business Analyst,51.1,0
+Dev Verma,7.59,"JavaScript, C++, Node.js, React.js",None,Smart Attendance System using Face Recognition,0,Software Developer,39.8,0
+Nikhil Mehra,7.1,"R, Pandas, Statistics, SQL, Python, Power BI, Git",IBM Data Science Professional,Smart Attendance System using Face Recognition,0,Data Scientist,38.4,0
+Aditi Reddy,6.79,"Networking, Firewall, Security+, Pentesting, Cryptography",CompTIA Security+,Customer Churn Prediction App,0,Cybersecurity Specialist,33.1,0
+Amit Kumar,9.03,"Pandas, SQL, R, Statistics",None,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",0,Data Scientist,55.2,1
+Pooja Choudhury,6.01,"Cloud Security, AWS, Linux, Bash, Kubernetes, Python, Excel",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, Real-time Chat Application, Customer Churn Prediction App",0,Cloud Engineer,43.0,0
+Ananya Pillai,8.33,"C++, Node.js, SQL, JavaScript, Java, Git, Statistics","Oracle Certified Associate Java SE, AWS Certified Cloud Practitioner","Smart Attendance System using Face Recognition, Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews",0,Software Developer,61.0,1
+Ishan Reddy,9.33,"Firewall, Security+, Cryptography, Linux, Networking",CompTIA Security+,E-commerce Full Stack Web App,0,Cybersecurity Specialist,55.8,1
+Riya Bose,8.28,"PyTorch, Machine Learning, TensorFlow, MLOps, SQL, Power BI",IBM Data Science Professional,"Portfolio Risk Analyzer, Real-time Chat Application",0,AI/ML Engineer,60.1,1
+Tanvi Singh,6.87,"Java, JavaScript, React.js, Node.js, SQL, Power BI",None,"Real-time Chat Application, Sentiment Analysis on Product Reviews",0,Software Developer,28.3,0
+Dev Joshi,6.55,"Firewall, Linux, Pentesting, Cryptography, Wireshark, Cloud Security",CompTIA Security+,"Sales Performance Dashboard, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,48.6,0
+Pooja Reddy,8.34,"Python, NumPy, Data Visualization","IBM Data Science Professional, Google Data Analytics Certificate, AWS Certified Cloud Practitioner",None,0,Data Scientist,55.5,1
+Ishan Nair,8.52,"Terraform, Kubernetes, Docker, Linux, Python, Cloud Security, Statistics",AWS Certified Cloud Practitioner,Sales Performance Dashboard,1,Cloud Engineer,70.3,1
+Kavya Bose,8.4,"NLP, SQL, PyTorch, Machine Learning, Python, MLOps, Bash","Google Data Analytics Certificate, Certified ScrumMaster (CSM), Docker Certified Associate","Portfolio Risk Analyzer, Network Intrusion Detection System, Smart Attendance System using Face Recognition",1,AI/ML Engineer,85.9,1
+Rahul Patel,8.87,"Python, SQL, TensorFlow, Requirements Analysis, Wireshark",IBM Data Science Professional,"Real-time Chat Application, Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,57.6,1
+Kavya Patel,9.79,"SQL, Excel, Agile, Requirements Analysis, Tableau",None,Smart Attendance System using Face Recognition,0,Business Analyst,60.0,1
+Pooja Choudhury,7.69,"Node.js, Java, C++, SQL, Python",AWS Certified Cloud Practitioner,None,0,Software Developer,43.0,0
+Diya Bose,9.49,"Git, C++, Node.js, JavaScript, React.js, Excel, Cryptography","Oracle Certified Associate Java SE, Microsoft Certified: Azure Fundamentals, TensorFlow Developer Certificate",None,1,Software Developer,81.6,1
+Pooja Rao,7.43,"JavaScript, SQL, Git, HTML/CSS, Python",None,Smart Attendance System using Face Recognition,0,Software Developer,23.0,0
+Nikhil Rao,6.25,"Python, Machine Learning, PyTorch, Git, Terraform",Google Data Analytics Certificate,Network Intrusion Detection System,0,AI/ML Engineer,20.8,0
+Varun Sharma,7.27,"Bash, Kubernetes, Terraform","AWS Certified Cloud Practitioner, IBM Data Science Professional",Automated Cloud Infrastructure Setup,1,Cloud Engineer,37.6,0
+Sanjana Gupta,8.53,"Agile, Business Communication, Tableau, SQL, Data Visualization",Cisco Certified Network Associate (CCNA),"Smart Attendance System using Face Recognition, Real-time Chat Application",1,Business Analyst,53.8,0
+Riya Jha,8.39,"JavaScript, SQL, React.js, Node.js, Business Communication",Cisco Certified Network Associate (CCNA),"Network Intrusion Detection System, Real-time Chat Application",0,Software Developer,54.3,0
+Aditi Joshi,6.95,"Linux, Wireshark, Security+, Cryptography, AWS","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals","Automated Cloud Infrastructure Setup, Customer Churn Prediction App",1,Cybersecurity Specialist,51.7,0
+Nikhil Sen,7.89,"R, Statistics, Machine Learning, SQL, Python, Pandas, Bash",IBM Data Science Professional,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",0,Data Scientist,45.3,0
+Yash Sharma,8.48,"Deep Learning, SQL, PyTorch, Docker, JavaScript",None,"Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",0,AI/ML Engineer,42.0,0
+Ananya Kumar,8.51,"Excel, SQL, Statistics","IBM Data Science Professional, Certified ScrumMaster (CSM)","Real-time Chat Application, Network Intrusion Detection System",0,Data Analyst,49.5,0
+Pooja Sen,6.16,"Excel, Tableau, SQL, Business Communication, Agile, C++",None,"Smart Attendance System using Face Recognition, Network Intrusion Detection System",0,Business Analyst,25.5,0
+Rohan Pillai,7.53,"SQL, Machine Learning, Python, MLOps, PyTorch, Deep Learning",Docker Certified Associate,E-commerce Full Stack Web App,0,AI/ML Engineer,42.5,0
+Kavya Mishra,6.96,"Linux, AWS, Terraform, Kubernetes, Docker, Python, C++","AWS Certified Cloud Practitioner, Docker Certified Associate",None,0,Cloud Engineer,40.5,0
+Arjun Gupta,8.12,"Linux, Cloud Security, Docker, Terraform","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",None,1,Cloud Engineer,60.6,1
+Kavya Kumar,6.56,"PyTorch, SQL, TensorFlow, MLOps, Deep Learning, Python, Statistics",None,None,0,AI/ML Engineer,31.2,0
+Ishan Choudhury,8.88,"Cryptography, Wireshark, Networking, Pentesting, Linux, C++",Oracle Certified Associate Java SE,"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",0,Cybersecurity Specialist,57.8,1
+Varun Sharma,6.81,"Python, Kubernetes, Linux, Docker, Bash, HTML/CSS",Docker Certified Associate,"Health Insurance Cost Predictor, Customer Churn Prediction App, Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Cloud Engineer,43.4,0
+Kavya Rao,8.02,"Tableau, Data Visualization, Excel, Statistics, Power BI, Python, JavaScript",IBM Data Science Professional,"Real-time Chat Application, Network Intrusion Detection System",1,Data Analyst,67.9,1
+Diya Rao,6.07,"Wireshark, Security+, Firewall",CompTIA Security+,"Real-time Chat Application, Sentiment Analysis on Product Reviews",1,Cybersecurity Specialist,33.9,0
+Arjun Bose,7.19,"Kubernetes, Bash, Python, Cloud Security, Linux",Microsoft Certified: Azure Fundamentals,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Cloud Engineer,45.5,0
+Siddharth Sharma,7.63,"AWS, Kubernetes, Terraform, Linux, Bash, Pentesting",AWS Certified Cloud Practitioner,"Smart Attendance System using Face Recognition, Health Insurance Cost Predictor, Sales Performance Dashboard",1,Cloud Engineer,48.5,0
+Dev Joshi,9.31,"Tableau, SQL, Business Communication",None,Health Insurance Cost Predictor,0,Business Analyst,51.9,0
+Nikhil Bose,9.28,"TensorFlow, Python, NLP, MLOps, Deep Learning, HTML/CSS",None,"E-commerce Full Stack Web App, Customer Churn Prediction App",0,AI/ML Engineer,63.5,1
+Siddharth Iyer,8.78,"Python, Linux, Terraform, Docker",None,None,0,Cloud Engineer,39.2,0
+Sanjana Nair,8.63,"NumPy, SQL, Python, Machine Learning, Pandas, Terraform","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals","Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Data Scientist,64.2,1
+Arjun Mehra,8.06,"Linux, AWS, Kubernetes, Bash, Cloud Security, Docker, Security+, Deep Learning",None,"Sales Performance Dashboard, Automated Cloud Infrastructure Setup",1,Cloud Engineer,64.1,1
+Rohan Das,6.49,"R, Pandas, Machine Learning, Data Visualization, Kubernetes",IBM Data Science Professional,"Real-time Chat Application, Network Intrusion Detection System, Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",1,Data Scientist,51.8,0
+Diya Kumar,8.61,"SQL, Statistics, Python, Tableau, Data Visualization, NumPy",Cisco Certified Network Associate (CCNA),Health Insurance Cost Predictor,0,Data Analyst,42.1,0
+Riya Mehra,9.05,"Networking, Cryptography, Firewall, Linux, Cloud Security, Tableau",Google Data Analytics Certificate,"Sentiment Analysis on Product Reviews, E-commerce Full Stack Web App",0,Cybersecurity Specialist,61.7,1
+Dev Nair,8.33,"Git, Node.js, HTML/CSS, C++, Java, Pentesting",Oracle Certified Associate Java SE,Health Insurance Cost Predictor,0,Software Developer,56.7,1
+Ananya Pillai,6.65,"Agile, Requirements Analysis, Business Communication, Power BI, Excel",Oracle Certified Associate Java SE,"Sales Performance Dashboard, Portfolio Risk Analyzer",0,Business Analyst,41.5,0
+Dev Joshi,6.64,"Power BI, SQL, Excel, Tableau, Python, NumPy, Terraform",Cisco Certified Network Associate (CCNA),"Smart Attendance System using Face Recognition, Network Intrusion Detection System, E-commerce Full Stack Web App",0,Data Analyst,49.8,0
+Ananya Joshi,7.52,"Power BI, Tableau, Excel, AWS, Pandas",None,"Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,Business Analyst,36.2,0
+Amit Iyer,7.41,"Tableau, SQL, Agile, Excel, Terraform",TensorFlow Developer Certificate,"Customer Churn Prediction App, Sales Performance Dashboard",0,Business Analyst,49.0,0
+Rahul Jha,9.22,"Data Visualization, Excel, Python",IBM Data Science Professional,"Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",1,Data Analyst,61.6,1
+Nikhil Sharma,6.53,"Business Communication, Power BI, Excel",None,"Portfolio Risk Analyzer, Network Intrusion Detection System, Customer Churn Prediction App",0,Business Analyst,32.1,0
+Sneha Verma,6.18,"Python, SQL, Data Visualization, Statistics, React.js","IBM Data Science Professional, Certified ScrumMaster (CSM), TensorFlow Developer Certificate","Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Data Analyst,38.0,0
+Dev Das,6.37,"Power BI, Agile, SQL, Requirements Analysis, Tableau","TensorFlow Developer Certificate, IBM Data Science Professional","Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Business Analyst,33.0,0
+Dev Iyer,9.71,"Linux, Networking, Cryptography, Firewall, Wireshark, C++, SQL",CompTIA Security+,"Customer Churn Prediction App, Sales Performance Dashboard, Network Intrusion Detection System",0,Cybersecurity Specialist,76.0,1
+Siddharth Rao,9.41,"Statistics, SQL, Tableau, Power BI, Excel, Python","CompTIA Security+, Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate","Network Intrusion Detection System, Smart Attendance System using Face Recognition, Customer Churn Prediction App",0,Data Analyst,79.9,1
+Aarav Sharma,8.32,"Data Visualization, R, Pandas",IBM Data Science Professional,"Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor",0,Data Scientist,43.9,0
+Amit Sharma,9.38,"NumPy, Data Visualization, SQL, Machine Learning, Statistics, C++, Power BI","IBM Data Science Professional, AWS Certified Cloud Practitioner",Real-time Chat Application,0,Data Scientist,74.9,1
+Arjun Nair,7.61,"Networking, Cryptography, Firewall",CompTIA Security+,"Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,33.7,0
+Arjun Das,9.76,"React.js, Java, JavaScript, C++, Python, Git, Deep Learning","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate","Sales Performance Dashboard, Network Intrusion Detection System, Health Insurance Cost Predictor, Customer Churn Prediction App",0,Software Developer,78.7,1
+Tanvi Gupta,6.34,"Machine Learning, Statistics, Pandas, Wireshark",IBM Data Science Professional,Portfolio Risk Analyzer,0,Data Scientist,18.5,0
+Tanvi Mehra,8.29,"Tableau, Business Communication, SQL, Excel, Agile, Requirements Analysis, PyTorch","Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals","Health Insurance Cost Predictor, Network Intrusion Detection System, Real-time Chat Application",0,Business Analyst,54.2,0
+Tanvi Das,8.28,"Excel, Tableau, Python, Statistics, Data Visualization, Power BI, Deep Learning",None,"Customer Churn Prediction App, Network Intrusion Detection System",1,Data Analyst,58.1,1
+Tanvi Jha,7.43,"Agile, Excel, SQL, Tableau, Requirements Analysis, TensorFlow, Linux",Google Data Analytics Certificate,"Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,Business Analyst,55.1,1
+Riya Mehra,8.37,"Kubernetes, AWS, Docker, Bash, Security+","CompTIA Security+, Google Data Analytics Certificate","Sales Performance Dashboard, Sentiment Analysis on Product Reviews, Network Intrusion Detection System",0,Cloud Engineer,56.6,1
+Rohan Jha,8.87,"R, NumPy, Python, Data Visualization, SQL, Statistics, Linux, Node.js",IBM Data Science Professional,"Network Intrusion Detection System, Sales Performance Dashboard, Sentiment Analysis on Product Reviews",0,Data Scientist,56.8,1
+Pooja Bose,9.76,"Tableau, Agile, Excel, Business Communication, Data Visualization, PyTorch","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM)","Network Intrusion Detection System, Customer Churn Prediction App, Sales Performance Dashboard",0,Business Analyst,85.8,1
+Aditi Mishra,6.1,"Agile, Power BI, Excel, Deep Learning, Kubernetes","Oracle Certified Associate Java SE, CompTIA Security+","Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor",0,Business Analyst,38.1,0
+Tanvi Gupta,7.93,"Firewall, Networking, Cryptography, Pentesting, Security+, Docker","TensorFlow Developer Certificate, CompTIA Security+, Google Data Analytics Certificate","Sales Performance Dashboard, Portfolio Risk Analyzer, E-commerce Full Stack Web App",1,Cybersecurity Specialist,78.1,1
+Diya Bose,6.79,"Data Visualization, Python, R, NumPy, Pandas, TensorFlow",IBM Data Science Professional,"Real-time Chat Application, E-commerce Full Stack Web App, Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,Data Scientist,41.4,0
+Aarav Mehra,8.59,"Data Visualization, Machine Learning, NumPy, Python, Pandas, Wireshark, Deep Learning",None,None,1,Data Scientist,61.6,1
+Kavya Joshi,6.99,"Power BI, Tableau, Business Communication, SQL, C++, HTML/CSS",TensorFlow Developer Certificate,None,1,Business Analyst,38.0,0
+Rahul Verma,6.98,"Python, Statistics, NumPy, SQL, R, Machine Learning, HTML/CSS, Linux","Microsoft Certified: Azure Fundamentals, Cisco Certified Network Associate (CCNA)","Network Intrusion Detection System, Sales Performance Dashboard",0,Data Scientist,56.7,1
+Rohan Sharma,7.29,"Bash, Kubernetes, Cloud Security, Linux, Terraform, Docker",AWS Certified Cloud Practitioner,None,1,Cloud Engineer,53.2,0
+Rahul Iyer,7.13,"SQL, Power BI, Agile, Excel, Tableau, Pandas, NLP",Oracle Certified Associate Java SE,"E-commerce Full Stack Web App, Real-time Chat Application",0,Business Analyst,51.6,0
+Pooja Sen,8.54,"Security+, Cryptography, Pentesting, Excel",Certified ScrumMaster (CSM),"Portfolio Risk Analyzer, E-commerce Full Stack Web App, Real-time Chat Application",0,Cybersecurity Specialist,54.7,0
+Aditi Das,9.24,"Requirements Analysis, Agile, Excel, Power BI, SQL, R",None,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",1,Business Analyst,75.4,1
+Nikhil Rao,8.26,"Firewall, Networking, Pentesting, Wireshark, Deep Learning","Microsoft Certified: Azure Fundamentals, Oracle Certified Associate Java SE, Docker Certified Associate","Network Intrusion Detection System, Sales Performance Dashboard, Portfolio Risk Analyzer",1,Cybersecurity Specialist,73.3,1
+Rahul Rao,6.98,"Requirements Analysis, Excel, Tableau, SQL, Kubernetes, Power BI",None,"Network Intrusion Detection System, Customer Churn Prediction App",0,Business Analyst,40.0,0
+Siddharth Mehra,7.13,"Node.js, SQL, C++, Cryptography, NumPy","Docker Certified Associate, CompTIA Security+","Sales Performance Dashboard, Automated Cloud Infrastructure Setup",0,Software Developer,51.3,0
+Aditi Bose,7.34,"Statistics, Power BI, Data Visualization",IBM Data Science Professional,None,0,Data Analyst,17.2,0
+Tanvi Singh,6.92,"Networking, Linux, Security+, Firewall, NumPy, Bash",CompTIA Security+,"Smart Attendance System using Face Recognition, Network Intrusion Detection System",0,Cybersecurity Specialist,31.2,0
+Arjun Roy,6.61,"NLP, SQL, PyTorch, TensorFlow, Statistics","Docker Certified Associate, Google Data Analytics Certificate",Real-time Chat Application,0,AI/ML Engineer,38.0,0
+Tanvi Singh,7.82,"Bash, Cloud Security, Docker, AWS, Business Communication","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals","Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Cloud Engineer,59.8,1
+Pooja Mishra,7.4,"Excel, Power BI, Requirements Analysis, Agile, Business Communication, Tableau, MLOps","CompTIA Security+, AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)","Sales Performance Dashboard, E-commerce Full Stack Web App",1,Business Analyst,69.6,1
+Siddharth Choudhury,8.42,"NLP, Deep Learning, Python, Machine Learning, SQL","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals",None,1,AI/ML Engineer,65.0,1
+Tanvi Rao,9.11,"Python, PyTorch, Deep Learning, MLOps, Machine Learning, Cloud Security, Docker",Microsoft Certified: Azure Fundamentals,"Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,AI/ML Engineer,71.5,1
+Kavya Reddy,8.62,"PyTorch, TensorFlow, Deep Learning","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals","Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,AI/ML Engineer,58.1,1
+Amit Rao,6.23,"Git, Python, React.js, SQL","Certified ScrumMaster (CSM), Google Data Analytics Certificate","Smart Attendance System using Face Recognition, Sales Performance Dashboard",1,Software Developer,36.6,0
+Kavya Verma,8.88,"NLP, PyTorch, MLOps, TensorFlow, SQL, Data Visualization, C++","TensorFlow Developer Certificate, Certified ScrumMaster (CSM), IBM Data Science Professional","E-commerce Full Stack Web App, Network Intrusion Detection System",1,AI/ML Engineer,83.0,1
+Dev Mehra,7.15,"Excel, Power BI, Data Visualization, Statistics, Tableau, Networking","IBM Data Science Professional, Oracle Certified Associate Java SE",Smart Attendance System using Face Recognition,0,Data Analyst,31.4,0
+Arjun Nair,7.44,"SQL, Data Visualization, Tableau, Excel, Python, Power BI","IBM Data Science Professional, Cisco Certified Network Associate (CCNA)",Portfolio Risk Analyzer,0,Data Analyst,50.5,0
+Nikhil Jha,7.99,"Excel, Statistics, SQL, Requirements Analysis",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Real-time Chat Application, Portfolio Risk Analyzer",0,Data Analyst,56.2,1
+Rohan Bose,8.43,"Business Communication, Requirements Analysis, SQL, Agile, Tableau","IBM Data Science Professional, TensorFlow Developer Certificate, CompTIA Security+","Portfolio Risk Analyzer, Customer Churn Prediction App",1,Business Analyst,64.5,1
+Aditi Gupta,8.59,"SQL, C++, Java, Node.js",None,"Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Software Developer,38.9,0
+Rahul Bose,8.18,"Machine Learning, Data Visualization, SQL, Statistics, Wireshark","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals","Sales Performance Dashboard, Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",0,Data Scientist,58.7,1
+Kavya Jha,6.45,"PyTorch, Deep Learning, TensorFlow, Python, MLOps, Machine Learning","TensorFlow Developer Certificate, Docker Certified Associate","Network Intrusion Detection System, E-commerce Full Stack Web App",0,AI/ML Engineer,34.9,0
+Ishan Patel,8.86,"Python, Power BI, Statistics","IBM Data Science Professional, AWS Certified Cloud Practitioner",None,0,Data Analyst,53.8,0
+Varun Das,9.25,"Cryptography, Pentesting, Networking",Oracle Certified Associate Java SE,"Sales Performance Dashboard, Network Intrusion Detection System",1,Cybersecurity Specialist,58.2,1
+Dev Gupta,8.03,"Excel, SQL, Requirements Analysis","IBM Data Science Professional, Cisco Certified Network Associate (CCNA)","Portfolio Risk Analyzer, Health Insurance Cost Predictor, Sales Performance Dashboard",1,Business Analyst,60.5,1
+Rahul Mishra,7.97,"Linux, Python, AWS, Terraform, Docker, Cloud Security",AWS Certified Cloud Practitioner,Portfolio Risk Analyzer,0,Cloud Engineer,37.5,0
+Pooja Mehra,7.63,"Java, Git, HTML/CSS",None,None,1,Software Developer,29.9,0
+Diya Mishra,7.02,"JavaScript, HTML/CSS, React.js, C++, Tableau","Docker Certified Associate, TensorFlow Developer Certificate","Customer Churn Prediction App, E-commerce Full Stack Web App",0,Software Developer,35.1,0
+Arjun Gupta,8.8,"PyTorch, SQL, TensorFlow, Python, MLOps, Deep Learning",None,E-commerce Full Stack Web App,0,AI/ML Engineer,53.3,0
+Kavya Mehra,6.98,"Cryptography, Firewall, Networking, Wireshark, Security+, Linux",CompTIA Security+,E-commerce Full Stack Web App,1,Cybersecurity Specialist,40.0,0
+Amit Reddy,7.57,"Firewall, Linux, Networking, Excel, NumPy",CompTIA Security+,"Health Insurance Cost Predictor, Real-time Chat Application",0,Cybersecurity Specialist,45.1,0
+Sanjana Singh,8.07,"Machine Learning, R, Pandas, Data Visualization, NumPy, Agile, NLP","IBM Data Science Professional, CompTIA Security+","Network Intrusion Detection System, Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition, Real-time Chat Application",0,Data Scientist,62.7,1
+Ishan Joshi,7.83,"Linux, Security+, Wireshark",None,Sales Performance Dashboard,0,Cybersecurity Specialist,25.1,0
+Pooja Rao,7.26,"Statistics, Machine Learning, R, Java","IBM Data Science Professional, Oracle Certified Associate Java SE","Health Insurance Cost Predictor, E-commerce Full Stack Web App",0,Data Scientist,50.3,0
+Ishan Gupta,9.66,"SQL, Agile, Requirements Analysis, Power BI, Tableau, Docker, JavaScript",IBM Data Science Professional,"Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Business Analyst,70.8,1
+Riya Bose,7.98,"MLOps, Machine Learning, NLP, Kubernetes, Requirements Analysis",IBM Data Science Professional,"Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,AI/ML Engineer,41.1,0
+Pooja Mehra,9.27,"JavaScript, SQL, Node.js, React.js, Deep Learning, Agile",None,"Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor, Portfolio Risk Analyzer",1,Software Developer,65.3,1
+Diya Kumar,6.95,"Wireshark, Firewall, Linux, Git, Python",CompTIA Security+,"Sales Performance Dashboard, Real-time Chat Application",0,Cybersecurity Specialist,41.1,0
+Varun Verma,6.56,"Statistics, Tableau, SQL, Docker",TensorFlow Developer Certificate,"Real-time Chat Application, Health Insurance Cost Predictor",1,Data Analyst,39.0,0
+Varun Mishra,8.48,"Tableau, Statistics, Excel, Power BI","IBM Data Science Professional, Oracle Certified Associate Java SE","Real-time Chat Application, Sentiment Analysis on Product Reviews",0,Data Analyst,62.3,1
+Dev Sen,7.46,"Machine Learning, MLOps, TensorFlow, PyTorch, Cloud Security",TensorFlow Developer Certificate,Automated Cloud Infrastructure Setup,0,AI/ML Engineer,36.6,0
+Aditi Sharma,6.99,"Data Visualization, Excel, Statistics, SQL, NumPy, Security+","IBM Data Science Professional, CompTIA Security+","Portfolio Risk Analyzer, Network Intrusion Detection System, Sales Performance Dashboard",0,Data Analyst,40.0,0
+Arjun Kumar,8.75,"Java, C++, JavaScript, Node.js, React.js, Business Communication",None,Automated Cloud Infrastructure Setup,0,Software Developer,38.5,0
+Varun Mishra,8.11,"NumPy, Data Visualization, Machine Learning, SQL, Statistics",IBM Data Science Professional,None,1,Data Scientist,40.9,0
+Amit Joshi,9.2,"Data Visualization, SQL, Statistics, Power BI, Tableau, Python, Business Communication, Pentesting",IBM Data Science Professional,Health Insurance Cost Predictor,1,Data Analyst,79.4,1
+Rahul Roy,6.89,"NumPy, Data Visualization, Machine Learning, Cryptography, Git","Docker Certified Associate, Google Data Analytics Certificate",Customer Churn Prediction App,0,Data Scientist,36.7,0
+Sanjana Roy,9.27,"Python, SQL, Machine Learning, Statistics",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Real-time Chat Application, Portfolio Risk Analyzer, Health Insurance Cost Predictor",0,Data Scientist,62.3,1
+Arjun Bose,8.67,"Linux, AWS, Terraform, Cloud Security, Python, Docker",AWS Certified Cloud Practitioner,Health Insurance Cost Predictor,0,Cloud Engineer,57.7,1
+Ananya Reddy,8.02,"Networking, Linux, Wireshark, Statistics, Tableau","Certified ScrumMaster (CSM), AWS Certified Cloud Practitioner","Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,52.4,0
+Varun Sharma,9.23,"MLOps, TensorFlow, Python, Terraform, Cryptography",TensorFlow Developer Certificate,"Smart Attendance System using Face Recognition, Network Intrusion Detection System",0,AI/ML Engineer,62.1,1
+Arjun Sen,9.69,"Python, MLOps, NLP, Deep Learning, TensorFlow, Docker, Data Visualization",Microsoft Certified: Azure Fundamentals,Sales Performance Dashboard,0,AI/ML Engineer,72.2,1
+Kavya Joshi,7.86,"Business Communication, SQL, Requirements Analysis, JavaScript",None,"Real-time Chat Application, Network Intrusion Detection System",0,Business Analyst,31.0,0
+Arjun Gupta,7.05,"R, Machine Learning, Statistics, Pandas, NumPy",IBM Data Science Professional,Smart Attendance System using Face Recognition,1,Data Scientist,42.7,0
+Pooja Roy,7.35,"Docker, Bash, Linux, Cloud Security, Python, Terraform, Wireshark, JavaScript",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, Smart Attendance System using Face Recognition",1,Cloud Engineer,66.7,1
+Rohan Sharma,6.64,"Data Visualization, Statistics, SQL, PyTorch, React.js",Docker Certified Associate,"Real-time Chat Application, E-commerce Full Stack Web App",0,Data Analyst,31.7,0
+Pooja Jha,7.36,"Python, C++, HTML/CSS, Java, Git, React.js, R",None,"Automated Cloud Infrastructure Setup, Network Intrusion Detection System",0,Software Developer,42.3,0
+Tanvi Joshi,8.99,"Firewall, Pentesting, Wireshark, Networking, Security+, Linux, Business Communication",CompTIA Security+,"Smart Attendance System using Face Recognition, Health Insurance Cost Predictor, Network Intrusion Detection System",0,Cybersecurity Specialist,59.7,1
+Kavya Nair,7.03,"PyTorch, Deep Learning, MLOps, TensorFlow, Machine Learning","AWS Certified Cloud Practitioner, IBM Data Science Professional, Certified ScrumMaster (CSM)",Real-time Chat Application,1,AI/ML Engineer,54.7,0
+Riya Singh,7.92,"SQL, Statistics, Tableau, Excel, Wireshark, TensorFlow",None,Network Intrusion Detection System,1,Data Analyst,43.4,0
+Aditi Das,7.23,"Node.js, Java, C++","Cisco Certified Network Associate (CCNA), Certified ScrumMaster (CSM)","Health Insurance Cost Predictor, Customer Churn Prediction App",0,Software Developer,38.1,0
+Pooja Kumar,6.84,"Docker, AWS, Cloud Security, Bash, Terraform, Linux, SQL, Business Communication",AWS Certified Cloud Practitioner,Network Intrusion Detection System,0,Cloud Engineer,36.2,0
+Pooja Roy,6.55,"SQL, TensorFlow, PyTorch, Git",Oracle Certified Associate Java SE,"Network Intrusion Detection System, Sales Performance Dashboard",0,AI/ML Engineer,34.2,0
+Aditi Nair,6.2,"Data Visualization, Python, Statistics, SQL, Power BI, TensorFlow, R",None,Sentiment Analysis on Product Reviews,1,Data Analyst,40.3,0
+Rahul Das,6.33,"Excel, SQL, Power BI, Data Visualization, Git, Networking",IBM Data Science Professional,Customer Churn Prediction App,0,Data Analyst,17.5,0
+Tanvi Joshi,8.86,"MLOps, Deep Learning, Python, PyTorch, Firewall",TensorFlow Developer Certificate,"Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,AI/ML Engineer,60.0,1
+Sneha Nair,9.28,"AWS, Linux, Kubernetes, Python, Bash, Cloud Security, Data Visualization",AWS Certified Cloud Practitioner,None,1,Cloud Engineer,71.5,1
+Amit Iyer,6.19,"JavaScript, Node.js, React.js, Git, R",Oracle Certified Associate Java SE,Automated Cloud Infrastructure Setup,0,Software Developer,18.2,0
+Nikhil Das,6.73,"AWS, Cloud Security, Kubernetes, Python, MLOps","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM)",None,0,Cloud Engineer,38.1,0
+Siddharth Iyer,6.53,"Agile, Power BI, Requirements Analysis, Excel, Business Communication, SQL",None,Real-time Chat Application,1,Business Analyst,43.7,0
+Ishan Choudhury,8.54,"SQL, NumPy, R, Python, Machine Learning","CompTIA Security+, Oracle Certified Associate Java SE","Smart Attendance System using Face Recognition, Sales Performance Dashboard, Network Intrusion Detection System",0,Data Scientist,57.2,1
+Rahul Mehra,6.88,"PyTorch, Deep Learning, TensorFlow, MLOps",Docker Certified Associate,Automated Cloud Infrastructure Setup,1,AI/ML Engineer,37.2,0
+Rohan Bose,9.13,"Tableau, Requirements Analysis, Agile, Power BI, Excel, Pandas","Certified ScrumMaster (CSM), Google Data Analytics Certificate",Portfolio Risk Analyzer,1,Business Analyst,63.4,1
+Ananya Mehra,9.72,"Power BI, Statistics, Python, MLOps, Wireshark",IBM Data Science Professional,None,1,Data Analyst,57.0,1
+Aditi Rao,9.27,"Python, Git, Node.js, JavaScript",Certified ScrumMaster (CSM),"Sentiment Analysis on Product Reviews, Customer Churn Prediction App, Sales Performance Dashboard",0,Software Developer,58.7,1
+Ananya Rao,7.51,"Python, Linux, Bash, JavaScript",Certified ScrumMaster (CSM),"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",0,Cloud Engineer,45.5,0
+Sanjana Patel,8.21,"Business Communication, Requirements Analysis, Agile, Excel, Power BI, SQL","Microsoft Certified: Azure Fundamentals, Certified ScrumMaster (CSM), Google Data Analytics Certificate",Sentiment Analysis on Product Reviews,0,Business Analyst,54.4,0
+Varun Pillai,8.47,"Bash, AWS, Docker, Terraform, TensorFlow",AWS Certified Cloud Practitioner,Sentiment Analysis on Product Reviews,0,Cloud Engineer,46.8,0
+Pooja Rao,7.41,"AWS, Bash, Cloud Security, Linux, Kubernetes, Cryptography","IBM Data Science Professional, Cisco Certified Network Associate (CCNA)","Health Insurance Cost Predictor, Network Intrusion Detection System",0,Cloud Engineer,52.0,0
+Riya Bose,6.7,"Excel, Python, SQL, Data Visualization, MLOps, Security+","IBM Data Science Professional, CompTIA Security+, Oracle Certified Associate Java SE","Sales Performance Dashboard, E-commerce Full Stack Web App, Health Insurance Cost Predictor",0,Data Analyst,39.1,0
+Pooja Gupta,7.67,"Machine Learning, PyTorch, NLP","CompTIA Security+, IBM Data Science Professional","Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,AI/ML Engineer,48.1,0
+Tanvi Patel,8.47,"Bash, Python, Cloud Security, Kubernetes, Linux, Docker, Firewall",AWS Certified Cloud Practitioner,"E-commerce Full Stack Web App, Customer Churn Prediction App",0,Cloud Engineer,65.4,1
+Pooja Verma,8.07,"JavaScript, C++, Git, Node.js, Pandas, Security+",None,Health Insurance Cost Predictor,0,Software Developer,48.6,0
+Amit Iyer,9.34,"Terraform, Docker, Cloud Security",AWS Certified Cloud Practitioner,"Real-time Chat Application, Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,Cloud Engineer,51.1,0
+Amit Singh,6.5,"SQL, Python, Statistics, Data Visualization","IBM Data Science Professional, Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA)",Smart Attendance System using Face Recognition,0,Data Scientist,32.6,0
+Rohan Kumar,6.44,"Power BI, Tableau, SQL, Python, Statistics, Data Visualization, Firewall",IBM Data Science Professional,Automated Cloud Infrastructure Setup,0,Data Analyst,24.6,0
+Kavya Patel,7.38,"Security+, Cryptography, Pentesting, Firewall, Wireshark, Networking, Deep Learning",CompTIA Security+,Network Intrusion Detection System,0,Cybersecurity Specialist,50.6,0
+Aditi Mishra,7.19,"Terraform, Docker, Bash","AWS Certified Cloud Practitioner, IBM Data Science Professional, Certified ScrumMaster (CSM)",None,1,Cloud Engineer,53.9,0
+Aarav Mishra,6.01,"R, Python, Pandas","IBM Data Science Professional, Oracle Certified Associate Java SE, TensorFlow Developer Certificate","Customer Churn Prediction App, Sales Performance Dashboard, Network Intrusion Detection System, Health Insurance Cost Predictor",1,Data Scientist,44.3,0
+Nikhil Gupta,7.47,"NLP, TensorFlow, Deep Learning, PyTorch, Statistics, Docker",CompTIA Security+,Customer Churn Prediction App,0,AI/ML Engineer,32.7,0
+Siddharth Reddy,7.78,"Docker, Linux, Bash, Cloud Security, Kubernetes, Deep Learning",IBM Data Science Professional,"Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Cloud Engineer,43.3,0
+Sneha Sharma,6.59,"Statistics, Power BI, SQL, Python",IBM Data Science Professional,"Customer Churn Prediction App, Health Insurance Cost Predictor",1,Data Analyst,44.4,0
+Tanvi Patel,9.21,"Requirements Analysis, Tableau, Business Communication, SQL, Excel, AWS","Google Data Analytics Certificate, Oracle Certified Associate Java SE, AWS Certified Cloud Practitioner","Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Business Analyst,79.4,1
+Arjun Roy,7.58,"Bash, Terraform, Cloud Security, AWS, Pandas, JavaScript",Microsoft Certified: Azure Fundamentals,Network Intrusion Detection System,0,Cloud Engineer,36.7,0
+Amit Singh,9.23,"Wireshark, Networking, Linux, Security+, Firewall, Cryptography",CompTIA Security+,"Sentiment Analysis on Product Reviews, Sales Performance Dashboard",0,Cybersecurity Specialist,56.3,1
+Rohan Singh,9.75,"Git, SQL, HTML/CSS, Python, PyTorch, Cloud Security",Microsoft Certified: Azure Fundamentals,"Health Insurance Cost Predictor, Network Intrusion Detection System, Portfolio Risk Analyzer",0,Software Developer,80.1,1
+Sanjana Gupta,6.13,"Power BI, Statistics, SQL, Excel, Python, Data Visualization, NumPy, Pandas","IBM Data Science Professional, Cisco Certified Network Associate (CCNA), TensorFlow Developer Certificate","Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews",1,Data Analyst,56.4,1
+Yash Das,6.23,"PyTorch, Machine Learning, Python, SQL, MLOps, NLP",None,"E-commerce Full Stack Web App, Network Intrusion Detection System",1,AI/ML Engineer,27.3,0
+Ananya Gupta,8.64,"Excel, SQL, Python, Docker",IBM Data Science Professional,None,1,Data Analyst,54.2,0
+Sneha Mehra,7.48,"Power BI, Tableau, Excel, SQL, Python, Data Visualization, Business Communication",None,"Health Insurance Cost Predictor, E-commerce Full Stack Web App",0,Data Analyst,32.6,0
+Nikhil Singh,6.71,"Firewall, Security+, Pentesting, Cryptography, Wireshark, Linux","CompTIA Security+, Cisco Certified Network Associate (CCNA)",Smart Attendance System using Face Recognition,0,Cybersecurity Specialist,40.3,0
+Kavya Mehra,6.75,"TensorFlow, SQL, Machine Learning, Excel, Kubernetes",None,"Real-time Chat Application, Smart Attendance System using Face Recognition",1,AI/ML Engineer,43.6,0
+Yash Joshi,8.09,"SQL, R, Machine Learning, Data Visualization, Statistics, Pandas, Tableau, Excel","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM), Cisco Certified Network Associate (CCNA)","Customer Churn Prediction App, Sentiment Analysis on Product Reviews, Network Intrusion Detection System, Portfolio Risk Analyzer",0,Data Scientist,64.2,1
+Sanjana Gupta,8.22,"Linux, Firewall, Networking",CompTIA Security+,"Real-time Chat Application, Sentiment Analysis on Product Reviews, Sales Performance Dashboard",1,Cybersecurity Specialist,55.4,1
+Amit Mishra,8.36,"TensorFlow, SQL, Python, MLOps, Deep Learning, NLP","Docker Certified Associate, Certified ScrumMaster (CSM), Google Data Analytics Certificate",Sales Performance Dashboard,1,AI/ML Engineer,70.9,1
+Aarav Gupta,6.21,"Excel, Business Communication, Tableau, Requirements Analysis, Agile, Power BI",Cisco Certified Network Associate (CCNA),E-commerce Full Stack Web App,0,Business Analyst,31.1,0
+Rahul Mishra,9.25,"Wireshark, Linux, Networking, Security+, Firewall, Pentesting, Terraform","Google Data Analytics Certificate, Oracle Certified Associate Java SE, Cisco Certified Network Associate (CCNA)",Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,69.3,1
+Rohan Sen,6.21,"Statistics, NumPy, Python, Pentesting",IBM Data Science Professional,None,0,Data Scientist,18.7,0
+Rahul Choudhury,6.6,"Agile, Excel, Business Communication, Power BI, Requirements Analysis, Firewall","Certified ScrumMaster (CSM), Cisco Certified Network Associate (CCNA)","Network Intrusion Detection System, E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews",0,Business Analyst,48.1,0
+Ananya Das,8.6,"Machine Learning, Python, Data Visualization, Statistics, R, PyTorch","Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA)",Portfolio Risk Analyzer,0,Data Scientist,51.6,0
+Arjun Reddy,6.95,"Python, Statistics, NumPy, Cloud Security","IBM Data Science Professional, Google Data Analytics Certificate, CompTIA Security+","Smart Attendance System using Face Recognition, Real-time Chat Application",0,Data Scientist,48.8,0
+Varun Choudhury,8.65,"PyTorch, SQL, MLOps, Python, Deep Learning","IBM Data Science Professional, Certified ScrumMaster (CSM)","Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",1,AI/ML Engineer,66.0,1
+Siddharth Verma,9.5,"Python, Tableau, Excel, Power BI",IBM Data Science Professional,None,0,Data Analyst,48.9,0
+Ishan Jha,9.59,"Java, SQL, C++, Git, HTML/CSS, Data Visualization",None,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Software Developer,57.6,1
+Rohan Verma,9.44,"Data Visualization, SQL, Statistics, Tableau, Power BI, Excel, HTML/CSS",IBM Data Science Professional,None,0,Data Analyst,66.6,1
+Riya Choudhury,6.55,"Python, Data Visualization, Tableau, Power BI, SQL, Statistics, Pandas, Linux",IBM Data Science Professional,Automated Cloud Infrastructure Setup,0,Data Analyst,38.2,0
+Nikhil Iyer,8.48,"Linux, Security+, Cryptography, Wireshark, Networking, JavaScript",CompTIA Security+,"Portfolio Risk Analyzer, E-commerce Full Stack Web App",1,Cybersecurity Specialist,67.9,1
+Amit Roy,7.66,"Python, Statistics, SQL, Excel, Data Visualization, Power BI, React.js","Microsoft Certified: Azure Fundamentals, IBM Data Science Professional","Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Data Analyst,61.9,1
+Pooja Verma,6.63,"C++, React.js, Java, SQL, Python",None,Sentiment Analysis on Product Reviews,1,Software Developer,38.0,0
+Riya Choudhury,8.55,"Machine Learning, TensorFlow, MLOps, R","CompTIA Security+, Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals","Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,54.5,0
+Aarav Choudhury,8.02,"Firewall, Networking, Pentesting, Linux, Security+",CompTIA Security+,"Sales Performance Dashboard, Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition, Network Intrusion Detection System",1,Cybersecurity Specialist,68.1,1
+Diya Gupta,9.58,"PyTorch, Machine Learning, Python, NLP, SQL, AWS, HTML/CSS",None,Automated Cloud Infrastructure Setup,0,AI/ML Engineer,52.6,0
+Tanvi Sen,8.28,"Statistics, SQL, Power BI, Python, TensorFlow",IBM Data Science Professional,Sentiment Analysis on Product Reviews,1,Data Analyst,46.8,0
+Aditi Singh,7.79,"Cloud Security, Bash, Linux, Python","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate","E-commerce Full Stack Web App, Sales Performance Dashboard, Sentiment Analysis on Product Reviews",0,Cloud Engineer,42.0,0
+Riya Sen,6.84,"Requirements Analysis, Power BI, SQL","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM)","Network Intrusion Detection System, Automated Cloud Infrastructure Setup",0,Business Analyst,30.3,0
+Kavya Patel,8.65,"Tableau, Business Communication, Requirements Analysis, SQL, Excel",None,"Sales Performance Dashboard, Network Intrusion Detection System",0,Business Analyst,40.5,0
+Aarav Gupta,7.16,"Security+, Pentesting, Networking, Excel","CompTIA Security+, IBM Data Science Professional, Cisco Certified Network Associate (CCNA)",Smart Attendance System using Face Recognition,0,Cybersecurity Specialist,35.7,0
+Ishan Mishra,6.04,"Docker, AWS, Cloud Security, Terraform, Kubernetes, Requirements Analysis, Firewall",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews",0,Cloud Engineer,30.5,0
+Siddharth Choudhury,8.06,"Kubernetes, Python, Terraform, Bash, Linux, Node.js","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate, Cisco Certified Network Associate (CCNA)","Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",0,Cloud Engineer,67.8,1
+Arjun Bose,6.1,"Agile, Tableau, SQL, Business Communication, Excel, Power BI, Bash, TensorFlow",None,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,Business Analyst,24.3,0
+Arjun Das,9.28,"Git, Python, SQL, React.js, AWS","Docker Certified Associate, Certified ScrumMaster (CSM), AWS Certified Cloud Practitioner","Automated Cloud Infrastructure Setup, Network Intrusion Detection System",1,Software Developer,71.0,1
+Dev Patel,8.3,"JavaScript, HTML/CSS, React.js, SQL, Python, Node.js","AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE",Automated Cloud Infrastructure Setup,0,Software Developer,53.3,0
+Dev Sen,8.44,"NumPy, Statistics, R, Pandas","IBM Data Science Professional, Docker Certified Associate, AWS Certified Cloud Practitioner","Customer Churn Prediction App, Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,Data Scientist,68.6,1
+Nikhil Mishra,9.45,"Machine Learning, Python, Deep Learning, MLOps, TensorFlow, NumPy",None,"Customer Churn Prediction App, E-commerce Full Stack Web App",0,AI/ML Engineer,56.7,1
+Ishan Joshi,7.88,"Bash, AWS, Docker, Python, Kubernetes, Cloud Security, Cryptography","AWS Certified Cloud Practitioner, Docker Certified Associate",Automated Cloud Infrastructure Setup,1,Cloud Engineer,55.5,1
+Aarav Nair,8.33,"SQL, Java, C++, React.js, Excel",Oracle Certified Associate Java SE,"Customer Churn Prediction App, Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Software Developer,50.3,0
+Ishan Roy,8.28,"MLOps, NLP, Deep Learning, TensorFlow",Cisco Certified Network Associate (CCNA),Health Insurance Cost Predictor,1,AI/ML Engineer,60.6,1
+Rohan Mehra,8.9,"Cryptography, Security+, Networking, Linux",CompTIA Security+,"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,61.9,1
+Riya Joshi,6.14,"Firewall, Security+, Linux, Pentesting, AWS, Data Visualization",Docker Certified Associate,E-commerce Full Stack Web App,0,Cybersecurity Specialist,18.8,0
+Sanjana Iyer,9.28,"JavaScript, Java, SQL, Python, C++, React.js, Power BI, Cloud Security",None,Sales Performance Dashboard,0,Software Developer,65.8,1
+Pooja Kumar,7.25,"MLOps, TensorFlow, NLP, SQL, Python","TensorFlow Developer Certificate, IBM Data Science Professional","Sales Performance Dashboard, Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,AI/ML Engineer,55.0,0
+Siddharth Singh,6.89,"Power BI, Business Communication, Tableau, Agile, Requirements Analysis",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, E-commerce Full Stack Web App",1,Business Analyst,47.2,0
+Ananya Mishra,6.64,"Excel, Requirements Analysis, SQL, Agile, Power BI, Business Communication, Machine Learning, Networking",None,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews, Network Intrusion Detection System, Automated Cloud Infrastructure Setup",0,Business Analyst,33.5,0
+Ishan Choudhury,6.49,"Python, MLOps, Machine Learning, TensorFlow, Cryptography",None,"Smart Attendance System using Face Recognition, Sales Performance Dashboard",1,AI/ML Engineer,32.6,0
+Rohan Mehra,6.85,"SQL, JavaScript, Node.js, C++, HTML/CSS, Python, Power BI, Pentesting",Cisco Certified Network Associate (CCNA),"Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Software Developer,37.5,0
+Dev Mehra,9.61,"Machine Learning, Python, Data Visualization, Statistics, R, Tableau","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals","Health Insurance Cost Predictor, Sales Performance Dashboard",0,Data Scientist,61.6,1
+Ananya Verma,6.19,"Requirements Analysis, Agile, Business Communication, SQL, Excel, JavaScript","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",None,1,Business Analyst,41.6,0
+Varun Singh,6.82,"SQL, R, Data Visualization, Statistics, JavaScript",IBM Data Science Professional,Smart Attendance System using Face Recognition,0,Data Scientist,31.7,0
+Aditi Bose,7.81,"SQL, Machine Learning, TensorFlow, Python, Cryptography","Microsoft Certified: Azure Fundamentals, TensorFlow Developer Certificate",None,0,AI/ML Engineer,44.5,0
+Sneha Das,7.03,"Python, Power BI, Statistics, Data Visualization, Excel, SQL",None,"Customer Churn Prediction App, Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Data Analyst,44.3,0
+Amit Gupta,6.5,"Pandas, Python, Data Visualization, SQL, NumPy, Machine Learning, JavaScript, Power BI",IBM Data Science Professional,Portfolio Risk Analyzer,0,Data Scientist,41.4,0
+Siddharth Roy,8.71,"Bash, Kubernetes, Terraform, Cloud Security, Power BI, NLP",AWS Certified Cloud Practitioner,Real-time Chat Application,0,Cloud Engineer,45.4,0
+Yash Jha,9.43,"Wireshark, Networking, Firewall, Cryptography, Pentesting, Linux, Excel","IBM Data Science Professional, TensorFlow Developer Certificate, AWS Certified Cloud Practitioner",Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,74.5,1
+Sanjana Nair,6.27,"Machine Learning, NumPy, Statistics, Data Visualization, SQL, Pentesting",IBM Data Science Professional,"Real-time Chat Application, Health Insurance Cost Predictor",1,Data Scientist,47.0,0
+Yash Rao,8.75,"Terraform, Docker, Bash, AWS",None,None,0,Cloud Engineer,34.5,0
+Sneha Sharma,9.25,"Python, Bash, Kubernetes","AWS Certified Cloud Practitioner, Microsoft Certified: Azure Fundamentals",None,1,Cloud Engineer,66.2,1
+Ishan Rao,9.07,"Machine Learning, Deep Learning, NLP","Google Data Analytics Certificate, Certified ScrumMaster (CSM)",Portfolio Risk Analyzer,0,AI/ML Engineer,62.0,1
+Amit Mishra,8.39,"Machine Learning, Statistics, R, SQL, Python",IBM Data Science Professional,"Customer Churn Prediction App, Sentiment Analysis on Product Reviews",0,Data Scientist,44.3,0
+Pooja Sen,7.64,"Data Visualization, Machine Learning, NumPy, Pandas, Firewall","IBM Data Science Professional, Docker Certified Associate, Oracle Certified Associate Java SE","Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor",0,Data Scientist,60.1,1
+Pooja Nair,7.35,"Java, Git, SQL, HTML/CSS, Machine Learning",None,"Sales Performance Dashboard, Health Insurance Cost Predictor",1,Software Developer,50.2,0
+Dev Choudhury,8.16,"Python, Git, JavaScript",Google Data Analytics Certificate,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",0,Software Developer,43.2,0
+Ananya Verma,8.59,"C++, Node.js, Python, Java, Networking","IBM Data Science Professional, CompTIA Security+",Automated Cloud Infrastructure Setup,0,Software Developer,47.5,0
+Rohan Gupta,7.39,"Bash, Terraform, AWS, SQL","AWS Certified Cloud Practitioner, CompTIA Security+","Sales Performance Dashboard, Health Insurance Cost Predictor, Customer Churn Prediction App",0,Cloud Engineer,39.0,0
+Sanjana Das,7.03,"Power BI, Tableau, SQL","Cisco Certified Network Associate (CCNA), Certified ScrumMaster (CSM)","E-commerce Full Stack Web App, Network Intrusion Detection System, Automated Cloud Infrastructure Setup",0,Business Analyst,48.5,0
+Nikhil Joshi,7.88,"Business Communication, SQL, Tableau, Requirements Analysis",Microsoft Certified: Azure Fundamentals,Sentiment Analysis on Product Reviews,0,Business Analyst,42.5,0
+Sneha Reddy,6.4,"Docker, Linux, Python, AWS","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM), Docker Certified Associate",Health Insurance Cost Predictor,0,Cloud Engineer,26.0,0
+Ishan Choudhury,6.9,"SQL, Statistics, Excel, Tableau, Power BI, Data Visualization","Cisco Certified Network Associate (CCNA), Docker Certified Associate","Customer Churn Prediction App, Sentiment Analysis on Product Reviews, Network Intrusion Detection System",1,Data Analyst,56.8,1
+Pooja Patel,7.44,"TensorFlow, MLOps, NLP, Python, PyTorch",TensorFlow Developer Certificate,"Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews, Network Intrusion Detection System",1,AI/ML Engineer,61.9,1
+Yash Reddy,9.17,"Machine Learning, Statistics, Python, Excel","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM), CompTIA Security+","Customer Churn Prediction App, Network Intrusion Detection System",1,Data Scientist,79.9,1
+Ananya Patel,9.36,"Node.js, SQL, React.js, HTML/CSS, Git, C++, Tableau, Machine Learning",CompTIA Security+,Portfolio Risk Analyzer,0,Software Developer,54.2,0
+Diya Kumar,8.21,"Cloud Security, Python, Bash, Requirements Analysis, Java",AWS Certified Cloud Practitioner,"E-commerce Full Stack Web App, Network Intrusion Detection System",0,Cloud Engineer,46.8,0
+Ishan Verma,6.68,"Statistics, Power BI, Python, Data Visualization, Terraform",IBM Data Science Professional,None,0,Data Analyst,33.1,0
+Yash Sen,6.85,"Terraform, Python, Cloud Security, Kubernetes, Linux",AWS Certified Cloud Practitioner,None,1,Cloud Engineer,27.2,0
+Siddharth Mehra,6.55,"Excel, Tableau, Power BI","Docker Certified Associate, Cisco Certified Network Associate (CCNA)","E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews, Sales Performance Dashboard",0,Business Analyst,34.7,0
+Tanvi Jha,8.12,"Linux, Cryptography, Networking",CompTIA Security+,None,0,Cybersecurity Specialist,33.6,0
+Aarav Kumar,7.1,"SQL, Excel, Power BI, Requirements Analysis, Data Visualization, PyTorch","CompTIA Security+, Oracle Certified Associate Java SE, IBM Data Science Professional","E-commerce Full Stack Web App, Real-time Chat Application, Health Insurance Cost Predictor",0,Business Analyst,49.2,0
+Nikhil Jha,6.26,"C++, SQL, JavaScript, Terraform, Firewall","Microsoft Certified: Azure Fundamentals, Cisco Certified Network Associate (CCNA)",Sentiment Analysis on Product Reviews,0,Software Developer,35.5,0
+Sneha Mehra,8.92,"Cryptography, Wireshark, Security+, Firewall","CompTIA Security+, Oracle Certified Associate Java SE","Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,68.7,1
+Pooja Patel,6.24,"Deep Learning, TensorFlow, PyTorch, R, AWS","Oracle Certified Associate Java SE, AWS Certified Cloud Practitioner, Google Data Analytics Certificate",None,0,AI/ML Engineer,39.2,0
+Dev Pillai,8.11,"Tableau, Business Communication, Agile, Java, Kubernetes",Cisco Certified Network Associate (CCNA),"Real-time Chat Application, Sales Performance Dashboard",1,Business Analyst,48.6,0
+Rohan Mishra,8.22,"JavaScript, Python, C++, HTML/CSS, React.js, Java, Networking, SQL",None,"Health Insurance Cost Predictor, Network Intrusion Detection System",0,Software Developer,53.9,0
+Arjun Pillai,9.27,"Cryptography, Linux, Networking, Wireshark, Statistics",CompTIA Security+,"Real-time Chat Application, E-commerce Full Stack Web App, Customer Churn Prediction App",0,Cybersecurity Specialist,61.6,1
+Arjun Mehra,8.1,"Firewall, Pentesting, Linux, Business Communication",None,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,35.7,0
+Sneha Singh,7.3,"SQL, Agile, Power BI, Python, Cryptography",TensorFlow Developer Certificate,None,0,Business Analyst,33.5,0
+Aarav Patel,9.56,"Python, Data Visualization, SQL, Pandas, R",IBM Data Science Professional,"Portfolio Risk Analyzer, Real-time Chat Application",0,Data Scientist,65.8,1
+Aditi Jha,7.52,"Cryptography, Wireshark, Firewall, Linux, NLP, Data Visualization","CompTIA Security+, TensorFlow Developer Certificate, Docker Certified Associate","Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,62.5,1
+Tanvi Jha,8.57,"TensorFlow, Machine Learning, SQL, Excel",None,"Customer Churn Prediction App, Health Insurance Cost Predictor",0,AI/ML Engineer,49.2,0
+Kavya Sharma,7.87,"Pentesting, Networking, Security+, Wireshark, Cryptography, Linux, Requirements Analysis",TensorFlow Developer Certificate,Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,53.8,0
+Aarav Nair,8.84,"Python, SQL, NLP, TensorFlow, PyTorch, Deep Learning, React.js",AWS Certified Cloud Practitioner,"Portfolio Risk Analyzer, Customer Churn Prediction App",0,AI/ML Engineer,69.1,1
+Kavya Mehra,6.5,"Power BI, Requirements Analysis, Agile, React.js, Excel",None,"Real-time Chat Application, Portfolio Risk Analyzer, Sales Performance Dashboard",0,Business Analyst,31.1,0
+Amit Iyer,7.85,"Machine Learning, Statistics, SQL, Data Visualization",Cisco Certified Network Associate (CCNA),Sales Performance Dashboard,0,Data Scientist,38.4,0
+Sneha Pillai,6.31,"Firewall, Linux, Wireshark, Pentesting","CompTIA Security+, Cisco Certified Network Associate (CCNA)",Health Insurance Cost Predictor,0,Cybersecurity Specialist,29.0,0
+Amit Gupta,7.95,"Statistics, Python, Data Visualization, Machine Learning, R, Node.js, Firewall",IBM Data Science Professional,Customer Churn Prediction App,0,Data Scientist,46.0,0
+Nikhil Jha,9.01,"Cloud Security, Bash, Python, Terraform",Cisco Certified Network Associate (CCNA),"Customer Churn Prediction App, Network Intrusion Detection System, E-commerce Full Stack Web App",0,Cloud Engineer,56.0,1
+Ananya Mishra,7.31,"R, Data Visualization, Statistics, Pandas",IBM Data Science Professional,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Data Scientist,42.4,0
+Tanvi Iyer,8.31,"Linux, Python, Terraform, Docker, Bash, Cloud Security, R","AWS Certified Cloud Practitioner, Certified ScrumMaster (CSM), Docker Certified Associate","Sales Performance Dashboard, Portfolio Risk Analyzer",0,Cloud Engineer,69.3,1
+Amit Joshi,7.25,"AWS, Terraform, Cloud Security, Python, Linux, Networking, R",AWS Certified Cloud Practitioner,E-commerce Full Stack Web App,0,Cloud Engineer,32.3,0
+Arjun Nair,6.32,"JavaScript, SQL, Git, Node.js, C++, HTML/CSS",AWS Certified Cloud Practitioner,"Customer Churn Prediction App, Network Intrusion Detection System, Health Insurance Cost Predictor",0,Software Developer,27.1,0
+Ananya Pillai,7.35,"Terraform, Kubernetes, Linux, Data Visualization, Business Communication",AWS Certified Cloud Practitioner,None,0,Cloud Engineer,24.6,0
+Riya Pillai,9.52,"HTML/CSS, Node.js, Python, C++, Git","Docker Certified Associate, Cisco Certified Network Associate (CCNA)","Health Insurance Cost Predictor, Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Software Developer,78.5,1
+Arjun Joshi,7.34,"Security+, Cryptography, Networking, Tableau",CompTIA Security+,"Automated Cloud Infrastructure Setup, Real-time Chat Application, Sales Performance Dashboard, Customer Churn Prediction App",1,Cybersecurity Specialist,54.7,0
+Yash Das,8.81,"Terraform, Docker, Bash, Linux, Kubernetes, Node.js, Pentesting","AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE, Cisco Certified Network Associate (CCNA)",None,1,Cloud Engineer,71.7,1
+Dev Mehra,6.48,"Security+, Networking, Wireshark, Firewall, Data Visualization","Cisco Certified Network Associate (CCNA), IBM Data Science Professional",Portfolio Risk Analyzer,1,Cybersecurity Specialist,35.9,0
+Diya Reddy,7.41,"Kubernetes, Cloud Security, Bash, AWS, Docker, Terraform",AWS Certified Cloud Practitioner,Real-time Chat Application,0,Cloud Engineer,42.5,0
+Amit Jha,9.14,"Python, MLOps, TensorFlow, PyTorch, Deep Learning, React.js",None,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer, Health Insurance Cost Predictor",1,AI/ML Engineer,77.8,1
+Amit Roy,8.54,"Bash, Linux, Cloud Security, Terraform, Docker, Python",AWS Certified Cloud Practitioner,Portfolio Risk Analyzer,0,Cloud Engineer,49.1,0
+Sanjana Singh,6.54,"Python, Cloud Security, Terraform, MLOps",AWS Certified Cloud Practitioner,None,0,Cloud Engineer,19.9,0
+Siddharth Sharma,6.36,"Agile, Power BI, Requirements Analysis, Excel, SQL, Tableau, NLP, MLOps",None,None,0,Business Analyst,19.8,0
+Diya Verma,9.39,"Wireshark, Networking, Cryptography, Pentesting",Docker Certified Associate,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,63.4,1
+Riya Verma,6.68,"SQL, Deep Learning, Machine Learning",None,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,33.8,0
+Aditi Choudhury,7.54,"Docker, Bash, Terraform, Python, Cloud Security, Machine Learning, Data Visualization",AWS Certified Cloud Practitioner,Smart Attendance System using Face Recognition,0,Cloud Engineer,47.7,0
+Siddharth Choudhury,9.06,"Linux, AWS, Bash, Kubernetes, Docker","AWS Certified Cloud Practitioner, Microsoft Certified: Azure Fundamentals","Real-time Chat Application, Health Insurance Cost Predictor",0,Cloud Engineer,66.6,1
+Yash Patel,9.28,"NLP, Deep Learning, MLOps, Linux","Certified ScrumMaster (CSM), Google Data Analytics Certificate","Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,AI/ML Engineer,57.1,1
+Aditi Singh,6.45,"Statistics, SQL, Power BI, Excel, Data Visualization, Python",IBM Data Science Professional,Health Insurance Cost Predictor,0,Data Analyst,28.0,0
+Riya Mishra,8.38,"Docker, Cloud Security, Python, MLOps, Machine Learning",AWS Certified Cloud Practitioner,"Real-time Chat Application, Portfolio Risk Analyzer, Customer Churn Prediction App",0,Cloud Engineer,46.7,0
+Yash Mehra,6.62,"Bash, Terraform, Docker, Kubernetes, AWS, Machine Learning, SQL","AWS Certified Cloud Practitioner, Google Data Analytics Certificate",None,0,Cloud Engineer,31.3,0
+Sanjana Das,6.28,"Statistics, Python, Tableau, SQL",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer, Health Insurance Cost Predictor, Real-time Chat Application",0,Data Analyst,27.3,0
+Ishan Singh,9.2,"Pandas, Statistics, Data Visualization, R, Kubernetes, TensorFlow",IBM Data Science Professional,None,0,Data Scientist,52.2,0
+Arjun Joshi,6.22,"Security+, Pentesting, Cryptography, Linux","CompTIA Security+, Oracle Certified Associate Java SE",Health Insurance Cost Predictor,1,Cybersecurity Specialist,32.3,0
+Amit Patel,8.26,"Data Visualization, Excel, Python, Power BI, SQL, Firewall, Networking",IBM Data Science Professional,"Customer Churn Prediction App, Automated Cloud Infrastructure Setup",1,Data Analyst,64.8,1
+Rahul Patel,6.18,"Python, Pandas, NumPy, SQL, R, Machine Learning",IBM Data Science Professional,None,1,Data Scientist,28.6,0
+Sanjana Pillai,9.24,"SQL, PyTorch, TensorFlow, MLOps, NLP, Data Visualization, Node.js","Microsoft Certified: Azure Fundamentals, CompTIA Security+, Cisco Certified Network Associate (CCNA)",Portfolio Risk Analyzer,0,AI/ML Engineer,62.1,1
+Rohan Patel,9.63,"Wireshark, Security+, Pentesting, Cryptography, Linux, AWS",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,76.3,1
+Rohan Iyer,8.14,"TensorFlow, Machine Learning, MLOps, Deep Learning",Cisco Certified Network Associate (CCNA),Network Intrusion Detection System,1,AI/ML Engineer,60.2,1
+Riya Pillai,7.36,"Machine Learning, SQL, MLOps, Pandas",Oracle Certified Associate Java SE,None,1,AI/ML Engineer,43.6,0
+Sneha Mehra,9.35,"Bash, Cloud Security, Linux, Kubernetes",AWS Certified Cloud Practitioner,E-commerce Full Stack Web App,0,Cloud Engineer,57.2,1
+Nikhil Mishra,8.21,"Pentesting, Firewall, Cryptography, Security+, Statistics",Cisco Certified Network Associate (CCNA),"E-commerce Full Stack Web App, Health Insurance Cost Predictor",0,Cybersecurity Specialist,45.7,0
+Varun Das,7.67,"SQL, Machine Learning, NumPy, R, Pandas, Kubernetes",IBM Data Science Professional,"Real-time Chat Application, Customer Churn Prediction App",1,Data Scientist,63.9,1
+Pooja Gupta,7.44,"Requirements Analysis, Agile, Business Communication, SQL, Power BI, Excel",None,None,1,Business Analyst,35.8,0
+Ananya Rao,9.29,"Deep Learning, NLP, PyTorch, Machine Learning, R","Docker Certified Associate, CompTIA Security+, Google Data Analytics Certificate","Sales Performance Dashboard, Portfolio Risk Analyzer",0,AI/ML Engineer,72.9,1
+Varun Iyer,7.35,"Tableau, Power BI, SQL, Excel, Requirements Analysis, Business Communication","Cisco Certified Network Associate (CCNA), IBM Data Science Professional","Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",0,Business Analyst,55.6,1
+Nikhil Patel,7.53,"Power BI, Tableau, Excel, SQL, Business Communication, Agile, Node.js, NLP","Docker Certified Associate, IBM Data Science Professional","Portfolio Risk Analyzer, Sales Performance Dashboard",0,Business Analyst,59.5,1
+Rohan Choudhury,6.89,"SQL, Git, HTML/CSS",Certified ScrumMaster (CSM),"Customer Churn Prediction App, Sales Performance Dashboard",0,Software Developer,36.4,0
+Nikhil Sen,6.37,"JavaScript, SQL, Node.js, Excel, Cloud Security",AWS Certified Cloud Practitioner,"Sentiment Analysis on Product Reviews, Customer Churn Prediction App",0,Software Developer,20.1,0
+Sanjana Rao,9.63,"Linux, Pentesting, Wireshark, Excel, Node.js",None,"Health Insurance Cost Predictor, Real-time Chat Application",1,Cybersecurity Specialist,70.5,1
+Kavya Kumar,6.66,"Cryptography, Networking, Linux, Security+, Firewall, Wireshark",CompTIA Security+,"Portfolio Risk Analyzer, Health Insurance Cost Predictor",0,Cybersecurity Specialist,38.0,0
+Diya Kumar,7.76,"Docker, Python, Linux",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",0,Cloud Engineer,29.1,0
+Riya Pillai,8.67,"Wireshark, Security+, Pentesting, Cryptography, Networking, Linux, Git, TensorFlow",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",1,Cybersecurity Specialist,75.5,1
+Diya Patel,9.71,"Power BI, SQL, Statistics, Python, Tableau",IBM Data Science Professional,None,0,Data Analyst,58.6,1
+Sanjana Sen,7.15,"Git, Python, JavaScript, SQL, C++","Docker Certified Associate, TensorFlow Developer Certificate","Smart Attendance System using Face Recognition, Network Intrusion Detection System, Customer Churn Prediction App",0,Software Developer,47.6,0
+Ananya Nair,9.32,"AWS, Python, Docker, Bash, Kubernetes, Terraform, Requirements Analysis, HTML/CSS",AWS Certified Cloud Practitioner,"Sentiment Analysis on Product Reviews, Network Intrusion Detection System",0,Cloud Engineer,61.8,1
+Diya Joshi,6.37,"Java, HTML/CSS, React.js, SQL, C++","Cisco Certified Network Associate (CCNA), IBM Data Science Professional","Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",0,Software Developer,37.4,0
+Riya Nair,7.3,"Terraform, Python, Linux, AWS, Kubernetes",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, Network Intrusion Detection System, Automated Cloud Infrastructure Setup",0,Cloud Engineer,40.2,0
+Arjun Verma,7.3,"R, SQL, Machine Learning, Python, NumPy, Statistics, Networking",IBM Data Science Professional,None,1,Data Scientist,50.8,0
+Aditi Mehra,9.62,"Deep Learning, NLP, SQL",None,Real-time Chat Application,0,AI/ML Engineer,55.4,1
+Amit Das,7.41,"R, Machine Learning, Pandas, SQL, Python, Data Visualization, Agile, Node.js","IBM Data Science Professional, Google Data Analytics Certificate",Sales Performance Dashboard,0,Data Scientist,52.3,0
+Ishan Das,7.43,"Python, JavaScript, Node.js, Kubernetes","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",Portfolio Risk Analyzer,1,Software Developer,47.7,0
+Rohan Patel,6.53,"Excel, Agile, Business Communication, SQL, Power BI, Requirements Analysis, Java, React.js",None,"Real-time Chat Application, Smart Attendance System using Face Recognition",0,Business Analyst,39.2,0
+Siddharth Sharma,7.45,"Python, Kubernetes, Cloud Security, AWS, Docker, Linux, NumPy",AWS Certified Cloud Practitioner,None,0,Cloud Engineer,29.2,0
+Dev Pillai,9.48,"Data Visualization, Excel, Power BI, Statistics",IBM Data Science Professional,Customer Churn Prediction App,0,Data Analyst,63.2,1
+Tanvi Verma,8.82,"Tableau, Data Visualization, Power BI","IBM Data Science Professional, AWS Certified Cloud Practitioner","Smart Attendance System using Face Recognition, Real-time Chat Application",1,Data Analyst,60.0,1
+Rahul Iyer,8.93,"Machine Learning, Data Visualization, NumPy, SQL, Python, Statistics, NLP, Linux",IBM Data Science Professional,Customer Churn Prediction App,0,Data Scientist,63.8,1
+Arjun Reddy,8.4,"Excel, Agile, SQL, Networking, Wireshark",None,Portfolio Risk Analyzer,0,Business Analyst,41.4,0
+Pooja Rao,8.75,"PyTorch, MLOps, Python, Deep Learning, Machine Learning, Cloud Security",None,"Customer Churn Prediction App, Network Intrusion Detection System",1,AI/ML Engineer,64.2,1
+Arjun Sharma,9.45,"Python, HTML/CSS, C++, Java, JavaScript, Node.js, Excel, Wireshark",Certified ScrumMaster (CSM),"Automated Cloud Infrastructure Setup, Real-time Chat Application",0,Software Developer,69.1,1
+Arjun Kumar,9.6,"Pandas, Statistics, R, Security+",IBM Data Science Professional,"E-commerce Full Stack Web App, Network Intrusion Detection System",0,Data Scientist,55.8,1
+Dev Pillai,8.26,"Networking, Linux, Firewall, Pentesting, Wireshark, AWS",None,"E-commerce Full Stack Web App, Network Intrusion Detection System",0,Cybersecurity Specialist,44.1,0
+Nikhil Nair,7.22,"Requirements Analysis, SQL, Power BI, Tableau",Microsoft Certified: Azure Fundamentals,"Network Intrusion Detection System, Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",0,Business Analyst,33.8,0
+Rahul Singh,8.22,"SQL, Requirements Analysis, Tableau, Agile, Node.js",None,"Real-time Chat Application, Customer Churn Prediction App",0,Business Analyst,47.7,0
+Kavya Choudhury,7.41,"Tableau, Excel, SQL, Power BI, Git",TensorFlow Developer Certificate,"Portfolio Risk Analyzer, Real-time Chat Application",0,Business Analyst,42.4,0
+Dev Iyer,7.23,"NLP, Machine Learning, SQL, TensorFlow, PyTorch",None,None,1,AI/ML Engineer,33.9,0
+Aditi Verma,8.46,"Power BI, Statistics, SQL",None,"Real-time Chat Application, Sales Performance Dashboard",0,Data Analyst,41.8,0
+Yash Verma,6.0,"SQL, Python, Node.js, C++, React.js",None,"Sales Performance Dashboard, Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Software Developer,29.8,0
+Ananya Sen,7.86,"TensorFlow, Deep Learning, MLOps, Python, Machine Learning, NLP, Node.js, AWS",None,Smart Attendance System using Face Recognition,0,AI/ML Engineer,34.9,0
+Tanvi Rao,6.32,"Firewall, Networking, Security+",CompTIA Security+,"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",1,Cybersecurity Specialist,28.4,0
+Varun Patel,8.55,"Cloud Security, Bash, AWS",None,"Health Insurance Cost Predictor, Real-time Chat Application",0,Cloud Engineer,46.8,0
+Yash Patel,6.66,"Data Visualization, SQL, Pandas, NumPy, MLOps","TensorFlow Developer Certificate, Google Data Analytics Certificate","Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,Data Scientist,42.9,0
+Diya Rao,7.18,"SQL, Deep Learning, PyTorch, MLOps, NLP","Oracle Certified Associate Java SE, Docker Certified Associate",E-commerce Full Stack Web App,0,AI/ML Engineer,40.1,0
+Aditi Sharma,6.12,"Python, Statistics, SQL, Tableau, Power BI","AWS Certified Cloud Practitioner, IBM Data Science Professional",Sentiment Analysis on Product Reviews,0,Data Analyst,30.4,0
+Varun Rao,8.9,"Security+, Wireshark, Cryptography, Firewall, Pentesting, Networking, Agile, AWS","Certified ScrumMaster (CSM), Microsoft Certified: Azure Fundamentals, IBM Data Science Professional","E-commerce Full Stack Web App, Real-time Chat Application",0,Cybersecurity Specialist,71.3,1
+Amit Reddy,8.26,"Kubernetes, Linux, Bash, Terraform","AWS Certified Cloud Practitioner, CompTIA Security+, Oracle Certified Associate Java SE",None,0,Cloud Engineer,53.3,0
+Yash Sen,7.65,"Python, SQL, Statistics, Data Visualization, Power BI, AWS",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Sentiment Analysis on Product Reviews",0,Data Analyst,48.9,0
+Diya Kumar,8.72,"NLP, Python, TensorFlow, SQL, Machine Learning, HTML/CSS, Cryptography",Cisco Certified Network Associate (CCNA),"Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",0,AI/ML Engineer,58.5,1
+Pooja Bose,8.64,"C++, HTML/CSS, Java, React.js, SQL, Statistics, AWS",Oracle Certified Associate Java SE,"Sales Performance Dashboard, Automated Cloud Infrastructure Setup",1,Software Developer,62.5,1
+Rohan Roy,8.81,"Bash, Python, Linux, Kubernetes, AWS","AWS Certified Cloud Practitioner, CompTIA Security+","Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,Cloud Engineer,49.6,0
+Ishan Choudhury,9.07,"Machine Learning, NLP, TensorFlow, PyTorch, Security+",Oracle Certified Associate Java SE,Automated Cloud Infrastructure Setup,0,AI/ML Engineer,61.9,1
+Yash Singh,8.53,"Wireshark, Linux, Networking, Firewall, Pentesting, Java, C++",CompTIA Security+,Smart Attendance System using Face Recognition,0,Cybersecurity Specialist,52.6,0
+Aarav Choudhury,8.63,"Power BI, Agile, Business Communication, Excel, React.js",Google Data Analytics Certificate,Network Intrusion Detection System,1,Business Analyst,62.0,1
+Nikhil Roy,9.06,"Deep Learning, MLOps, Python, TensorFlow, Machine Learning, Git, HTML/CSS","TensorFlow Developer Certificate, Docker Certified Associate","Portfolio Risk Analyzer, Network Intrusion Detection System, Automated Cloud Infrastructure Setup, Customer Churn Prediction App",1,AI/ML Engineer,88.8,1
+Nikhil Sen,6.41,"Bash, Linux, Python, Terraform, Tableau","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)","Network Intrusion Detection System, Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cloud Engineer,39.6,0
+Sneha Roy,8.62,"Cryptography, Security+, Firewall, Networking, Linux, Wireshark, React.js, C++",IBM Data Science Professional,E-commerce Full Stack Web App,0,Cybersecurity Specialist,61.3,1
+Amit Bose,6.59,"Excel, SQL, Agile, Power BI, Tableau, Requirements Analysis","Microsoft Certified: Azure Fundamentals, Cisco Certified Network Associate (CCNA)",None,1,Business Analyst,31.7,0
+Sneha Iyer,7.57,"Pandas, R, Data Visualization, SQL, NumPy",IBM Data Science Professional,None,0,Data Scientist,31.2,0
+Ishan Sen,9.16,"Agile, Excel, Business Communication, Power BI, Tableau",Certified ScrumMaster (CSM),"Customer Churn Prediction App, E-commerce Full Stack Web App",0,Business Analyst,63.5,1
+Sanjana Jha,6.82,"HTML/CSS, Python, React.js, SQL, Git, Power BI, Terraform","Google Data Analytics Certificate, Certified ScrumMaster (CSM)",E-commerce Full Stack Web App,0,Software Developer,34.7,0
+Sneha Das,6.29,"Linux, Terraform, Docker, Bash, Cryptography, Business Communication","AWS Certified Cloud Practitioner, Microsoft Certified: Azure Fundamentals",None,0,Cloud Engineer,25.2,0
+Amit Singh,6.73,"Cryptography, Linux, Security+, Networking, Wireshark, Business Communication",CompTIA Security+,"Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,42.5,0
+Sneha Mehra,7.26,"Cryptography, Wireshark, Networking",TensorFlow Developer Certificate,"Sentiment Analysis on Product Reviews, Network Intrusion Detection System",0,Cybersecurity Specialist,39.1,0
+Diya Patel,7.96,"R, NumPy, Data Visualization, Machine Learning, Statistics, Python",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition, Sales Performance Dashboard, Real-time Chat Application",0,Data Scientist,58.3,1
+Nikhil Verma,9.13,"R, Python, Machine Learning, Data Visualization, Pandas, NumPy",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Real-time Chat Application",0,Data Scientist,60.7,1
+Diya Nair,6.32,"NumPy, R, Statistics, Python, SQL, Pandas, Firewall, Java","IBM Data Science Professional, Certified ScrumMaster (CSM), Oracle Certified Associate Java SE","Health Insurance Cost Predictor, Real-time Chat Application, Network Intrusion Detection System",0,Data Scientist,42.3,0
+Varun Kumar,7.24,"HTML/CSS, SQL, Node.js, React.js, C++","Microsoft Certified: Azure Fundamentals, Cisco Certified Network Associate (CCNA)",Real-time Chat Application,0,Software Developer,47.5,0
+Sanjana Mishra,6.72,"Python, Kubernetes, Linux",Docker Certified Associate,"Health Insurance Cost Predictor, Customer Churn Prediction App",0,Cloud Engineer,22.2,0
+Diya Pillai,8.49,"Python, Kubernetes, AWS, Business Communication, Excel",AWS Certified Cloud Practitioner,"Portfolio Risk Analyzer, Smart Attendance System using Face Recognition, Real-time Chat Application",1,Cloud Engineer,68.7,1
+Varun Roy,9.05,"Security+, Pentesting, Firewall, Networking, Power BI",CompTIA Security+,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition, Portfolio Risk Analyzer",0,Cybersecurity Specialist,58.4,1
+Dev Reddy,8.88,"Machine Learning, NLP, Deep Learning, Python, SQL, MLOps",CompTIA Security+,E-commerce Full Stack Web App,0,AI/ML Engineer,60.7,1
+Rohan Sharma,8.27,"Python, Kubernetes, Cloud Security, Docker, AWS, Linux, Business Communication, Node.js",AWS Certified Cloud Practitioner,"Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor",0,Cloud Engineer,62.1,1
+Pooja Das,8.57,"R, Python, Machine Learning, Statistics, SQL, Terraform, Power BI",CompTIA Security+,Network Intrusion Detection System,0,Data Scientist,58.4,1
+Rohan Sen,9.39,"Pandas, Data Visualization, SQL",IBM Data Science Professional,"Health Insurance Cost Predictor, Customer Churn Prediction App",0,Data Scientist,58.0,1
+Ananya Mehra,6.92,"Requirements Analysis, Tableau, Agile, Business Communication, React.js, Cryptography",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Business Analyst,38.0,0
+Diya Mehra,6.01,"Power BI, Tableau, Excel, Python, SQL, Pandas",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer, Sales Performance Dashboard",0,Data Analyst,25.4,0
+Diya Iyer,8.71,"Pandas, R, Python, Machine Learning, Git, NLP",IBM Data Science Professional,Sales Performance Dashboard,1,Data Scientist,69.3,1
+Diya Choudhury,7.86,"React.js, C++, JavaScript","Oracle Certified Associate Java SE, TensorFlow Developer Certificate","Portfolio Risk Analyzer, E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Software Developer,43.4,0
+Sanjana Pillai,7.51,"Deep Learning, Machine Learning, SQL, TensorFlow, MLOps, PyTorch, Networking",AWS Certified Cloud Practitioner,Automated Cloud Infrastructure Setup,0,AI/ML Engineer,38.8,0
+Rahul Patel,6.21,"Docker, Linux, Terraform, Cloud Security, Kubernetes, Bash, C++, Statistics",AWS Certified Cloud Practitioner,"Smart Attendance System using Face Recognition, Network Intrusion Detection System",1,Cloud Engineer,50.2,0
+Kavya Rao,6.32,"Tableau, Data Visualization, Excel, Python, SQL, Pentesting, Wireshark",IBM Data Science Professional,"Customer Churn Prediction App, Sales Performance Dashboard",1,Data Analyst,41.0,0
+Dev Patel,7.3,"JavaScript, Java, HTML/CSS",Certified ScrumMaster (CSM),"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Software Developer,38.2,0
+Sneha Bose,9.55,"Data Visualization, Python, Pandas, Statistics",IBM Data Science Professional,Network Intrusion Detection System,0,Data Scientist,60.3,1
+Sneha Gupta,7.13,"Machine Learning, MLOps, Deep Learning, TensorFlow, NLP",AWS Certified Cloud Practitioner,Sales Performance Dashboard,1,AI/ML Engineer,41.0,0
+Amit Pillai,8.76,"Statistics, Pandas, Machine Learning",Oracle Certified Associate Java SE,"Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",1,Data Scientist,54.0,0
+Nikhil Gupta,7.01,"Power BI, Data Visualization, SQL, React.js, Java",Cisco Certified Network Associate (CCNA),Smart Attendance System using Face Recognition,0,Data Analyst,38.4,0
+Siddharth Roy,7.23,"Node.js, Java, SQL, C++, React.js","Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate",Portfolio Risk Analyzer,0,Software Developer,42.3,0
+Aditi Reddy,6.53,"C++, Git, SQL, React.js, JavaScript, Java, Networking",None,Portfolio Risk Analyzer,0,Software Developer,20.9,0
+Rahul Das,8.46,"Linux, Cryptography, Pentesting, Wireshark, Security+, TensorFlow","Certified ScrumMaster (CSM), Microsoft Certified: Azure Fundamentals, CompTIA Security+",Smart Attendance System using Face Recognition,0,Cybersecurity Specialist,66.9,1
+Aarav Sharma,6.61,"Wireshark, Security+, Linux, Pentesting, PyTorch",CompTIA Security+,Customer Churn Prediction App,0,Cybersecurity Specialist,18.3,0
+Ishan Iyer,7.12,"Tableau, SQL, Data Visualization, Statistics, Python, PyTorch, MLOps",Cisco Certified Network Associate (CCNA),Health Insurance Cost Predictor,0,Data Analyst,36.4,0
+Sanjana Choudhury,8.51,"Linux, Cryptography, Networking, Security+, SQL, Data Visualization",CompTIA Security+,Real-time Chat Application,0,Cybersecurity Specialist,40.2,0
+Riya Bose,8.35,"Machine Learning, Deep Learning, TensorFlow, Business Communication",CompTIA Security+,"Sales Performance Dashboard, Customer Churn Prediction App",0,AI/ML Engineer,46.7,0
+Sneha Pillai,8.02,"SQL, Agile, Tableau, NLP, Java","CompTIA Security+, Google Data Analytics Certificate, Docker Certified Associate",Sales Performance Dashboard,0,Business Analyst,58.1,1
+Aarav Sharma,8.54,"Kubernetes, Bash, Terraform, NLP, R",Google Data Analytics Certificate,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Cloud Engineer,42.3,0
+Kavya Sen,7.02,"Agile, Requirements Analysis, Business Communication",Oracle Certified Associate Java SE,None,1,Business Analyst,30.5,0
+Yash Joshi,9.79,"AWS, Bash, Docker, Linux, Cloud Security, Python","AWS Certified Cloud Practitioner, Google Data Analytics Certificate",Real-time Chat Application,0,Cloud Engineer,77.1,1
+Rohan Nair,7.88,"Bash, Docker, AWS, Linux, Cloud Security, Requirements Analysis",AWS Certified Cloud Practitioner,Smart Attendance System using Face Recognition,0,Cloud Engineer,47.9,0
+Kavya Rao,8.56,"Cloud Security, Terraform, Python",AWS Certified Cloud Practitioner,Sentiment Analysis on Product Reviews,0,Cloud Engineer,49.7,0
+Kavya Nair,9.1,"Java, JavaScript, React.js, SQL, Networking",Docker Certified Associate,"Portfolio Risk Analyzer, Real-time Chat Application",0,Software Developer,48.1,0
+Kavya Iyer,9.18,"Linux, Python, Cloud Security",AWS Certified Cloud Practitioner,Network Intrusion Detection System,0,Cloud Engineer,48.5,0
+Dev Gupta,7.45,"Kubernetes, AWS, Docker, Linux, Cloud Security, Cryptography, Node.js","Microsoft Certified: Azure Fundamentals, AWS Certified Cloud Practitioner, Google Data Analytics Certificate",None,1,Cloud Engineer,52.9,0
+Ishan Mishra,9.73,"Excel, Tableau, Power BI, Business Communication, HTML/CSS, React.js",CompTIA Security+,"Customer Churn Prediction App, Smart Attendance System using Face Recognition",0,Business Analyst,73.9,1
+Dev Sen,6.12,"NLP, Python, Machine Learning, SQL",None,"Automated Cloud Infrastructure Setup, E-commerce Full Stack Web App",0,AI/ML Engineer,21.2,0
+Pooja Reddy,8.87,"Data Visualization, Python, Excel, SQL, Power BI, MLOps, R",TensorFlow Developer Certificate,"Sentiment Analysis on Product Reviews, Customer Churn Prediction App",0,Data Analyst,64.8,1
+Amit Gupta,8.72,"Java, C++, Python, Git, React.js, Node.js",IBM Data Science Professional,Customer Churn Prediction App,1,Software Developer,53.7,0
+Tanvi Sharma,6.89,"Terraform, Cloud Security, Linux, Kubernetes, Docker, Python",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, E-commerce Full Stack Web App",0,Cloud Engineer,43.9,0
+Rahul Reddy,7.03,"Bash, Docker, Python, Terraform, Pentesting","AWS Certified Cloud Practitioner, TensorFlow Developer Certificate","Health Insurance Cost Predictor, Network Intrusion Detection System",0,Cloud Engineer,37.9,0
+Yash Jha,6.28,"Security+, Pentesting, Networking, Cryptography, Firewall, Wireshark, Business Communication",CompTIA Security+,"Portfolio Risk Analyzer, Network Intrusion Detection System",1,Cybersecurity Specialist,38.8,0
+Nikhil Patel,8.44,"AWS, Cloud Security, Python, Firewall, Machine Learning",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, Smart Attendance System using Face Recognition, Customer Churn Prediction App",0,Cloud Engineer,53.2,0
+Riya Roy,6.32,"Pentesting, Security+, Wireshark, Networking, Cryptography, Firewall, Bash",CompTIA Security+,"Sentiment Analysis on Product Reviews, Customer Churn Prediction App",0,Cybersecurity Specialist,25.1,0
+Pooja Mehra,8.16,"Power BI, Excel, Python, Data Visualization, SQL, Tableau, Agile, AWS","IBM Data Science Professional, Oracle Certified Associate Java SE","Network Intrusion Detection System, Sales Performance Dashboard",0,Data Analyst,69.4,1
+Dev Choudhury,8.41,"Linux, Terraform, Python, Cloud Security, SQL",AWS Certified Cloud Practitioner,Real-time Chat Application,0,Cloud Engineer,51.8,0
+Ananya Nair,9.65,"AWS, Kubernetes, Docker, PyTorch, Pandas",AWS Certified Cloud Practitioner,"Smart Attendance System using Face Recognition, Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews, E-commerce Full Stack Web App",0,Cloud Engineer,68.1,1
+Varun Kumar,6.57,"Cryptography, Security+, Firewall, Pentesting, Networking, Machine Learning",CompTIA Security+,"Health Insurance Cost Predictor, Real-time Chat Application",0,Cybersecurity Specialist,33.5,0
+Arjun Gupta,7.04,"SQL, Business Communication, Tableau, Firewall, Excel",Microsoft Certified: Azure Fundamentals,Sales Performance Dashboard,0,Business Analyst,26.2,0
+Nikhil Singh,8.76,"NumPy, Machine Learning, Python, R",IBM Data Science Professional,Health Insurance Cost Predictor,0,Data Scientist,39.6,0
+Siddharth Mishra,8.29,"Requirements Analysis, Tableau, Business Communication, SQL, Excel, Agile, Power BI, HTML/CSS",Docker Certified Associate,"Real-time Chat Application, Portfolio Risk Analyzer",0,Business Analyst,63.9,1
+Ishan Jha,9.21,"TensorFlow, MLOps, NLP, Python, PyTorch, Terraform","Cisco Certified Network Associate (CCNA), Oracle Certified Associate Java SE","Portfolio Risk Analyzer, Network Intrusion Detection System",0,AI/ML Engineer,58.3,1
+Aarav Gupta,7.41,"Node.js, Java, HTML/CSS, Git, C++",None,"Real-time Chat Application, Health Insurance Cost Predictor, Customer Churn Prediction App",0,Software Developer,33.2,0
+Yash Jha,7.48,"Power BI, Tableau, Excel, Pandas, Kubernetes",TensorFlow Developer Certificate,"E-commerce Full Stack Web App, Sales Performance Dashboard, Automated Cloud Infrastructure Setup",1,Business Analyst,51.7,0
+Ishan Sen,8.73,"NLP, SQL, MLOps, Machine Learning, Python, Firewall, Kubernetes",Google Data Analytics Certificate,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,AI/ML Engineer,55.1,1
+Ananya Joshi,9.19,"Git, HTML/CSS, Java, React.js",CompTIA Security+,Health Insurance Cost Predictor,0,Software Developer,53.9,0
+Tanvi Nair,9.37,"Node.js, Python, React.js, Tableau",None,"Sales Performance Dashboard, Automated Cloud Infrastructure Setup, Network Intrusion Detection System",0,Software Developer,57.6,1
+Tanvi Mishra,6.15,"C++, SQL, Java, Node.js, Git, Python, Kubernetes","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals","E-commerce Full Stack Web App, Sales Performance Dashboard",0,Software Developer,31.1,0
+Kavya Choudhury,9.4,"Docker, Linux, Bash, Kubernetes, Terraform",Oracle Certified Associate Java SE,"E-commerce Full Stack Web App, Portfolio Risk Analyzer",1,Cloud Engineer,78.7,1
+Dev Patel,7.21,"JavaScript, SQL, Java, HTML/CSS, React.js, Tableau, Cryptography",Microsoft Certified: Azure Fundamentals,"Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Software Developer,36.0,0
+Arjun Joshi,6.16,"Statistics, R, SQL, Pandas, Data Visualization",Certified ScrumMaster (CSM),Automated Cloud Infrastructure Setup,0,Data Scientist,13.5,0
+Aarav Sen,7.25,"SQL, Tableau, Business Communication",Certified ScrumMaster (CSM),"Sales Performance Dashboard, Portfolio Risk Analyzer",0,Business Analyst,40.5,0
+Sneha Das,8.45,"Business Communication, Requirements Analysis, Excel, React.js, Pentesting",None,Health Insurance Cost Predictor,1,Business Analyst,58.3,1
+Ishan Verma,8.25,"Pentesting, Firewall, Linux, Wireshark, Security+, MLOps","CompTIA Security+, Oracle Certified Associate Java SE, Docker Certified Associate","Sentiment Analysis on Product Reviews, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,55.3,1
+Varun Iyer,8.15,"C++, JavaScript, Git, Node.js, MLOps, R","AWS Certified Cloud Practitioner, Docker Certified Associate",None,1,Software Developer,66.4,1
+Diya Mehra,6.6,"Tableau, SQL, Data Visualization, Statistics, Python",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Sales Performance Dashboard, E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,Data Analyst,30.0,0
+Tanvi Iyer,9.77,"NLP, Machine Learning, TensorFlow, Firewall",CompTIA Security+,"E-commerce Full Stack Web App, Customer Churn Prediction App",1,AI/ML Engineer,77.1,1
+Ishan Patel,6.26,"Java, Python, Node.js, PyTorch, Pentesting",IBM Data Science Professional,"Network Intrusion Detection System, Customer Churn Prediction App, Sales Performance Dashboard, Health Insurance Cost Predictor",0,Software Developer,44.4,0
+Riya Iyer,6.41,"TensorFlow, PyTorch, Deep Learning, NLP, Statistics, SQL",None,Automated Cloud Infrastructure Setup,0,AI/ML Engineer,25.7,0
+Varun Kumar,6.63,"Data Visualization, R, Statistics, SQL, NumPy, Deep Learning","IBM Data Science Professional, Google Data Analytics Certificate",Real-time Chat Application,0,Data Scientist,34.3,0
+Kavya Nair,6.24,"Linux, Kubernetes, Docker, Bash, Pandas, Security+","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate",Real-time Chat Application,0,Cloud Engineer,27.0,0
+Sneha Reddy,7.53,"Machine Learning, SQL, Python, R, Data Visualization, JavaScript, Git",IBM Data Science Professional,"Network Intrusion Detection System, Automated Cloud Infrastructure Setup",0,Data Scientist,38.1,0
+Rohan Sen,7.59,"Linux, Security+, Pentesting",CompTIA Security+,"Network Intrusion Detection System, E-commerce Full Stack Web App",0,Cybersecurity Specialist,30.8,0
+Diya Nair,7.66,"NumPy, Pandas, Python, Statistics, R, SQL",Certified ScrumMaster (CSM),"Customer Churn Prediction App, Portfolio Risk Analyzer",0,Data Scientist,44.7,0
+Pooja Patel,6.58,"Pentesting, Security+, Firewall, Docker, Java",CompTIA Security+,Sales Performance Dashboard,0,Cybersecurity Specialist,17.9,0
+Aditi Bose,8.54,"SQL, Git, Python, HTML/CSS, Java, C++",IBM Data Science Professional,"E-commerce Full Stack Web App, Network Intrusion Detection System",0,Software Developer,57.7,1
+Varun Joshi,9.47,"TensorFlow, MLOps, Machine Learning, PyTorch, SQL, Bash",None,Health Insurance Cost Predictor,0,AI/ML Engineer,47.9,0
+Varun Jha,7.17,"Cloud Security, Bash, Python, Kubernetes, Data Visualization",Docker Certified Associate,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Cloud Engineer,29.6,0
+Siddharth Singh,7.0,"NLP, Deep Learning, SQL, Machine Learning, TensorFlow, Python, C++, Docker",TensorFlow Developer Certificate,None,0,AI/ML Engineer,35.1,0
+Varun Kumar,9.73,"Agile, Requirements Analysis, SQL, NumPy",Cisco Certified Network Associate (CCNA),"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Business Analyst,70.3,1
+Sanjana Das,9.59,"C++, Python, Node.js, Pandas, Deep Learning",Oracle Certified Associate Java SE,None,0,Software Developer,47.8,0
+Rahul Sen,8.32,"Pentesting, Firewall, Linux, Security+, Cryptography",Certified ScrumMaster (CSM),"Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,49.0,0
+Diya Nair,8.95,"Wireshark, Pentesting, Linux, Cryptography",None,"Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews",0,Cybersecurity Specialist,43.9,0
+Kavya Choudhury,8.56,"SQL, React.js, Git",CompTIA Security+,Customer Churn Prediction App,0,Software Developer,48.2,0
+Amit Verma,7.68,"PyTorch, TensorFlow, Deep Learning, Python, NLP, Tableau","AWS Certified Cloud Practitioner, IBM Data Science Professional, Docker Certified Associate",None,0,AI/ML Engineer,42.2,0
+Tanvi Das,6.14,"Terraform, Python, Docker, Cloud Security, Requirements Analysis",AWS Certified Cloud Practitioner,"Customer Churn Prediction App, Smart Attendance System using Face Recognition, Sales Performance Dashboard",0,Cloud Engineer,20.8,0
+Siddharth Nair,7.7,"Machine Learning, Python, MLOps, SQL, PyTorch, Networking, Business Communication",None,Sentiment Analysis on Product Reviews,0,AI/ML Engineer,40.4,0
+Siddharth Joshi,7.31,"JavaScript, Python, SQL, Java",None,Smart Attendance System using Face Recognition,0,Software Developer,24.1,0
+Sneha Jha,8.2,"Business Communication, SQL, Requirements Analysis, Power BI",TensorFlow Developer Certificate,Health Insurance Cost Predictor,1,Business Analyst,49.0,0
+Amit Pillai,6.31,"Python, Tableau, Excel, Statistics, SQL, Power BI, Terraform",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard, Portfolio Risk Analyzer",0,Data Analyst,41.0,0
+Riya Sharma,9.19,"Firewall, Linux, Security+, Wireshark, Bash, Python","CompTIA Security+, IBM Data Science Professional","Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Cybersecurity Specialist,75.6,1
+Pooja Rao,8.31,"Cloud Security, Bash, Docker, Terraform, AWS, Linux, NLP",AWS Certified Cloud Practitioner,"E-commerce Full Stack Web App, Real-time Chat Application",0,Cloud Engineer,63.2,1
+Diya Gupta,6.61,"Deep Learning, TensorFlow, Machine Learning, R, Docker",None,"Health Insurance Cost Predictor, Smart Attendance System using Face Recognition",1,AI/ML Engineer,41.7,0
+Pooja Patel,6.38,"SQL, React.js, JavaScript, HTML/CSS, Python, Java, Terraform, Tableau","Oracle Certified Associate Java SE, TensorFlow Developer Certificate, Cisco Certified Network Associate (CCNA)","Smart Attendance System using Face Recognition, Automated Cloud Infrastructure Setup",0,Software Developer,40.2,0
+Aditi Sharma,7.82,"Business Communication, Excel, Power BI",None,"Customer Churn Prediction App, Health Insurance Cost Predictor",0,Business Analyst,28.9,0
+Rahul Singh,7.28,"Python, TensorFlow, NLP, Deep Learning, PyTorch, MLOps, Pandas, Business Communication","Docker Certified Associate, IBM Data Science Professional","Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,AI/ML Engineer,46.6,0
+Yash Singh,6.47,"Excel, SQL, Requirements Analysis, Agile, Business Communication, Tableau, Bash, TensorFlow",Cisco Certified Network Associate (CCNA),"Smart Attendance System using Face Recognition, E-commerce Full Stack Web App, Customer Churn Prediction App",1,Business Analyst,59.8,1
+Riya Mishra,6.28,"Linux, Pentesting, Wireshark, Cryptography, Security+, Python",None,"Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,Cybersecurity Specialist,20.1,0
+Ishan Rao,7.99,"TensorFlow, Deep Learning, PyTorch, SQL",AWS Certified Cloud Practitioner,None,0,AI/ML Engineer,41.3,0
+Aditi Bose,9.34,"Deep Learning, PyTorch, TensorFlow, NLP, Machine Learning",Certified ScrumMaster (CSM),"Sales Performance Dashboard, Real-time Chat Application",0,AI/ML Engineer,55.7,1
+Ananya Rao,7.22,"Python, SQL, C++, React.js, Java, Node.js",Cisco Certified Network Associate (CCNA),None,0,Software Developer,38.4,0
+Ananya Kumar,6.2,"Cryptography, Security+, Firewall, Networking, Wireshark, SQL",None,"Sentiment Analysis on Product Reviews, E-commerce Full Stack Web App, Real-time Chat Application",1,Cybersecurity Specialist,31.6,0
+Sneha Patel,9.11,"Excel, Requirements Analysis, Tableau, Agile, Business Communication, Power BI","Certified ScrumMaster (CSM), Microsoft Certified: Azure Fundamentals, CompTIA Security+",Sales Performance Dashboard,0,Business Analyst,62.6,1
+Rahul Reddy,6.5,"Machine Learning, Deep Learning, TensorFlow, MLOps, AWS, Firewall",None,"Real-time Chat Application, E-commerce Full Stack Web App, Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",1,AI/ML Engineer,52.4,0
+Nikhil Nair,8.03,"MLOps, Deep Learning, SQL","Microsoft Certified: Azure Fundamentals, CompTIA Security+, AWS Certified Cloud Practitioner","Health Insurance Cost Predictor, Network Intrusion Detection System, Real-time Chat Application",1,AI/ML Engineer,56.0,1
+Ishan Reddy,9.59,"React.js, Node.js, SQL","TensorFlow Developer Certificate, IBM Data Science Professional","Automated Cloud Infrastructure Setup, Real-time Chat Application",1,Software Developer,65.5,1
+Yash Rao,8.74,"Power BI, Data Visualization, Tableau, R, Security+",Microsoft Certified: Azure Fundamentals,E-commerce Full Stack Web App,0,Data Analyst,44.0,0
+Dev Nair,6.88,"Requirements Analysis, Agile, Business Communication, SQL, Python, Power BI",Google Data Analytics Certificate,Network Intrusion Detection System,0,Business Analyst,24.3,0
+Rahul Nair,6.43,"Excel, Statistics, Data Visualization, Terraform",None,"Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Data Analyst,18.2,0
+Tanvi Das,8.67,"Security+, Linux, Cryptography, NumPy",CompTIA Security+,"Portfolio Risk Analyzer, E-commerce Full Stack Web App",0,Cybersecurity Specialist,54.0,0
+Ishan Patel,8.27,"Python, TensorFlow, PyTorch, Excel, SQL",Google Data Analytics Certificate,"Sales Performance Dashboard, Customer Churn Prediction App, Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,AI/ML Engineer,61.6,1
+Siddharth Roy,8.39,"Python, NumPy, Machine Learning, Deep Learning, Git",Cisco Certified Network Associate (CCNA),"Real-time Chat Application, Portfolio Risk Analyzer",0,Data Scientist,49.4,0
+Varun Singh,9.33,"Node.js, SQL, JavaScript, C++, Python, Requirements Analysis, Statistics",None,Smart Attendance System using Face Recognition,1,Software Developer,71.8,1
+Rohan Nair,9.23,"SQL, Python, C++, HTML/CSS, JavaScript, React.js, Tableau, Bash",Microsoft Certified: Azure Fundamentals,"Sentiment Analysis on Product Reviews, E-commerce Full Stack Web App",1,Software Developer,69.8,1
+Nikhil Joshi,9.54,"Python, NumPy, Data Visualization, Statistics, SQL, R, Linux",None,"Sales Performance Dashboard, Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",1,Data Scientist,85.6,1
+Diya Roy,9.02,"Tableau, SQL, Excel, Business Communication, JavaScript, Kubernetes","Microsoft Certified: Azure Fundamentals, Google Data Analytics Certificate, TensorFlow Developer Certificate","Sales Performance Dashboard, Network Intrusion Detection System",0,Business Analyst,64.4,1
+Diya Gupta,9.63,"Linux, AWS, Cloud Security, Terraform, Bash",AWS Certified Cloud Practitioner,Automated Cloud Infrastructure Setup,0,Cloud Engineer,51.2,0
+Tanvi Choudhury,7.14,"NumPy, Data Visualization, R, Machine Learning, SQL, Pandas, Python","Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals","Portfolio Risk Analyzer, Sales Performance Dashboard, Network Intrusion Detection System",0,Data Scientist,43.3,0
+Ishan Mishra,7.65,"SQL, Requirements Analysis, Business Communication, Kubernetes, Power BI","Docker Certified Associate, CompTIA Security+",Customer Churn Prediction App,0,Business Analyst,43.0,0
+Tanvi Nair,6.04,"Security+, Linux, Firewall, Wireshark, Pentesting",None,Portfolio Risk Analyzer,0,Cybersecurity Specialist,10.2,0
+Amit Choudhury,8.16,"Cryptography, Wireshark, Networking, Pentesting, Firewall, Data Visualization, Java",CompTIA Security+,E-commerce Full Stack Web App,1,Cybersecurity Specialist,66.1,1
+Ananya Bose,8.11,"Excel, SQL, Power BI, Business Communication, Agile, Tableau, Bash",Oracle Certified Associate Java SE,"Portfolio Risk Analyzer, Sales Performance Dashboard",1,Business Analyst,68.3,1
+Ananya Das,7.92,"Cryptography, Wireshark, Linux, Security+, Pentesting, Cloud Security, R",None,None,0,Cybersecurity Specialist,47.2,0
+Kavya Pillai,9.79,"Kubernetes, Terraform, Docker, Cloud Security","AWS Certified Cloud Practitioner, Docker Certified Associate, Certified ScrumMaster (CSM)",Sentiment Analysis on Product Reviews,0,Cloud Engineer,66.6,1
+Rohan Iyer,7.7,"SQL, HTML/CSS, React.js, Node.js, NLP",None,Health Insurance Cost Predictor,0,Software Developer,41.5,0
+Amit Jha,9.71,"Python, Bash, Docker, Kubernetes, Cloud Security, AWS, C++",None,"Sentiment Analysis on Product Reviews, Real-time Chat Application",0,Cloud Engineer,62.6,1
+Aditi Nair,6.65,"Tableau, Power BI, Excel, Statistics, Python",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Health Insurance Cost Predictor",1,Data Analyst,35.3,0
+Amit Joshi,6.41,"Bash, Linux, Kubernetes, AWS, Python, Git","CompTIA Security+, Microsoft Certified: Azure Fundamentals","Sentiment Analysis on Product Reviews, Sales Performance Dashboard",1,Cloud Engineer,42.0,0
+Amit Sharma,8.47,"Machine Learning, NLP, Python, TensorFlow, Deep Learning, PyTorch",Docker Certified Associate,Automated Cloud Infrastructure Setup,1,AI/ML Engineer,54.3,0
+Kavya Joshi,6.39,"Python, SQL, TensorFlow, MLOps, Machine Learning, JavaScript, Business Communication","TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals, Certified ScrumMaster (CSM)","Health Insurance Cost Predictor, Portfolio Risk Analyzer",0,AI/ML Engineer,52.8,0
+Ishan Gupta,7.38,"Kubernetes, Docker, AWS, Data Visualization",None,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Cloud Engineer,28.9,0
+Aditi Gupta,7.38,"Pandas, Statistics, SQL, Python, JavaScript, Cryptography",IBM Data Science Professional,"Smart Attendance System using Face Recognition, Health Insurance Cost Predictor",0,Data Scientist,40.5,0
+Rahul Patel,6.06,"Excel, Statistics, Python, Tableau, Data Visualization, Networking","Oracle Certified Associate Java SE, TensorFlow Developer Certificate",E-commerce Full Stack Web App,0,Data Analyst,30.7,0
+Tanvi Sen,8.8,"Deep Learning, MLOps, SQL",Google Data Analytics Certificate,"Sales Performance Dashboard, Health Insurance Cost Predictor",0,AI/ML Engineer,44.0,0
+Varun Bose,8.52,"AWS, Kubernetes, Terraform, Cloud Security, Bash, MLOps",AWS Certified Cloud Practitioner,"Sentiment Analysis on Product Reviews, Network Intrusion Detection System, Customer Churn Prediction App, Health Insurance Cost Predictor",0,Cloud Engineer,67.0,1
+Rahul Singh,9.16,"SQL, R, Python, Pandas, Machine Learning",CompTIA Security+,"Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Data Scientist,62.4,1
+Tanvi Reddy,9.11,"Security+, Wireshark, Firewall, Pandas",CompTIA Security+,Health Insurance Cost Predictor,0,Cybersecurity Specialist,50.7,0
+Arjun Choudhury,6.29,"Business Communication, Requirements Analysis, Excel, Git",Docker Certified Associate,"E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews",0,Business Analyst,18.0,0
+Rahul Sharma,8.08,"Agile, Excel, Requirements Analysis, Power BI, SQL",IBM Data Science Professional,"Customer Churn Prediction App, E-commerce Full Stack Web App",0,Business Analyst,53.1,0
+Dev Reddy,7.24,"Requirements Analysis, SQL, Excel",None,"Automated Cloud Infrastructure Setup, Real-time Chat Application, E-commerce Full Stack Web App",0,Business Analyst,39.7,0
+Yash Verma,7.68,"R, Statistics, SQL, Python, Machine Learning","IBM Data Science Professional, Docker Certified Associate",Sales Performance Dashboard,0,Data Scientist,51.7,0
+Kavya Choudhury,9.6,"Power BI, Tableau, Excel, Requirements Analysis, AWS",Docker Certified Associate,None,0,Business Analyst,58.5,1
+Ishan Gupta,8.42,"SQL, JavaScript, Git, HTML/CSS, R, Kubernetes",TensorFlow Developer Certificate,"Customer Churn Prediction App, Health Insurance Cost Predictor, Network Intrusion Detection System",0,Software Developer,47.5,0
+Aarav Rao,9.68,"Git, React.js, HTML/CSS, Python",None,"Sales Performance Dashboard, Portfolio Risk Analyzer",0,Software Developer,60.8,1
+Nikhil Patel,9.27,"Security+, Pentesting, Linux, Firewall, React.js, NLP","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)","Sales Performance Dashboard, Customer Churn Prediction App",0,Cybersecurity Specialist,69.5,1
+Aditi Das,8.06,"Python, SQL, Excel, Statistics, Kubernetes, Java",IBM Data Science Professional,"E-commerce Full Stack Web App, Health Insurance Cost Predictor, Sales Performance Dashboard",0,Data Analyst,45.3,0
+Dev Sharma,7.51,"Pandas, Python, Machine Learning, R, SQL",IBM Data Science Professional,Customer Churn Prediction App,0,Data Scientist,36.7,0
+Pooja Patel,6.5,"Wireshark, Linux, Pentesting, Firewall, Cryptography, Python","CompTIA Security+, Google Data Analytics Certificate",None,0,Cybersecurity Specialist,28.0,0
+Tanvi Das,9.4,"Tableau, SQL, Agile, Bash",Google Data Analytics Certificate,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Business Analyst,66.6,1
+Pooja Bose,9.72,"Security+, Firewall, Pentesting, Networking, Wireshark",CompTIA Security+,"Automated Cloud Infrastructure Setup, Customer Churn Prediction App, Sentiment Analysis on Product Reviews",0,Cybersecurity Specialist,72.1,1
+Rohan Sen,9.78,"Firewall, Pentesting, Linux, Security+, Cryptography, AWS",CompTIA Security+,Portfolio Risk Analyzer,0,Cybersecurity Specialist,56.8,1
+Riya Verma,8.65,"Python, Data Visualization, Excel, Statistics, Power BI, Tableau",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Data Analyst,48.8,0
+Tanvi Jha,6.7,"JavaScript, React.js, Git, Python","Certified ScrumMaster (CSM), AWS Certified Cloud Practitioner",Sales Performance Dashboard,1,Software Developer,36.7,0
+Ishan Jha,6.99,"React.js, Git, C++, MLOps, Kubernetes",None,None,0,Software Developer,14.2,0
+Aditi Patel,8.83,"Tableau, Statistics, Python","IBM Data Science Professional, Docker Certified Associate","Health Insurance Cost Predictor, Network Intrusion Detection System",0,Data Analyst,56.1,1
+Ishan Iyer,7.5,"Machine Learning, SQL, Deep Learning, MLOps, Excel, Cryptography",Docker Certified Associate,"Health Insurance Cost Predictor, Sales Performance Dashboard",0,AI/ML Engineer,40.6,0
+Rahul Singh,8.31,"Python, Statistics, Tableau, JavaScript","Oracle Certified Associate Java SE, Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA)",Network Intrusion Detection System,0,Data Analyst,54.7,0
+Rahul Rao,9.31,"Machine Learning, MLOps, TensorFlow, Python, Statistics, Tableau",None,"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,AI/ML Engineer,67.0,1
+Kavya Choudhury,7.22,"Statistics, Power BI, Python, SQL, Excel, Tableau, MLOps, HTML/CSS",CompTIA Security+,"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Data Analyst,45.0,0
+Siddharth Jha,6.8,"Java, Git, JavaScript, SQL, Python, React.js, R, Excel",None,"Customer Churn Prediction App, Health Insurance Cost Predictor",0,Software Developer,34.3,0
+Ananya Mishra,6.76,"Data Visualization, Python, R, SQL, Terraform, Excel",IBM Data Science Professional,E-commerce Full Stack Web App,1,Data Scientist,35.6,0
+Tanvi Nair,6.08,"Excel, Requirements Analysis, SQL, Security+, Pandas",None,"Health Insurance Cost Predictor, Automated Cloud Infrastructure Setup",1,Business Analyst,31.4,0
+Aditi Gupta,6.22,"Tableau, Excel, SQL, Business Communication, HTML/CSS, TensorFlow","Certified ScrumMaster (CSM), Docker Certified Associate","Automated Cloud Infrastructure Setup, Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor",0,Business Analyst,31.7,0
+Varun Das,7.32,"AWS, Terraform, Kubernetes",AWS Certified Cloud Practitioner,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Cloud Engineer,24.0,0
+Ananya Mehra,6.32,"HTML/CSS, Node.js, Python, React.js, Java, SQL","Google Data Analytics Certificate, Cisco Certified Network Associate (CCNA)","Sales Performance Dashboard, Customer Churn Prediction App, Portfolio Risk Analyzer",1,Software Developer,50.8,0
+Sneha Das,9.59,"MLOps, Machine Learning, Python, TensorFlow, SQL, PyTorch, Networking, Java","Oracle Certified Associate Java SE, IBM Data Science Professional","E-commerce Full Stack Web App, Network Intrusion Detection System",0,AI/ML Engineer,73.1,1
+Amit Reddy,7.21,"C++, React.js, JavaScript, Python, Bash",Microsoft Certified: Azure Fundamentals,Customer Churn Prediction App,0,Software Developer,25.1,0
+Siddharth Mishra,9.29,"Excel, Tableau, Power BI, SQL, Python, Data Visualization, Requirements Analysis, Node.js",IBM Data Science Professional,Network Intrusion Detection System,1,Data Analyst,68.2,1
+Varun Roy,7.06,"Cryptography, Pentesting, Networking, Security+, Linux, Firewall, R","CompTIA Security+, Microsoft Certified: Azure Fundamentals","Network Intrusion Detection System, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,61.0,1
+Sneha Sen,7.7,"Machine Learning, MLOps, Python, HTML/CSS",Google Data Analytics Certificate,"Automated Cloud Infrastructure Setup, Real-time Chat Application",1,AI/ML Engineer,50.4,0
+Amit Mehra,9.16,"Machine Learning, Data Visualization, R, Pandas, Statistics, Docker",CompTIA Security+,"E-commerce Full Stack Web App, Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",1,Data Scientist,79.8,1
+Nikhil Rao,6.69,"Data Visualization, R, NumPy, Statistics, Pandas, Machine Learning, Requirements Analysis, MLOps","IBM Data Science Professional, TensorFlow Developer Certificate, AWS Certified Cloud Practitioner","E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,Data Scientist,52.3,0
+Dev Bose,9.68,"Statistics, Python, SQL, Tableau, Excel, Data Visualization, JavaScript, TensorFlow",Google Data Analytics Certificate,"E-commerce Full Stack Web App, Health Insurance Cost Predictor",0,Data Analyst,67.2,1
+Amit Rao,9.07,"Power BI, Requirements Analysis, SQL, AWS, Wireshark",None,"Health Insurance Cost Predictor, Customer Churn Prediction App",1,Business Analyst,71.4,1
+Ishan Pillai,8.01,"Security+, Wireshark, Cryptography, Firewall, Machine Learning","CompTIA Security+, Certified ScrumMaster (CSM)","Sales Performance Dashboard, E-commerce Full Stack Web App",0,Cybersecurity Specialist,45.7,0
+Amit Choudhury,8.23,"C++, Python, Git, Java, Data Visualization",Oracle Certified Associate Java SE,Health Insurance Cost Predictor,1,Software Developer,57.3,1
+Siddharth Gupta,6.95,"Git, HTML/CSS, Python",Certified ScrumMaster (CSM),"Network Intrusion Detection System, Portfolio Risk Analyzer, Automated Cloud Infrastructure Setup",0,Software Developer,34.2,0
+Rohan Das,8.93,"Tableau, Excel, Power BI, Requirements Analysis, Agile, PyTorch","TensorFlow Developer Certificate, AWS Certified Cloud Practitioner",Sales Performance Dashboard,1,Business Analyst,73.0,1
+Ishan Kumar,7.57,"Terraform, AWS, Kubernetes, Python, Linux, Bash, HTML/CSS","AWS Certified Cloud Practitioner, Docker Certified Associate",E-commerce Full Stack Web App,0,Cloud Engineer,41.8,0
+Amit Nair,8.2,"Requirements Analysis, Business Communication, Excel, SQL, Statistics, JavaScript","Docker Certified Associate, CompTIA Security+","Customer Churn Prediction App, Health Insurance Cost Predictor",0,Business Analyst,48.2,0
+Nikhil Reddy,6.23,"Git, JavaScript, SQL, Python, HTML/CSS","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM), CompTIA Security+","E-commerce Full Stack Web App, Sentiment Analysis on Product Reviews",0,Software Developer,43.0,0
+Rohan Reddy,9.25,"C++, HTML/CSS, JavaScript, Node.js, Java, Python, Linux",None,"Sales Performance Dashboard, Health Insurance Cost Predictor, E-commerce Full Stack Web App",1,Software Developer,77.4,1
+Yash Sen,8.57,"Excel, Power BI, SQL","Docker Certified Associate, Microsoft Certified: Azure Fundamentals","Real-time Chat Application, Sales Performance Dashboard",0,Business Analyst,58.1,1
+Sanjana Singh,7.87,"Python, MLOps, PyTorch, Machine Learning","Oracle Certified Associate Java SE, IBM Data Science Professional","Network Intrusion Detection System, Real-time Chat Application",0,AI/ML Engineer,46.8,0
+Varun Singh,7.08,"MLOps, PyTorch, SQL, Deep Learning, Machine Learning, Bash",Certified ScrumMaster (CSM),"Network Intrusion Detection System, Real-time Chat Application",0,AI/ML Engineer,29.2,0
+Varun Nair,8.79,"Tableau, Power BI, Requirements Analysis, AWS",Certified ScrumMaster (CSM),"Automated Cloud Infrastructure Setup, Sentiment Analysis on Product Reviews",0,Business Analyst,53.3,0
+Sneha Iyer,7.19,"C++, Java, Node.js, HTML/CSS, JavaScript, Security+",None,"Customer Churn Prediction App, Sales Performance Dashboard",0,Software Developer,30.7,0
+Rahul Reddy,8.99,"Python, Node.js, C++, SQL, Git",None,None,0,Software Developer,53.9,0
+Varun Pillai,7.61,"Python, PyTorch, MLOps",Google Data Analytics Certificate,Network Intrusion Detection System,0,AI/ML Engineer,29.4,0
+Dev Singh,9.31,"Requirements Analysis, Excel, Tableau, SQL, Agile, Firewall, Git",None,"E-commerce Full Stack Web App, Customer Churn Prediction App, Real-time Chat Application",0,Business Analyst,62.1,1
+Varun Singh,6.43,"C++, Python, Node.js, HTML/CSS, React.js, Power BI",None,None,0,Software Developer,26.6,0
+Ishan Roy,7.33,"SQL, Business Communication, Power BI, Agile, Excel, Requirements Analysis",Cisco Certified Network Associate (CCNA),Sentiment Analysis on Product Reviews,0,Business Analyst,33.2,0
+Diya Patel,8.9,"Wireshark, Pentesting, Networking","CompTIA Security+, AWS Certified Cloud Practitioner","Smart Attendance System using Face Recognition, Real-time Chat Application, Sentiment Analysis on Product Reviews",1,Cybersecurity Specialist,75.5,1
+Riya Joshi,9.26,"Business Communication, Excel, Power BI, Git, Machine Learning","Cisco Certified Network Associate (CCNA), Microsoft Certified: Azure Fundamentals, Docker Certified Associate","Network Intrusion Detection System, Sales Performance Dashboard, Automated Cloud Infrastructure Setup",0,Business Analyst,79.6,1
+Diya Bose,6.38,"Pandas, Statistics, Machine Learning",IBM Data Science Professional,"Sales Performance Dashboard, Real-time Chat Application",0,Data Scientist,33.5,0
+Yash Bose,9.05,"Tableau, Power BI, SQL",Docker Certified Associate,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Business Analyst,51.6,0
+Aditi Bose,8.18,"Bash, Linux, Docker, Kubernetes, AWS, Agile, TensorFlow",AWS Certified Cloud Practitioner,"Real-time Chat Application, Customer Churn Prediction App, Sales Performance Dashboard, E-commerce Full Stack Web App",0,Cloud Engineer,62.3,1
+Arjun Sen,9.66,"Python, Cloud Security, Terraform, Bash, AWS, Linux",Cisco Certified Network Associate (CCNA),"Real-time Chat Application, Portfolio Risk Analyzer",0,Cloud Engineer,61.6,1
+Siddharth Reddy,9.16,"Cryptography, Pentesting, Linux, PyTorch",CompTIA Security+,Health Insurance Cost Predictor,0,Cybersecurity Specialist,45.5,0
+Pooja Mehra,6.85,"Cryptography, Security+, Firewall, Networking, Wireshark",CompTIA Security+,"Automated Cloud Infrastructure Setup, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,42.9,0
+Rahul Kumar,7.02,"Networking, Firewall, Linux, Pentesting, Cryptography, Kubernetes","CompTIA Security+, Certified ScrumMaster (CSM)",None,0,Cybersecurity Specialist,37.2,0
+Aarav Iyer,7.67,"PyTorch, Machine Learning, Python, Deep Learning, TensorFlow","CompTIA Security+, AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",Real-time Chat Application,1,AI/ML Engineer,55.6,1
+Arjun Gupta,9.3,"Power BI, Tableau, SQL",Google Data Analytics Certificate,Health Insurance Cost Predictor,0,Business Analyst,58.0,1
+Pooja Nair,9.63,"Excel, Statistics, Power BI, Python, SQL, Pandas",IBM Data Science Professional,"Network Intrusion Detection System, Smart Attendance System using Face Recognition",0,Data Analyst,57.3,1
+Dev Sen,7.82,"Tableau, Python, Excel, Data Visualization",Google Data Analytics Certificate,Smart Attendance System using Face Recognition,1,Data Analyst,43.4,0
+Rohan Mehra,6.77,"PyTorch, SQL, Deep Learning, Python, TensorFlow, NLP, Cloud Security",IBM Data Science Professional,"Customer Churn Prediction App, Network Intrusion Detection System",0,AI/ML Engineer,29.9,0
+Siddharth Pillai,7.26,"HTML/CSS, Java, Node.js, JavaScript, Linux, Pentesting",TensorFlow Developer Certificate,"Customer Churn Prediction App, Real-time Chat Application, Portfolio Risk Analyzer",1,Software Developer,59.6,1
+Dev Gupta,7.45,"Security+, Pentesting, Wireshark, Cryptography, Linux, HTML/CSS",None,"Health Insurance Cost Predictor, Real-time Chat Application",1,Cybersecurity Specialist,41.5,0
+Amit Gupta,9.23,"Pentesting, Security+, Firewall, Networking, Linux, Pandas",Google Data Analytics Certificate,Health Insurance Cost Predictor,0,Cybersecurity Specialist,63.1,1
+Aditi Das,6.76,"Terraform, Docker, Cloud Security, AWS, Python, NLP, Tableau",AWS Certified Cloud Practitioner,"Customer Churn Prediction App, Sentiment Analysis on Product Reviews",0,Cloud Engineer,46.1,0
+Rahul Singh,9.4,"Requirements Analysis, Power BI, Excel, Agile, Business Communication, Data Visualization, TensorFlow","AWS Certified Cloud Practitioner, Cisco Certified Network Associate (CCNA)",Sentiment Analysis on Product Reviews,0,Business Analyst,73.4,1
+Amit Singh,7.74,"SQL, React.js, Python, Java, Requirements Analysis",Cisco Certified Network Associate (CCNA),Real-time Chat Application,0,Software Developer,32.1,0
+Varun Pillai,8.51,"PyTorch, NLP, SQL",CompTIA Security+,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",1,AI/ML Engineer,64.8,1
+Aarav Pillai,9.37,"Business Communication, Requirements Analysis, SQL, Agile, Power BI, Excel",Google Data Analytics Certificate,"Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Business Analyst,63.8,1
+Ananya Pillai,8.33,"Terraform, AWS, Kubernetes, Data Visualization, TensorFlow",AWS Certified Cloud Practitioner,"Smart Attendance System using Face Recognition, Sales Performance Dashboard, Automated Cloud Infrastructure Setup",0,Cloud Engineer,54.0,0
+Amit Choudhury,8.04,"C++, HTML/CSS, SQL, Java, Git, NLP",CompTIA Security+,"Portfolio Risk Analyzer, Customer Churn Prediction App",0,Software Developer,47.7,0
+Rahul Verma,9.23,"Python, Pandas, Data Visualization, Statistics, Security+",IBM Data Science Professional,Network Intrusion Detection System,1,Data Scientist,61.2,1
+Ananya Singh,7.22,"Machine Learning, NumPy, Pandas, R, Data Visualization, Cryptography, NLP","IBM Data Science Professional, Docker Certified Associate, CompTIA Security+","Customer Churn Prediction App, Automated Cloud Infrastructure Setup",0,Data Scientist,50.8,0
+Siddharth Iyer,6.84,"Power BI, Statistics, Excel, Python, Tableau, SQL, Data Visualization",IBM Data Science Professional,"Real-time Chat Application, Portfolio Risk Analyzer, Health Insurance Cost Predictor, E-commerce Full Stack Web App",0,Data Analyst,50.4,0
+Ishan Mishra,6.12,"Kubernetes, Python, Cloud Security, Bash, Terraform, Docker, Wireshark",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, E-commerce Full Stack Web App",0,Cloud Engineer,35.4,0
+Amit Mishra,7.6,"Terraform, Cloud Security, Linux, Docker, Bash, Business Communication, Git","AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE, TensorFlow Developer Certificate",Real-time Chat Application,0,Cloud Engineer,60.0,1
+Varun Choudhury,9.69,"Linux, Python, Bash",AWS Certified Cloud Practitioner,"Network Intrusion Detection System, Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews",0,Cloud Engineer,57.9,1
+Arjun Singh,8.89,"TensorFlow, Deep Learning, Python, React.js",Docker Certified Associate,E-commerce Full Stack Web App,0,AI/ML Engineer,48.1,0
+Diya Singh,9.33,"Power BI, SQL, Data Visualization, Statistics, Machine Learning, Networking",IBM Data Science Professional,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,Data Analyst,72.2,1
+Tanvi Nair,6.61,"Python, TensorFlow, NLP, MLOps, Deep Learning, Agile","TensorFlow Developer Certificate, Google Data Analytics Certificate","Automated Cloud Infrastructure Setup, Network Intrusion Detection System",1,AI/ML Engineer,43.3,0
+Sneha Singh,6.9,"Security+, Linux, Pentesting, Firewall, Cryptography, Tableau, Git",None,E-commerce Full Stack Web App,1,Cybersecurity Specialist,37.9,0
+Aditi Patel,8.02,"Tableau, SQL, Excel, Requirements Analysis, Power BI, Agile, Security+",None,"Network Intrusion Detection System, Portfolio Risk Analyzer, Sentiment Analysis on Product Reviews, Automated Cloud Infrastructure Setup",0,Business Analyst,51.2,0
+Rohan Kumar,8.28,"Wireshark, Networking, Firewall, Security+, Linux, Pentesting",Microsoft Certified: Azure Fundamentals,"Smart Attendance System using Face Recognition, Customer Churn Prediction App",0,Cybersecurity Specialist,42.6,0
+Yash Das,9.17,"React.js, HTML/CSS, Java, TensorFlow",AWS Certified Cloud Practitioner,Customer Churn Prediction App,1,Software Developer,67.5,1
+Aarav Pillai,6.26,"Deep Learning, TensorFlow, Machine Learning, PyTorch, Wireshark",Google Data Analytics Certificate,"Portfolio Risk Analyzer, Sales Performance Dashboard",1,AI/ML Engineer,43.3,0
+Ishan Kumar,6.12,"SQL, Git, C++, TensorFlow",Google Data Analytics Certificate,"Network Intrusion Detection System, Health Insurance Cost Predictor",0,Software Developer,33.1,0
+Aditi Verma,9.75,"Deep Learning, PyTorch, Machine Learning",Certified ScrumMaster (CSM),"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor",0,AI/ML Engineer,56.5,1
+Sneha Roy,8.35,"Tableau, Excel, Business Communication, Bash",None,"Portfolio Risk Analyzer, Sales Performance Dashboard, Network Intrusion Detection System",0,Business Analyst,55.9,1
+Tanvi Mehra,8.25,"SQL, Python, Statistics, Power BI, Data Visualization, Excel, Git","IBM Data Science Professional, Oracle Certified Associate Java SE","Sales Performance Dashboard, Customer Churn Prediction App, E-commerce Full Stack Web App",0,Data Analyst,54.3,0
+Ananya Kumar,7.63,"Deep Learning, PyTorch, SQL","Docker Certified Associate, Microsoft Certified: Azure Fundamentals","Network Intrusion Detection System, Smart Attendance System using Face Recognition, E-commerce Full Stack Web App",1,AI/ML Engineer,64.9,1
+Aditi Gupta,6.36,"Python, Docker, AWS, Terraform, Linux, Cloud Security, Wireshark","Google Data Analytics Certificate, TensorFlow Developer Certificate, Microsoft Certified: Azure Fundamentals","Network Intrusion Detection System, Smart Attendance System using Face Recognition",0,Cloud Engineer,39.2,0
+Rahul Bose,7.78,"SQL, R, Statistics, Pandas, Data Visualization",IBM Data Science Professional,"Network Intrusion Detection System, Real-time Chat Application",0,Data Scientist,39.3,0
+Aditi Reddy,7.7,"MLOps, SQL, PyTorch, Python, Firewall, Kubernetes","AWS Certified Cloud Practitioner, Google Data Analytics Certificate, CompTIA Security+",Sales Performance Dashboard,1,AI/ML Engineer,58.8,1
+Tanvi Jha,7.42,"PyTorch, TensorFlow, Machine Learning, Linux","Certified ScrumMaster (CSM), CompTIA Security+","Sales Performance Dashboard, Portfolio Risk Analyzer",1,AI/ML Engineer,58.0,1
+Amit Choudhury,9.11,"Requirements Analysis, Business Communication, SQL",TensorFlow Developer Certificate,"Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor, E-commerce Full Stack Web App",1,Business Analyst,57.3,1
+Tanvi Mehra,9.23,"Firewall, Networking, Linux, Cryptography, Security+, Wireshark, Cloud Security",CompTIA Security+,None,0,Cybersecurity Specialist,60.2,1
+Nikhil Roy,9.4,"NumPy, R, SQL, Python, AWS","IBM Data Science Professional, Google Data Analytics Certificate",Automated Cloud Infrastructure Setup,0,Data Scientist,63.4,1
+Nikhil Iyer,8.61,"Networking, Security+, Cryptography, Statistics, Linux","Microsoft Certified: Azure Fundamentals, AWS Certified Cloud Practitioner, Oracle Certified Associate Java SE","Automated Cloud Infrastructure Setup, Portfolio Risk Analyzer",0,Cybersecurity Specialist,58.2,1
+Arjun Singh,8.56,"Python, Node.js, JavaScript, Statistics",None,"Sentiment Analysis on Product Reviews, Network Intrusion Detection System",1,Software Developer,58.2,1
+Sneha Choudhury,6.17,"SQL, Power BI, Data Visualization, Statistics, Tableau, Python, Machine Learning, AWS","IBM Data Science Professional, CompTIA Security+","Sales Performance Dashboard, Portfolio Risk Analyzer",0,Data Analyst,48.4,0
+Ananya Das,8.22,"Kubernetes, Docker, Python, Cloud Security, Bash, SQL","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM)","Customer Churn Prediction App, Sales Performance Dashboard, Portfolio Risk Analyzer",0,Cloud Engineer,59.3,1
+Kavya Sharma,7.26,"Python, SQL, TensorFlow, PyTorch, Wireshark",None,"Smart Attendance System using Face Recognition, Network Intrusion Detection System",0,AI/ML Engineer,42.5,0
+Amit Singh,7.21,"Machine Learning, R, SQL, Python, NumPy, Statistics",TensorFlow Developer Certificate,None,0,Data Scientist,22.9,0
+Pooja Choudhury,7.85,"TensorFlow, Python, SQL, NLP, Machine Learning, Pandas, Tableau",Cisco Certified Network Associate (CCNA),"E-commerce Full Stack Web App, Automated Cloud Infrastructure Setup",0,AI/ML Engineer,43.3,0
+Amit Gupta,7.66,"Python, SQL, Excel, Tableau",IBM Data Science Professional,None,0,Data Analyst,38.9,0
+Sneha Patel,6.34,"Wireshark, Linux, Firewall, Pentesting, Networking","CompTIA Security+, TensorFlow Developer Certificate",Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,28.4,0
+Arjun Mishra,6.92,"Pandas, Data Visualization, R, Statistics, SQL, NumPy",IBM Data Science Professional,"Real-time Chat Application, Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor",1,Data Scientist,52.5,0
+Sneha Singh,6.2,"Python, Bash, Terraform, Cloud Security, Docker, AWS, MLOps","Cisco Certified Network Associate (CCNA), Google Data Analytics Certificate, AWS Certified Cloud Practitioner",Customer Churn Prediction App,0,Cloud Engineer,37.8,0
+Ananya Gupta,6.21,"Firewall, Linux, Pentesting, Networking, Wireshark, Cryptography, React.js","CompTIA Security+, IBM Data Science Professional, AWS Certified Cloud Practitioner",Health Insurance Cost Predictor,1,Cybersecurity Specialist,43.5,0
+Aditi Das,9.28,"Wireshark, Security+, Networking, Cryptography, Firewall, Pentesting",CompTIA Security+,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews, Customer Churn Prediction App, Automated Cloud Infrastructure Setup",1,Cybersecurity Specialist,86.2,1
+Riya Choudhury,6.79,"Tableau, Power BI, SQL",Cisco Certified Network Associate (CCNA),"Portfolio Risk Analyzer, Customer Churn Prediction App",0,Business Analyst,32.4,0
+Varun Roy,9.26,"TensorFlow, Machine Learning, MLOps, NLP, JavaScript","Docker Certified Associate, Microsoft Certified: Azure Fundamentals, Cisco Certified Network Associate (CCNA)",Customer Churn Prediction App,0,AI/ML Engineer,62.3,1
+Sneha Das,7.8,"TensorFlow, Deep Learning, Machine Learning, Requirements Analysis, HTML/CSS","Google Data Analytics Certificate, IBM Data Science Professional, CompTIA Security+",Customer Churn Prediction App,0,AI/ML Engineer,57.9,1
+Ananya Choudhury,9.34,"C++, Git, Java",CompTIA Security+,"Real-time Chat Application, Network Intrusion Detection System",0,Software Developer,53.4,0
+Kavya Nair,9.51,"JavaScript, HTML/CSS, Git",TensorFlow Developer Certificate,Sentiment Analysis on Product Reviews,0,Software Developer,61.6,1
+Yash Iyer,9.67,"Python, Statistics, Power BI",IBM Data Science Professional,"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",0,Data Analyst,64.9,1
+Sneha Reddy,6.34,"PyTorch, Machine Learning, SQL, Deep Learning, NLP",None,Network Intrusion Detection System,0,AI/ML Engineer,22.4,0
+Riya Bose,7.58,"Python, R, NumPy, Statistics, Data Visualization","IBM Data Science Professional, TensorFlow Developer Certificate",None,0,Data Scientist,33.6,0
+Rohan Jha,6.35,"Data Visualization, R, Python, NumPy, SQL, Bash","IBM Data Science Professional, AWS Certified Cloud Practitioner","Customer Churn Prediction App, E-commerce Full Stack Web App, Sales Performance Dashboard",0,Data Scientist,39.5,0
+Diya Kumar,7.77,"PyTorch, Machine Learning, Deep Learning, TensorFlow, Cloud Security, Python","Microsoft Certified: Azure Fundamentals, CompTIA Security+","Customer Churn Prediction App, Network Intrusion Detection System",0,AI/ML Engineer,51.0,0
+Varun Das,8.02,"Tableau, Excel, SQL, Business Communication, Requirements Analysis, Pandas",None,Automated Cloud Infrastructure Setup,0,Business Analyst,47.4,0
+Tanvi Sharma,6.34,"Linux, Wireshark, Security+, Power BI","CompTIA Security+, Certified ScrumMaster (CSM)",Network Intrusion Detection System,0,Cybersecurity Specialist,30.2,0
+Amit Nair,8.6,"Agile, Tableau, Business Communication, Requirements Analysis, SQL, Excel, Node.js",AWS Certified Cloud Practitioner,"Health Insurance Cost Predictor, E-commerce Full Stack Web App",0,Business Analyst,57.3,1
+Sneha Reddy,6.63,"Pentesting, Firewall, Security+, Networking, Wireshark, Power BI, MLOps",CompTIA Security+,"Health Insurance Cost Predictor, Sentiment Analysis on Product Reviews",0,Cybersecurity Specialist,39.7,0
+Diya Choudhury,6.47,"Business Communication, Excel, Agile, SQL, Tableau, HTML/CSS, R",Oracle Certified Associate Java SE,Automated Cloud Infrastructure Setup,0,Business Analyst,33.3,0
+Rohan Mishra,9.25,"SQL, NLP, TensorFlow, Deep Learning, MLOps, PyTorch, Cloud Security",IBM Data Science Professional,Smart Attendance System using Face Recognition,0,AI/ML Engineer,69.0,1
+Siddharth Mishra,8.03,"MLOps, SQL, Deep Learning, NLP",None,None,1,AI/ML Engineer,33.5,0
+Yash Reddy,6.93,"SQL, Excel, Data Visualization, Statistics, Power BI, Tableau, Requirements Analysis",None,E-commerce Full Stack Web App,0,Data Analyst,35.3,0
+Diya Pillai,7.17,"Tableau, Python, Statistics, Machine Learning","Microsoft Certified: Azure Fundamentals, TensorFlow Developer Certificate",Network Intrusion Detection System,0,Data Analyst,43.4,0
+Siddharth Jha,9.05,"Wireshark, Firewall, Linux, Networking, Security+, Pentesting, NLP, JavaScript",Google Data Analytics Certificate,"Network Intrusion Detection System, Real-time Chat Application",1,Cybersecurity Specialist,71.1,1
+Diya Singh,8.3,"Terraform, Linux, Python, Kubernetes, Cryptography",Certified ScrumMaster (CSM),"Sales Performance Dashboard, Smart Attendance System using Face Recognition",0,Cloud Engineer,43.5,0
+Rohan Nair,6.96,"React.js, C++, Java, Python, Node.js, SQL, Statistics, Data Visualization",None,"Health Insurance Cost Predictor, Network Intrusion Detection System",1,Software Developer,40.2,0
+Aditi Gupta,7.38,"Statistics, Machine Learning, Python",IBM Data Science Professional,Smart Attendance System using Face Recognition,0,Data Scientist,28.6,0
+Aditi Kumar,6.59,"Power BI, Excel, SQL, PyTorch",IBM Data Science Professional,Network Intrusion Detection System,0,Data Analyst,16.0,0
+Aarav Mehra,6.15,"Firewall, Networking, Wireshark","CompTIA Security+, Microsoft Certified: Azure Fundamentals",None,0,Cybersecurity Specialist,16.0,0
+Yash Singh,6.48,"Tableau, Power BI, Excel, Python, Agile, Node.js",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Sales Performance Dashboard",0,Data Analyst,28.5,0
+Rohan Reddy,9.76,"Statistics, R, Data Visualization, Python, Pandas, Machine Learning, NLP, Docker","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals, Oracle Certified Associate Java SE","E-commerce Full Stack Web App, Health Insurance Cost Predictor",0,Data Scientist,81.8,1
+Dev Sen,9.13,"MLOps, TensorFlow, NLP","Oracle Certified Associate Java SE, AWS Certified Cloud Practitioner",Portfolio Risk Analyzer,0,AI/ML Engineer,51.4,0
+Sanjana Choudhury,8.72,"Cryptography, Networking, Pentesting, Linux, Firewall, Security+, SQL, Excel",Certified ScrumMaster (CSM),None,0,Cybersecurity Specialist,43.9,0
+Ishan Joshi,8.83,"Statistics, Python, Data Visualization, SQL, NumPy, Machine Learning, Excel, Security+","IBM Data Science Professional, Certified ScrumMaster (CSM), CompTIA Security+","E-commerce Full Stack Web App, Customer Churn Prediction App, Sentiment Analysis on Product Reviews",1,Data Scientist,82.4,1
+Yash Bose,9.34,"Pentesting, Networking, Cryptography, Power BI, Tableau",CompTIA Security+,"Network Intrusion Detection System, Real-time Chat Application, Automated Cloud Infrastructure Setup",0,Cybersecurity Specialist,69.1,1
+Kavya Iyer,6.81,"Power BI, Tableau, SQL, Python, Statistics, Excel, Cryptography",IBM Data Science Professional,Health Insurance Cost Predictor,1,Data Analyst,39.0,0
+Ananya Mishra,6.86,"Kubernetes, Bash, Docker, Terraform, Python, Linux, Cryptography, Deep Learning",AWS Certified Cloud Practitioner,"Sentiment Analysis on Product Reviews, Sales Performance Dashboard",1,Cloud Engineer,44.8,0
+Riya Mishra,7.66,"Power BI, Data Visualization, Statistics, SQL, Excel, HTML/CSS, Agile","IBM Data Science Professional, Microsoft Certified: Azure Fundamentals, CompTIA Security+","Real-time Chat Application, E-commerce Full Stack Web App",0,Data Analyst,60.4,1
+Kavya Rao,7.98,"Terraform, Linux, Docker, Kubernetes, Data Visualization","AWS Certified Cloud Practitioner, CompTIA Security+, Docker Certified Associate",E-commerce Full Stack Web App,0,Cloud Engineer,43.5,0
+Riya Bose,8.07,"Excel, Business Communication, Tableau, Requirements Analysis, Agile, SQL",Docker Certified Associate,"Automated Cloud Infrastructure Setup, Customer Churn Prediction App",0,Business Analyst,47.6,0
+Aarav Rao,8.98,"Agile, SQL, Tableau, Requirements Analysis, Power BI, Linux, Cloud Security",None,"Sales Performance Dashboard, Real-time Chat Application, Sentiment Analysis on Product Reviews",0,Business Analyst,51.9,0
+Varun Patel,8.71,"Security+, Cryptography, Firewall, TensorFlow","CompTIA Security+, TensorFlow Developer Certificate",Automated Cloud Infrastructure Setup,0,Cybersecurity Specialist,43.7,0
+Rohan Das,8.5,"Git, Python, C++, JavaScript",IBM Data Science Professional,"E-commerce Full Stack Web App, Smart Attendance System using Face Recognition, Real-time Chat Application",0,Software Developer,46.4,0
+Yash Gupta,8.31,"MLOps, SQL, PyTorch, Machine Learning, TensorFlow, Pandas, Requirements Analysis",IBM Data Science Professional,"Automated Cloud Infrastructure Setup, Real-time Chat Application, Customer Churn Prediction App",0,AI/ML Engineer,66.5,1
+Kavya Sen,8.38,"Linux, Wireshark, Pentesting, Security+, TensorFlow, Agile","CompTIA Security+, Oracle Certified Associate Java SE","Health Insurance Cost Predictor, Customer Churn Prediction App, Smart Attendance System using Face Recognition",1,Cybersecurity Specialist,68.4,1
+Varun Verma,7.01,"JavaScript, SQL, HTML/CSS, Git, Java, Firewall",None,"Sales Performance Dashboard, Automated Cloud Infrastructure Setup",0,Software Developer,41.2,0
+Siddharth Mehra,7.98,"SQL, Python, NumPy, Pandas, Linux",IBM Data Science Professional,"Customer Churn Prediction App, E-commerce Full Stack Web App, Smart Attendance System using Face Recognition",0,Data Scientist,50.2,0
+Sanjana Roy,6.22,"NumPy, Pandas, R, Git","IBM Data Science Professional, CompTIA Security+","E-commerce Full Stack Web App, Network Intrusion Detection System, Smart Attendance System using Face Recognition",0,Data Scientist,31.5,0
+Riya Choudhury,8.92,"Business Communication, Agile, Requirements Analysis, Excel, Tableau, Power BI",None,"Sentiment Analysis on Product Reviews, Portfolio Risk Analyzer",1,Business Analyst,57.1,1
+Pooja Bose,8.53,"Firewall, Wireshark, Linux, Pentesting, Security+, Networking, Tableau",CompTIA Security+,"Sales Performance Dashboard, Sentiment Analysis on Product Reviews",1,Cybersecurity Specialist,64.5,1
+Rohan Mehra,9.42,"Statistics, Excel, Python, Tableau, Power BI, Data Visualization",IBM Data Science Professional,"Network Intrusion Detection System, Sentiment Analysis on Product Reviews",0,Data Analyst,62.3,1
+Aarav Sen,6.89,"Excel, Tableau, Python, Power BI, Statistics, Data Visualization, Networking, React.js","Oracle Certified Associate Java SE, Certified ScrumMaster (CSM)",None,0,Data Analyst,33.4,0
+Tanvi Nair,9.69,"Terraform, Python, Cloud Security, Kubernetes, Linux, Requirements Analysis",AWS Certified Cloud Practitioner,"Portfolio Risk Analyzer, Smart Attendance System using Face Recognition",0,Cloud Engineer,60.2,1
+Rahul Pillai,8.5,"Pentesting, Linux, Wireshark, Security+, Pandas, JavaScript",CompTIA Security+,"Automated Cloud Infrastructure Setup, Health Insurance Cost Predictor, Network Intrusion Detection System, Smart Attendance System using Face Recognition",0,Cybersecurity Specialist,66.6,1
+Sanjana Gupta,9.28,"Docker, Cloud Security, Python, Kubernetes, Terraform, Linux, Business Communication",AWS Certified Cloud Practitioner,"Sales Performance Dashboard, Network Intrusion Detection System",0,Cloud Engineer,66.8,1
+Nikhil Pillai,8.15,"Tableau, Agile, Power BI, Node.js, MLOps",Docker Certified Associate,"Network Intrusion Detection System, Smart Attendance System using Face Recognition, Real-time Chat Application, Sentiment Analysis on Product Reviews",0,Business Analyst,47.6,0
+Varun Iyer,6.05,"C++, Git, Java, Node.js","Oracle Certified Associate Java SE, Cisco Certified Network Associate (CCNA)","Smart Attendance System using Face Recognition, Sentiment Analysis on Product Reviews, Health Insurance Cost Predictor",0,Software Developer,39.6,0
+Aarav Mishra,7.95,"Security+, Pentesting, Firewall, Networking, Cryptography, Kubernetes, R",Microsoft Certified: Azure Fundamentals,None,0,Cybersecurity Specialist,43.0,0
+Yash Iyer,9.8,"Requirements Analysis, Business Communication, Tableau, C++, Pentesting",None,Network Intrusion Detection System,0,Business Analyst,63.2,1
